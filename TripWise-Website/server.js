@@ -78,6 +78,13 @@ app.post("/api/recommendations", (req, res) => proxy(res, "/recommend/content", 
     body: JSON.stringify({ ...req.body, user_id: req.userId })
 }));
 
+// "Picked for you" row: ranked by the bandit from this visitor's click history (no form)
+app.post("/api/for-you", (req, res) => proxy(res, "/recommend/for-you", {
+    method: "POST",
+    headers: { "Content-Type": "application/json" },
+    body: JSON.stringify({ user_id: req.userId, top_k: 6 })
+}));
+
 // Clicks -> rewards for the bandit (each destination is an arm)
 app.post("/api/events", (req, res) => {
     const { event, destination_id, rec_id } = req.body || {};

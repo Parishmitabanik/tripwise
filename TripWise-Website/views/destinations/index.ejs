@@ -41,6 +41,20 @@
 </section>
 
 
+
+<!-- "Picked for you": ranked by the contextual bandit from this visitor's clicks (/js/forYou.js) -->
+<section class="for-you" id="forYou" aria-labelledby="forYouTitle" hidden>
+    <div class="for-you-heading">
+        <div>
+            <p class="eyebrow">LEARNS FROM YOUR CLICKS</p>
+            <h2 id="forYouTitle">Picked for you</h2>
+            <p class="for-you-note" id="forYouNote"></p>
+        </div>
+        <button type="button" class="for-you-refresh" id="forYouRefresh">Show me others ↻</button>
+    </div>
+    <div class="for-you-row" id="forYouRow"></div>
+</section>
+
 <section class="explore-container">
 
     <form action="/destinations" method="GET" class="filter-panel">
@@ -209,6 +223,7 @@
 
 <script src="/js/placeInfo.js"></script>
 <script src="/js/feedback.js"></script>
+<script src="/js/forYou.js"></script>
 
 <!-- AUTOMATIC IMAGE LOADING -->
 

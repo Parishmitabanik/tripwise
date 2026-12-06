@@ -43,6 +43,14 @@ class RecommendationRequest(BaseModel):
     model: str = "bandit"
 
 
+class ForYouRequest(BaseModel):
+
+    # Anonymous id of the visitor (set by the website in a cookie).
+    user_id: Optional[str] = Field(default=None, max_length=64)
+
+    top_k: int = Field(default=6, ge=1, le=12)
+
+
 class FeedbackRequest(BaseModel):
 
     user_id: Optional[str] = Field(default=None, max_length=64)
@@ -275,3 +283,55 @@ def reset_bandit(confirm: str = Query(default="")):
 
     bandit.reset()
     return {"success": True, "message": "Bandit model and popularity counts were reset."}
+
+
+# -----------------------------------------
+# 6. "PICKED FOR YOU": NO FORM, CONTEXT = THIS VISITOR'S CLICK HISTORY
+# -----------------------------------------
+
+@app.post("/recommend/for-you")
+def get_for_you(request: ForYouRequest):
+    """
+    Rank all destinations for one visitor using only their click history and live popularity.
+
+    A new visitor gets popular places (with some exploration). After they open a few
+    destinations, places similar to those rise: the history_affinity and similar_to_last
+    features carry the context.
+    """
+
+    user = bandit.state["users"].get(str(request.user_id)) if request.user_id else None
+    personalised = bool(user and user.get("clicked"))
+
+    # Show places they haven't opened yet (unless that leaves too few).
+    opened = set(user.get("clicked", {})) if user else set()
+    candidates = [d for d in destinations if str(d["destination_id"]) not in opened]
+    if len(candidates) < request.top_k:
+        candidates = destinations
+
+    rec_id, ranked = bandit.recommend(
+        {"state": None, "types": [], "activities": [], "budget": ""},
+        candidates,
+        user_id=request.user_id,
+        top_k=request.top_k,
+        kind="for_you"
+    )
+
+    by_id = {d["destination_id"]: d for d in destinations}
+    recommendations = []
+    for item in ranked:
+        destination = by_id[item["destination_id"]]
+        recommendations.append({
+            **item,
+            "destination": destination.get("name"),
+            "state": destination.get("state"),
+            "types": destination.get("types", [])[:3],
+            "price_level": destination.get("price_level"),
+        })
+
+    return {
+        "success": True,
+        "model": "contextual_thompson_sampling",
+        "rec_id": rec_id,
+        "personalised": personalised,
+        "recommendations": recommendations
+    }

@@ -129,3 +129,31 @@ def test_state_survives_restart_in_database(destinations):
     restarted = BanditStore(destinations, mongo_client=client, seed=2)
     assert restarted.popularity(d["destination_id"])["clicks"] == 1
     assert restarted.stats()["storage"] == "MongoDB"
+
+
+def test_for_you_row_learns_from_history(store, destinations):
+    """No form: after a visitor opens beaches, beach places should score higher for them."""
+    beaches = [d for d in destinations if "Beach" in d.get("types", [])]
+    others = [d for d in destinations if "Beach" not in d.get("types", [])]
+    empty = {"state": None, "types": [], "activities": [], "budget": ""}
+
+    for d in beaches[:3]:
+        store.feedback("beach-lover", d["destination_id"], "click")
+
+    _, ranked = store.recommend(empty, destinations, user_id="beach-lover", top_k=len(destinations), kind="for_you")
+    affinity = {item["destination_id"]: item["features"]["history_affinity"] for item in ranked}
+    beach_avg = sum(affinity[d["destination_id"]] for d in beaches[3:]) / len(beaches[3:])
+    other_avg = sum(affinity[d["destination_id"]] for d in others) / len(others)
+    assert beach_avg > other_avg
+
+
+def test_for_you_list_does_not_close_a_search_list(store, destinations):
+    candidates = [d for d in destinations if d["state"] == "Goa"]
+    context = {"state": "Goa", "types": ["Beach"], "activities": [], "budget": "Mid-range"}
+    rec_id, shown = store.recommend(context, candidates, user_id="both", top_k=3)
+    store.recommend({"state": None, "types": [], "activities": [], "budget": ""}, destinations,
+                    user_id="both", top_k=6, kind="for_you")
+    assert rec_id in store.state["pending"]                  # the search list is still open
+    result = store.feedback("both", shown[0]["destination_id"], "click", rec_id=rec_id)
+    assert result["model_updates"] == 1
+

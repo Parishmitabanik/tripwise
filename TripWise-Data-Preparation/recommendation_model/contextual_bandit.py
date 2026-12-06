@@ -354,8 +354,12 @@ class BanditStore:
 
     # ---------- recommend ----------
 
-    def recommend(self, context, candidates, user_id=None, top_k=5, content_scores=None):
-        """Rank candidate destinations with Contextual Thompson Sampling."""
+    def recommend(self, context, candidates, user_id=None, top_k=5, content_scores=None, kind="search"):
+        """Rank candidate destinations with Contextual Thompson Sampling.
+
+        kind = "search" for the Plan a Trip form, "for_you" for the "Picked for you" row.
+        A new list closes the same visitor's earlier lists of the same kind only.
+        """
         with _lock:
             user = self.state["users"].get(str(user_id)) if user_id else None
             mean, B_inv = self._posterior()
@@ -379,13 +383,14 @@ class BanditStore:
 
             rec_id = uuid.uuid4().hex[:16]
             now = _now()
-            # A new search means the user is done with their earlier lists.
+            # A new list means the user is done with their earlier lists of the same kind.
             for old_id, old in list(self.state["pending"].items()):
-                if old["user_id"] == str(user_id or "anonymous"):
+                if old["user_id"] == str(user_id or "anonymous") and old.get("kind", "search") == kind:
                     self.close_list(old_id)
             self.state["pending"][rec_id] = {
                 "user_id": str(user_id or "anonymous"),
                 "time": now,
+                "kind": kind,
                 "context": {k: context.get(k) for k in ("state", "types", "activities", "budget")},
                 "items": [
                     {"destination_id": str(item["destination"]["destination_id"]), "rank": rank,
@@ -430,12 +435,14 @@ class BanditStore:
             reasons.append("matches your activities")
         if x["type_match"] > 0:
             reasons.append("matches the kind of place you like")
-        if x["history_affinity"] >= 0.35:
-            reasons.append("similar to places you opened before")
-        elif x["similar_to_last"] >= 0.4 and user and user.get("last") in self.destinations:
+        if x["similar_to_last"] >= 0.4 and user and user.get("last") in self.destinations:
             reasons.append(f"similar to {self.destinations[user['last']]['name']}")
+        elif x["history_affinity"] >= 0.35:
+            reasons.append("similar to places you opened before")
         if pop["clicks"] >= 3:
             reasons.append(f"popular with TripWise users ({pop['clicks']} clicks)")
+        if not reasons and x["popularity"] >= 0.65:
+            reasons.append("highly rated by travellers")
         if not reasons:
             reasons.append("suggested to explore something new")
         return reasons
