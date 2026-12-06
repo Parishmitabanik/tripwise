@@ -1,7 +1,5 @@
 # TripWise: adaptive travel recommendations for India
 
-Final-year project, Group 10: Parishmita Banik, Alvis Khan, Jilmil Saikia, Iftikar Hussain, Anusha Sharma.
-
 TripWise recommends Indian destinations and learns from clicks: each destination is an arm of a
 **Contextual Thompson Sampling** bandit (see `TripWise-Data-Preparation/recommendation_model/BANDIT.md`).
 
@@ -12,7 +10,7 @@ TripWise recommends Indian destinations and learns from clicks: each destination
 | `Dockerfile`, `start.sh`, `render.yaml` | Hosting: one container on Render runs both servers |
 | `.github/workflows/checks.yml` | Automatic checks on every push |
 
-## Run on your laptop (same as before)
+## Run on your laptop 
 
 Website: in `TripWise-Website`, keep your `.env` with the data paths, then `npm install` (first time) and `npm run dev`.
 
