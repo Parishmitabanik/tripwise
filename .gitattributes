@@ -1,0 +1,8 @@
+# Keep line endings consistent between Windows and Linux teammates
+* text=auto
+*.sh text eol=lf
+Dockerfile text eol=lf
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.webp binary

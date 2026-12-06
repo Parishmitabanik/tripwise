@@ -1,0 +1,102 @@
+[
+    {
+        "timestamp": "2026-12-05T12:37:55.531491+00:00",
+        "context": {
+            "types": [
+                "Beach",
+                "Nature"
+            ],
+            "activities": [
+                "Swimming",
+                "Relaxation"
+            ],
+            "budget": "Mid-range"
+        },
+        "destination_id": 104,
+        "destination": "Thiruvananthapuram",
+        "rank": 1,
+        "impression": 1,
+        "clicked": 0,
+        "reward": 0
+    },
+    {
+        "timestamp": "2026-12-05T12:37:55.531491+00:00",
+        "context": {
+            "types": [
+                "Beach",
+                "Nature"
+            ],
+            "activities": [
+                "Swimming",
+                "Relaxation"
+            ],
+            "budget": "Mid-range"
+        },
+        "destination_id": 74,
+        "destination": "Great Himalayan National Park",
+        "rank": 2,
+        "impression": 1,
+        "clicked": 0,
+        "reward": 0
+    },
+    {
+        "timestamp": "2026-12-05T12:37:55.531491+00:00",
+        "context": {
+            "types": [
+                "Beach",
+                "Nature"
+            ],
+            "activities": [
+                "Swimming",
+                "Relaxation"
+            ],
+            "budget": "Mid-range"
+        },
+        "destination_id": 249,
+        "destination": "Shantiniketan",
+        "rank": 3,
+        "impression": 1,
+        "clicked": 0,
+        "reward": 0
+    },
+    {
+        "timestamp": "2026-12-05T12:37:55.531491+00:00",
+        "context": {
+            "types": [
+                "Beach",
+                "Nature"
+            ],
+            "activities": [
+                "Swimming",
+                "Relaxation"
+            ],
+            "budget": "Mid-range"
+        },
+        "destination_id": 44,
+        "destination": "Panaji and Fontainhas",
+        "rank": 4,
+        "impression": 1,
+        "clicked": 1,
+        "reward": 1
+    },
+    {
+        "timestamp": "2026-12-05T12:37:55.531491+00:00",
+        "context": {
+            "types": [
+                "Beach",
+                "Nature"
+            ],
+            "activities": [
+                "Swimming",
+                "Relaxation"
+            ],
+            "budget": "Mid-range"
+        },
+        "destination_id": 102,
+        "destination": "Wayanad",
+        "rank": 5,
+        "impression": 1,
+        "clicked": 0,
+        "reward": 0
+    }
+]

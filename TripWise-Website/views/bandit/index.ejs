@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>How TripWise Learns | TripWise</title>
+
+    <link rel="stylesheet" href="/css/style.css">
+    <link rel="stylesheet" href="/css/bandit.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<nav class="navbar">
+    <a href="/" class="logo">Trip<span>Wise.</span></a>
+
+    <div class="nav-links">
+        <a href="/">Home</a>
+        <a href="/destinations">Destinations</a>
+        <a href="/bandit">How it learns</a>
+    </div>
+
+    <a href="/recommendations" class="nav-button">Plan a Trip ↗</a>
+</nav>
+
+<main class="bandit-page">
+
+    <section class="bandit-intro">
+        <p class="eyebrow">ONLINE LEARNING · CONTEXTUAL THOMPSON SAMPLING</p>
+        <h1>How TripWise learns from every click</h1>
+        <p>
+            TripWise doesn't use a fixed ranking. Each destination is an arm of a bandit, and every
+            click on it is a reward. Clicks raise the destination's rating and popularity, and they teach a
+            Contextual Thompson Sampling model which kinds of destinations to show each traveller.
+        </p>
+    </section>
+
+    <section class="bandit-steps" aria-label="The learning loop">
+        <article>
+            <span class="step-number">1</span>
+            <h2>Show</h2>
+            <p>Recommendations are ranked by the model. Each card shown is an <strong>impression</strong>.</p>
+        </article>
+        <article>
+            <span class="step-number">2</span>
+            <h2>Click</h2>
+            <p>
+                A click on a destination = reward 1. Cards the user skipped <em>above</em> the one
+                they clicked = reward 0.
+            </p>
+        </article>
+        <article>
+            <span class="step-number">3</span>
+            <h2>Rate</h2>
+            <p>
+                Each destination (arm) keeps a Beta(α, β) distribution. Clicks add to α, skips add
+                ½ to β. Rating = 1 + 4 × α ÷ (α + β).
+            </p>
+        </article>
+        <article>
+            <span class="step-number">4</span>
+            <h2>Re-rank</h2>
+            <p>
+                The model samples its weights θ ~ N(μ, v²B⁻¹), scores every destination as x·θ and
+                updates B and f after each reward. Uncertain options still get explored.
+            </p>
+        </article>
+    </section>
+
+    <p class="bandit-status" id="banditStatus" aria-live="polite">Loading the live model…</p>
+
+    <section class="stat-row" id="statRow" aria-label="Totals so far"></section>
+
+    <section class="bandit-card" aria-labelledby="whatIfTitle">
+        <div class="card-heading">
+            <div>
+                <p class="eyebrow">TRY IT</p>
+                <h2 id="whatIfTitle">What happens to a rating after 10 clicks?</h2>
+                <p class="card-note">
+                    Pick a destination and move the sliders. This is the same formula the model uses.
+                    It's a preview only and doesn't change any data.
+                </p>
+            </div>
+        </div>
+
+        <div class="what-if">
+            <div class="what-if-controls">
+                <label>
+                    Destination
+                    <select id="whatIfDestination"></select>
+                </label>
+                <label>
+                    Extra clicks: <strong id="clicksValue">10</strong>
+                    <input type="range" id="whatIfClicks" min="0" max="50" value="10">
+                </label>
+                <label>
+                    Extra skips (shown above a click, not opened): <strong id="skipsValue">0</strong>
+                    <input type="range" id="whatIfSkips" min="0" max="30" value="0">
+                </label>
+
+                <div class="what-if-result" id="whatIfResult" aria-live="polite"></div>
+            </div>
+
+            <figure class="what-if-chart">
+                <figcaption>TripWise rating as clicks increase (with the skips chosen)</figcaption>
+                <div class="chart-frame" id="ratingChart"></div>
+            </figure>
+        </div>
+    </section>
+
+    <section class="bandit-card" aria-labelledby="weightsTitle">
+        <div class="card-heading">
+            <div>
+                <p class="eyebrow">THE CONTEXTUAL MODEL</p>
+                <h2 id="weightsTitle">What the model has learned matters</h2>
+                <p class="card-note">
+                    Learned weight μ for each context feature. Bigger weight = that feature leads to more clicks.
+                    The model starts from the content-based weights and moves them as rewards arrive.
+                </p>
+            </div>
+            <div class="chart-legend" aria-hidden="true">
+                <span><i class="key-bar"></i>Learned weight</span>
+                <span><i class="key-tick"></i>Starting weight</span>
+            </div>
+        </div>
+        <div class="weights-chart" id="weightsChart"></div>
+        <p class="card-note" id="modelNote"></p>
+    </section>
+
+    <section class="bandit-card" aria-labelledby="tableTitle">
+        <div class="card-heading">
+            <div>
+                <p class="eyebrow">POPULARITY</p>
+                <h2 id="tableTitle">Clicks per arm (destination)</h2>
+            </div>
+        </div>
+        <div class="table-scroll">
+            <table class="bandit-table" id="popularityTable">
+                <thead>
+                    <tr>
+                        <th scope="col">Destination</th>
+                        <th scope="col">Dataset rating</th>
+                        <th scope="col">Live rating</th>
+                        <th scope="col">Shown</th>
+                        <th scope="col">Clicks</th>
+                        <th scope="col">Click-through rate</th>
+                        <th scope="col">Skips</th>
+                        <th scope="col">α</th>
+                        <th scope="col">β</th>
+                    </tr>
+                </thead>
+                <tbody></tbody>
+            </table>
+        </div>
+        <p class="card-note empty-note" id="tableEmpty" hidden>
+            No interactions yet. Open some destinations or get recommendations and this table fills in.
+        </p>
+    </section>
+
+    <section class="bandit-card" aria-labelledby="eventsTitle">
+        <div class="card-heading">
+            <div>
+                <p class="eyebrow">LIVE</p>
+                <h2 id="eventsTitle">Latest clicks</h2>
+            </div>
+        </div>
+        <ol class="event-list" id="eventList"></ol>
+    </section>
+
+    <div class="chart-tooltip" id="chartTooltip" role="status" hidden></div>
+</main>
+
+<footer>
+    <a href="/" class="logo">Trip<span>Wise.</span></a>
+    <p>Discover differently. Travel meaningfully.</p>
+    <p>© 2026 TripWise</p>
+</footer>
+
+<script src="/js/bandit.js"></script>
+
+</body>
+</html>

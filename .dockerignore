@@ -1,0 +1,13 @@
+.git
+.github
+**/node_modules
+**/.venv
+**/__pycache__
+**/.env
+TripWise-Website/data/wiki-cache.json
+TripWise-Data-Preparation/raw
+TripWise-Data-Preparation/scripts
+TripWise-Data-Preparation/recommendation_model/bandit_state.json
+TripWise-Data-Preparation/recommendation_model/bandit_events.jsonl
+TripWise-Data-Preparation/recommendation_model/bandit_model*.json
+TripWise-Data-Preparation/recommendation_model/tests

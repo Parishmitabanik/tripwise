@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Plan Your Trip | TripWise</title>
+
+    <link rel="stylesheet" href="/css/style.css">
+    <link rel="stylesheet" href="/css/recommendations.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <nav class="navbar">
+        <a href="/" class="logo">Trip<span>Wise.</span></a>
+
+        <div class="nav-links">
+            <a href="/">Home</a>
+            <a href="/destinations">Destinations</a>
+            <a href="/bandit">How it learns</a>
+            <a href="/#about">About</a>
+        </div>
+
+        <a href="/recommendations" class="nav-button">Plan a Trip ↗</a>
+    </nav>
+
+    <main class="recommendation-page">
+
+        <section class="recommendation-heading">
+            <p class="eyebrow">YOUR NEXT ADVENTURE</p>
+
+            <h1>Find places that<br><span>feel like you.</span></h1>
+
+            <p>
+                Choose an Indian state and tell us what you love.
+                We'll discover destinations that match your travel style.
+            </p>
+        </section>
+
+        <section class="preference-panel">
+
+            <form id="recommendationForm">
+
+                <!-- STEP 01: STATE -->
+                <div class="form-section">
+                    <div class="step-heading">
+                        <span>01</span>
+                        <div>
+                            <h2>Where would you like to go?</h2>
+                            <p>First, choose the Indian state you want to explore.</p>
+                        </div>
+                    </div>
+
+                    <div class="state-selection">
+                        <select id="stateSelect" name="state" required>
+                            <option value="">Loading Indian states...</option>
+                        </select>
+                    </div>
+                </div>
+
+                <!-- STEP 02: DESTINATION TYPES -->
+                <div class="form-section">
+                    <div class="step-heading">
+                        <span>02</span>
+                        <div>
+                            <h2>What kind of places do you love?</h2>
+                            <p>Select all destination types that interest you.</p>
+                        </div>
+                    </div>
+
+                    <div id="typesContainer" class="option-grid">
+                        <p class="loading-text">Loading destination types...</p>
+                    </div>
+                </div>
+
+                <!-- STEP 03: ACTIVITIES -->
+                <div class="form-section">
+                    <div class="step-heading">
+                        <span>03</span>
+                        <div>
+                            <h2>What would you like to do?</h2>
+                            <p>Choose the activities you'd enjoy.</p>
+                        </div>
+                    </div>
+
+                    <div id="activitiesContainer" class="option-grid">
+                        <p class="loading-text">Loading activities...</p>
+                    </div>
+                </div>
+
+                <!-- STEP 04: BUDGET -->
+                <div class="form-section">
+                    <div class="step-heading">
+                        <span>04</span>
+                        <div>
+                            <h2>What's your travel budget?</h2>
+                            <p>Choose the budget that suits your trip.</p>
+                        </div>
+                    </div>
+
+                    <div id="budgetContainer" class="budget-options">
+                        <p class="loading-text">Loading budgets...</p>
+                    </div>
+                </div>
+
+                <div class="form-section result-settings">
+                    <label for="topK">Number of recommendations</label>
+
+                    <select id="topK" name="top_k">
+                        <option value="3">3 destinations</option>
+                        <option value="5" selected>5 destinations</option>
+                        <option value="10">10 destinations</option>
+                    </select>
+                </div>
+
+                <p id="formMessage" class="form-message" role="status"></p>
+
+                <button type="submit" id="recommendButton" class="recommend-button" disabled>
+                    <span>Find My Destinations</span>
+                    <span>→</span>
+                </button>
+
+            </form>
+
+        </section>
+
+        <section id="resultsSection" class="results-section" hidden>
+
+            <div class="results-heading">
+                <p class="eyebrow">CURATED FOR YOUR TRAVEL STYLE</p>
+                <h2>Your recommended destinations</h2>
+                <p id="resultsDescription"></p>
+            </div>
+
+            <div id="resultsContainer" class="results-grid"></div>
+
+            <button type="button" id="tryAgainButton" class="try-again-button">
+                Change my preferences
+            </button>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <a href="/" class="logo">Trip<span>Wise.</span></a>
+        <p>Discover differently. Travel meaningfully.</p>
+        <p>© 2026 TripWise</p>
+    </footer>
+
+    <script src="/js/placeInfo.js"></script>
+    <script src="/js/feedback.js"></script>
+    <script src="/js/recommendations.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,301 @@
+﻿destination_id,name,state,has_coordinates,coordinate_quality,attraction_count,accommodation_count,review_flags
+0,Tirupati (Tirumala),Andhra Pradesh,False,missing_or_invalid,55,55,missing_or_invalid_coordinates
+1,Visakhapatnam,Andhra Pradesh,True,name_token_match,195,139,none
+2,Araku Valley,Andhra Pradesh,True,name_token_match,4,0,no_osm_accommodation_records
+3,Borra Caves,Andhra Pradesh,True,name_token_match,3,0,no_osm_accommodation_records
+4,Lepakshi,Andhra Pradesh,True,name_token_match,7,2,none
+5,Gandikota,Andhra Pradesh,True,name_token_match,16,0,no_osm_accommodation_records
+6,Srisailam,Andhra Pradesh,True,name_token_match,44,0,no_osm_accommodation_records
+7,Vijayawada,Andhra Pradesh,True,name_token_match,259,139,none
+8,Horsley Hills,Andhra Pradesh,True,name_token_match,3,1,none
+9,Tawang,Arunachal Pradesh,True,name_token_match,12,0,no_osm_accommodation_records
+10,Ziro Valley,Arunachal Pradesh,True,name_token_match,4,0,no_osm_accommodation_records
+11,Dirang,Arunachal Pradesh,True,name_token_match,8,15,none
+12,Namdapha National Park,Arunachal Pradesh,True,name_token_match,0,0,no_osm_attraction_records;no_osm_accommodation_records
+13,Bomdila,Arunachal Pradesh,True,name_token_match,4,17,none
+14,Mechuka,Arunachal Pradesh,True,name_token_match,6,5,none
+15,Pasighat,Arunachal Pradesh,True,name_token_match,6,0,no_osm_accommodation_records
+16,Itanagar,Arunachal Pradesh,True,name_token_match,14,0,no_osm_accommodation_records
+17,Kaziranga National Park,Assam,True,name_token_match,1,0,no_osm_accommodation_records
+18,Guwahati,Assam,True,name_token_match,137,0,no_osm_accommodation_records
+19,Majuli,Assam,True,name_token_match,0,0,no_osm_attraction_records;no_osm_accommodation_records
+20,Manas National Park,Assam,True,name_token_match,4,0,no_osm_accommodation_records
+21,Sivasagar,Assam,True,name_token_match,8,0,no_osm_accommodation_records
+22,Jorhat tea estates,Assam,False,missing_or_invalid,0,0,missing_or_invalid_coordinates;no_osm_attraction_records;no_osm_accommodation_records
+23,Pobitora Wildlife Sanctuary,Assam,True,name_token_match,0,0,no_osm_attraction_records;no_osm_accommodation_records
+24,Haflong,Assam,True,name_token_match,0,0,no_osm_attraction_records;no_osm_accommodation_records
+25,Dibru-Saikhowa National Park,Assam,True,name_token_match,1,0,no_osm_accommodation_records
+26,Bodh Gaya,Bihar,True,name_token_match,116,0,no_osm_accommodation_records
+27,Nalanda,Bihar,True,name_token_match,4,0,no_osm_accommodation_records
+28,Rajgir,Bihar,True,name_token_match,23,0,no_osm_accommodation_records
+29,Patna,Bihar,True,name_token_match,210,0,no_osm_accommodation_records
+30,Vaishali,Bihar,True,name_token_match,0,0,no_osm_attraction_records;no_osm_accommodation_records
+31,Valmiki Tiger Reserve,Bihar,True,name_token_match,2,0,no_osm_accommodation_records
+32,Vikramshila,Bihar,True,name_token_match,2,0,no_osm_accommodation_records
+33,Chitrakote Falls,Chhattisgarh,False,missing_or_invalid,0,0,missing_or_invalid_coordinates;no_osm_attraction_records;no_osm_accommodation_records
+34,Jagdalpur (Bastar),Chhattisgarh,True,name_token_match,3,0,no_osm_accommodation_records
+35,Kanger Valley National Park,Chhattisgarh,True,name_token_match,1,0,no_osm_accommodation_records
+36,Sirpur,Chhattisgarh,True,name_token_match,1,0,no_osm_accommodation_records
+37,Raipur,Chhattisgarh,True,name_token_match,155,0,no_osm_accommodation_records
+38,Barnawapara Wildlife Sanctuary,Chhattisgarh,False,missing_or_invalid,0,0,missing_or_invalid_coordinates;no_osm_attraction_records;no_osm_accommodation_records
+39,Mainpat,Chhattisgarh,True,name_token_match,0,0,no_osm_attraction_records;no_osm_accommodation_records
+40,Baga and Calangute,Goa,False,missing_or_invalid,0,0,missing_or_invalid_coordinates;no_osm_attraction_records;no_osm_accommodation_records
+41,Anjuna and Vagator,Goa,False,missing_or_invalid,0,0,missing_or_invalid_coordinates;no_osm_attraction_records;no_osm_accommodation_records
+42,Palolem,Goa,True,name_token_match,12,0,no_osm_accommodation_records
+43,Old Goa,Goa,True,name_token_match,117,0,no_osm_accommodation_records
+44,Panaji and Fontainhas,Goa,False,missing_or_invalid,0,0,missing_or_invalid_coordinates;no_osm_attraction_records;no_osm_accommodation_records
+45,Dudhsagar Falls,Goa,True,name_token_match,9,0,no_osm_accommodation_records
+46,Grande Island,Goa,True,name_token_match,27,0,no_osm_accommodation_records
+47,Agonda,Goa,True,name_token_match,24,0,no_osm_accommodation_records
+48,Statue of Unity (Ekta Nagar),Gujarat,False,missing_or_invalid,0,0,missing_or_invalid_coordinates;no_osm_attraction_records;no_osm_accommodation_records
+49,Rann of Kutch,Gujarat,True,name_token_match,0,0,no_osm_attraction_records;no_osm_accommodation_records
+50,Gir National Park,Gujarat,True,name_token_match,1,0,no_osm_accommodation_records
+51,Ahmedabad,Gujarat,True,name_token_match,301,0,no_osm_accommodation_records
+52,Rani ki Vav (Patan),Gujarat,True,name_token_match,11,0,no_osm_accommodation_records
+53,Somnath,Gujarat,True,name_token_match,64,0,no_osm_accommodation_records
+54,Dwarka,Gujarat,True,name_token_match,139,0,no_osm_accommodation_records
+55,Champaner-Pavagadh,Gujarat,True,name_token_match,20,0,no_osm_accommodation_records
+56,Saputara,Gujarat,True,name_token_match,8,0,no_osm_accommodation_records
+57,Dholavira,Gujarat,True,manual_review_name_match,7,0,verify_geocoded_place_matches_destination;no_osm_accommodation_records
+58,Vadodara,Gujarat,True,name_token_match,86,0,no_osm_accommodation_records
+59,Polo Forest,Gujarat,True,name_token_match,4,0,no_osm_accommodation_records
+60,Kurukshetra,Haryana,True,name_token_match,60,0,no_osm_accommodation_records
+61,Gurugram,Haryana,True,name_token_match,129,0,no_osm_accommodation_records
+62,Sultanpur National Park,Haryana,True,name_token_match,4,0,no_osm_accommodation_records
+63,Pinjore Gardens,Haryana,True,name_token_match,2,0,no_osm_accommodation_records
+64,Morni Hills,Haryana,True,name_token_match,9,0,no_osm_accommodation_records
+65,Manali,Himachal Pradesh,True,name_token_match,98,0,no_osm_accommodation_records
+66,Shimla,Himachal Pradesh,True,name_token_match,29,0,no_osm_accommodation_records
+67,Dharamshala and McLeod Ganj,Himachal Pradesh,False,missing_or_invalid,0,0,missing_or_invalid_coordinates;no_osm_attraction_records;no_osm_accommodation_records
+68,Kasol and Parvati Valley,Himachal Pradesh,False,missing_or_invalid,0,0,missing_or_invalid_coordinates;no_osm_attraction_records;no_osm_accommodation_records
+69,Spiti Valley,Himachal Pradesh,False,missing_or_invalid,0,0,missing_or_invalid_coordinates;no_osm_attraction_records;no_osm_accommodation_records
+70,Dalhousie and Khajjiar,Himachal Pradesh,False,missing_or_invalid,0,0,missing_or_invalid_coordinates;no_osm_attraction_records;no_osm_accommodation_records
+71,Kullu,Himachal Pradesh,True,name_token_match,26,0,no_osm_accommodation_records
+72,Kasauli,Himachal Pradesh,True,name_token_match,9,0,no_osm_accommodation_records
+73,Bir Billing,Himachal Pradesh,True,name_token_match,37,0,no_osm_accommodation_records
+74,Great Himalayan National Park,Himachal Pradesh,True,name_token_match,6,0,no_osm_accommodation_records
+75,Chitkul and Sangla,Himachal Pradesh,False,missing_or_invalid,0,0,missing_or_invalid_coordinates;no_osm_attraction_records;no_osm_accommodation_records
+76,Tirthan Valley,Himachal Pradesh,False,missing_or_invalid,0,0,missing_or_invalid_coordinates;no_osm_attraction_records;no_osm_accommodation_records
+77,Ranchi,Jharkhand,True,name_token_match,104,0,no_osm_accommodation_records
+78,Netarhat,Jharkhand,True,name_token_match,4,0,no_osm_accommodation_records
+79,Betla National Park,Jharkhand,True,name_token_match,2,0,no_osm_accommodation_records
+80,Deoghar,Jharkhand,True,name_token_match,5,0,no_osm_accommodation_records
+81,Jamshedpur,Jharkhand,True,name_token_match,88,0,no_osm_accommodation_records
+82,Parasnath (Shikharji),Jharkhand,True,name_token_match,43,0,no_osm_accommodation_records
+83,Bengaluru,Karnataka,True,name_token_match,1424,0,no_osm_accommodation_records
+84,Mysuru,Karnataka,True,name_token_match,221,0,no_osm_accommodation_records
+85,Hampi,Karnataka,True,name_token_match,213,0,no_osm_accommodation_records
+86,Coorg (Kodagu),Karnataka,True,name_token_match,18,0,no_osm_accommodation_records
+87,Chikkamagaluru,Karnataka,True,name_token_match,2,0,no_osm_accommodation_records
+88,Gokarna,Karnataka,True,name_token_match,44,0,no_osm_accommodation_records
+89,"Badami, Aihole and Pattadakal",Karnataka,False,missing_or_invalid,0,0,missing_or_invalid_coordinates;no_osm_attraction_records;no_osm_accommodation_records
+90,Kabini,Karnataka,True,name_token_match,16,0,no_osm_accommodation_records
+91,Bandipur National Park,Karnataka,True,name_token_match,0,0,no_osm_attraction_records;no_osm_accommodation_records
+92,Belur and Halebidu,Karnataka,False,missing_or_invalid,0,0,missing_or_invalid_coordinates;no_osm_attraction_records;no_osm_accommodation_records
+93,Murudeshwar,Karnataka,True,name_token_match,104,0,no_osm_accommodation_records
+94,Jog Falls,Karnataka,True,name_token_match,8,0,no_osm_accommodation_records
+95,Dandeli,Karnataka,True,name_token_match,8,0,no_osm_accommodation_records
+96,Munnar,Kerala,True,name_token_match,51,0,no_osm_accommodation_records
+97,Alappuzha backwaters,Kerala,False,missing_or_invalid,0,0,missing_or_invalid_coordinates;no_osm_attraction_records;no_osm_accommodation_records
+98,Kochi,Kerala,True,name_token_match,437,0,no_osm_accommodation_records
+99,Varkala,Kerala,True,name_token_match,177,0,no_osm_accommodation_records
+100,Kovalam,Kerala,True,name_token_match,134,0,no_osm_accommodation_records
+101,Thekkady (Periyar),Kerala,True,name_token_match,36,0,no_osm_accommodation_records
+102,Wayanad,Kerala,True,name_token_match,58,0,no_osm_accommodation_records
+103,Kumarakom,Kerala,True,name_token_match,108,0,no_osm_accommodation_records
+104,Thiruvananthapuram,Kerala,True,name_token_match,709,0,no_osm_accommodation_records
+105,Bekal,Kerala,True,name_token_match,178,0,no_osm_accommodation_records
+106,Athirappilly Falls,Kerala,True,name_token_match,14,0,no_osm_accommodation_records
+107,Vagamon,Kerala,True,name_token_match,40,0,no_osm_accommodation_records
+108,Thrissur,Kerala,True,name_token_match,401,0,no_osm_accommodation_records
+109,Khajuraho,Madhya Pradesh,True,name_token_match,43,0,no_osm_accommodation_records
+110,Kanha National Park,Madhya Pradesh,False,missing_or_invalid,0,0,missing_or_invalid_coordinates;no_osm_attraction_records;no_osm_accommodation_records
+111,Bandhavgarh National Park,Madhya Pradesh,True,name_token_match,4,0,no_osm_accommodation_records
+112,Pench National Park,Madhya Pradesh,True,name_token_match,0,0,no_osm_attraction_records;no_osm_accommodation_records
+113,Ujjain,Madhya Pradesh,True,name_token_match,28,0,no_osm_accommodation_records
+114,Orchha,Madhya Pradesh,True,name_token_match,26,0,no_osm_accommodation_records
+115,Sanchi,Madhya Pradesh,True,name_token_match,26,0,no_osm_accommodation_records
+116,Mandu,Madhya Pradesh,True,name_token_match,55,0,no_osm_accommodation_records
+117,Pachmarhi,Madhya Pradesh,True,name_token_match,49,0,no_osm_accommodation_records
+118,Bhopal,Madhya Pradesh,True,name_token_match,113,0,no_osm_accommodation_records
+119,Gwalior,Madhya Pradesh,True,name_token_match,56,0,no_osm_accommodation_records
+120,Maheshwar,Madhya Pradesh,True,name_token_match,21,0,no_osm_accommodation_records
+121,Mumbai,Maharashtra,True,name_token_match,690,0,no_osm_accommodation_records
+122,Ajanta Caves,Maharashtra,True,name_token_match,29,0,no_osm_accommodation_records
+123,Ellora Caves,Maharashtra,True,name_token_match,56,0,no_osm_accommodation_records
+124,Lonavala,Maharashtra,True,name_token_match,40,0,no_osm_accommodation_records
+125,Mahabaleshwar,Maharashtra,True,name_token_match,59,0,no_osm_accommodation_records
+126,Pune,Maharashtra,True,name_token_match,619,0,no_osm_accommodation_records
+127,Alibaug,Maharashtra,True,manual_review_name_match,18,0,verify_geocoded_place_matches_destination;no_osm_accommodation_records
+128,Tadoba Andhari Tiger Reserve,Maharashtra,True,name_token_match,1,0,no_osm_accommodation_records
+129,Raigad Fort,Maharashtra,True,name_token_match,30,0,no_osm_accommodation_records
+130,Tarkarli,Maharashtra,True,name_token_match,12,0,no_osm_accommodation_records
+131,Nashik,Maharashtra,True,name_token_match,165,0,no_osm_accommodation_records
+132,Shirdi,Maharashtra,True,name_token_match,20,0,no_osm_accommodation_records
+133,Kaas Plateau,Maharashtra,False,missing_or_invalid,0,0,missing_or_invalid_coordinates;no_osm_attraction_records;no_osm_accommodation_records
+134,Loktak Lake,Manipur,True,name_token_match,4,0,no_osm_accommodation_records
+135,Imphal,Manipur,True,name_token_match,33,0,no_osm_accommodation_records
+136,Ukhrul,Manipur,True,name_token_match,2,0,no_osm_accommodation_records
+137,Moirang,Manipur,True,name_token_match,8,0,no_osm_accommodation_records
+138,Andro,Manipur,True,name_token_match,3,0,no_osm_accommodation_records
+139,Shillong,Meghalaya,True,name_token_match,76,0,no_osm_accommodation_records
+140,Cherrapunji (Sohra),Meghalaya,True,name_token_match,55,0,no_osm_accommodation_records
+141,Nongriat living root bridges,Meghalaya,False,missing_or_invalid,0,0,missing_or_invalid_coordinates;no_osm_attraction_records;no_osm_accommodation_records
+142,Dawki,Meghalaya,True,name_token_match,0,0,no_osm_attraction_records;no_osm_accommodation_records
+143,Mawlynnong,Meghalaya,True,name_token_match,7,0,no_osm_accommodation_records
+144,Laitlum Canyons,Meghalaya,False,missing_or_invalid,0,0,missing_or_invalid_coordinates;no_osm_attraction_records;no_osm_accommodation_records
+145,Shnongpdeng,Meghalaya,True,name_token_match,21,0,no_osm_accommodation_records
+146,Mawphlang Sacred Forest,Meghalaya,False,missing_or_invalid,0,0,missing_or_invalid_coordinates;no_osm_attraction_records;no_osm_accommodation_records
+147,Aizawl,Mizoram,True,name_token_match,48,0,no_osm_accommodation_records
+148,Reiek,Mizoram,True,name_token_match,1,0,no_osm_accommodation_records
+149,Phawngpui (Blue Mountain) National Park,Mizoram,True,name_token_match,3,0,no_osm_accommodation_records
+150,Champhai,Mizoram,True,name_token_match,0,0,no_osm_attraction_records;no_osm_accommodation_records
+151,Palak Dil,Mizoram,True,name_token_match,0,0,no_osm_attraction_records;no_osm_accommodation_records
+152,Kohima,Nagaland,True,name_token_match,59,0,no_osm_accommodation_records
+153,Dzukou Valley,Nagaland,True,name_token_match,34,0,no_osm_accommodation_records
+154,Khonoma,Nagaland,True,name_token_match,53,0,no_osm_accommodation_records
+155,Mokokchung,Nagaland,True,name_token_match,6,0,no_osm_accommodation_records
+156,Mon,Nagaland,True,name_token_match,2,0,no_osm_accommodation_records
+157,Puri,Odisha,True,name_token_match,53,0,no_osm_accommodation_records
+158,Konark,Odisha,True,name_token_match,12,0,no_osm_accommodation_records
+159,Bhubaneswar,Odisha,True,name_token_match,208,0,no_osm_accommodation_records
+160,Chilika Lake,Odisha,True,name_token_match,7,0,no_osm_accommodation_records
+161,Simlipal National Park,Odisha,True,name_token_match,2,0,no_osm_accommodation_records
+162,Bhitarkanika National Park,Odisha,True,name_token_match,2,0,no_osm_accommodation_records
+163,Gopalpur-on-Sea,Odisha,True,name_token_match,5,0,no_osm_accommodation_records
+164,Daringbadi,Odisha,True,name_token_match,2,0,no_osm_accommodation_records
+165,Raghurajpur,Odisha,True,name_token_match,17,0,no_osm_accommodation_records
+166,Satkosia,Odisha,True,name_token_match,0,0,no_osm_attraction_records;no_osm_accommodation_records
+167,Amritsar,Punjab,True,name_token_match,79,0,no_osm_accommodation_records
+168,Anandpur Sahib,Punjab,True,name_token_match,15,0,no_osm_accommodation_records
+169,Patiala,Punjab,True,name_token_match,0,0,no_osm_attraction_records;no_osm_accommodation_records
+170,Kapurthala,Punjab,True,name_token_match,3,0,no_osm_accommodation_records
+171,Harike Wetland,Punjab,False,missing_or_invalid,0,0,missing_or_invalid_coordinates;no_osm_attraction_records;no_osm_accommodation_records
+172,Jaipur,Rajasthan,True,name_token_match,296,0,no_osm_accommodation_records
+173,Udaipur,Rajasthan,True,name_token_match,125,0,no_osm_accommodation_records
+174,Jaisalmer,Rajasthan,True,name_token_match,2,0,no_osm_accommodation_records
+175,Jodhpur,Rajasthan,True,name_token_match,138,0,no_osm_accommodation_records
+176,Pushkar,Rajasthan,True,name_token_match,26,0,no_osm_accommodation_records
+177,Ranthambore National Park,Rajasthan,False,missing_or_invalid,0,0,missing_or_invalid_coordinates;no_osm_attraction_records;no_osm_accommodation_records
+178,Mount Abu,Rajasthan,True,name_token_match,45,0,no_osm_accommodation_records
+179,Chittorgarh,Rajasthan,True,name_token_match,0,0,no_osm_attraction_records;no_osm_accommodation_records
+180,Bikaner,Rajasthan,True,name_token_match,74,0,no_osm_accommodation_records
+181,Kumbhalgarh,Rajasthan,True,name_token_match,7,0,no_osm_accommodation_records
+182,Bundi,Rajasthan,True,name_token_match,1,0,no_osm_accommodation_records
+183,Keoladeo National Park (Bharatpur),Rajasthan,True,name_token_match,20,0,no_osm_accommodation_records
+184,Mandawa,Rajasthan,True,name_token_match,13,0,no_osm_accommodation_records
+185,Ajmer,Rajasthan,True,name_token_match,33,0,no_osm_accommodation_records
+186,Gangtok,Sikkim,True,name_token_match,59,0,no_osm_accommodation_records
+187,Tsomgo Lake and Nathu La,Sikkim,False,missing_or_invalid,0,0,missing_or_invalid_coordinates;no_osm_attraction_records;no_osm_accommodation_records
+188,Pelling,Sikkim,True,name_token_match,56,0,no_osm_accommodation_records
+189,Lachung and Yumthang Valley,Sikkim,False,missing_or_invalid,0,0,missing_or_invalid_coordinates;no_osm_attraction_records;no_osm_accommodation_records
+190,Lachen and Gurudongmar Lake,Sikkim,False,missing_or_invalid,0,0,missing_or_invalid_coordinates;no_osm_attraction_records;no_osm_accommodation_records
+191,Ravangla,Sikkim,True,name_token_match,1,0,no_osm_accommodation_records
+192,Yuksom (Khangchendzonga National Park),Sikkim,False,missing_or_invalid,0,0,missing_or_invalid_coordinates;no_osm_attraction_records;no_osm_accommodation_records
+193,Namchi,Sikkim,True,name_token_match,13,0,no_osm_accommodation_records
+194,Chennai,Tamil Nadu,True,name_token_match,496,0,no_osm_accommodation_records
+195,Mahabalipuram,Tamil Nadu,True,name_token_match,45,0,no_osm_accommodation_records
+196,Madurai,Tamil Nadu,True,name_token_match,114,0,no_osm_accommodation_records
+197,Ooty,Tamil Nadu,True,manual_review_name_match,99,0,verify_geocoded_place_matches_destination;no_osm_accommodation_records
+198,Kodaikanal,Tamil Nadu,True,name_token_match,77,0,no_osm_accommodation_records
+199,Rameswaram,Tamil Nadu,True,name_token_match,24,0,no_osm_accommodation_records
+200,Thanjavur,Tamil Nadu,True,name_token_match,0,0,no_osm_attraction_records;no_osm_accommodation_records
+201,Kanyakumari,Tamil Nadu,True,name_token_match,86,0,no_osm_accommodation_records
+202,Mudumalai National Park,Tamil Nadu,True,name_token_match,2,0,no_osm_accommodation_records
+203,Yercaud,Tamil Nadu,True,name_token_match,22,0,no_osm_accommodation_records
+204,Chettinad (Karaikudi),Tamil Nadu,True,name_token_match,41,0,no_osm_accommodation_records
+205,Kanchipuram,Tamil Nadu,True,name_token_match,18,0,no_osm_accommodation_records
+206,Valparai,Tamil Nadu,True,name_token_match,11,0,no_osm_accommodation_records
+207,Hyderabad,Telangana,True,name_token_match,660,0,no_osm_accommodation_records
+208,Ramappa Temple,Telangana,True,name_token_match,4,0,no_osm_accommodation_records
+209,Warangal,Telangana,True,name_token_match,116,0,no_osm_accommodation_records
+210,Nagarjuna Sagar,Telangana,True,name_token_match,8,0,no_osm_accommodation_records
+211,Bhadrachalam,Telangana,True,name_token_match,14,0,no_osm_accommodation_records
+212,Ananthagiri Hills,Telangana,True,name_token_match,10,0,no_osm_accommodation_records
+213,Kuntala Waterfall,Telangana,False,missing_or_invalid,0,0,missing_or_invalid_coordinates;no_osm_attraction_records;no_osm_accommodation_records
+214,Medak Cathedral,Telangana,False,missing_or_invalid,0,0,missing_or_invalid_coordinates;no_osm_attraction_records;no_osm_accommodation_records
+215,Agartala,Tripura,True,name_token_match,43,0,no_osm_accommodation_records
+216,Neermahal,Tripura,True,name_token_match,4,0,no_osm_accommodation_records
+217,Unakoti,Tripura,True,name_token_match,2,0,no_osm_accommodation_records
+218,Tripura Sundari Temple,Tripura,True,name_token_match,2,0,no_osm_accommodation_records
+219,Jampui Hills,Tripura,True,name_token_match,1,0,no_osm_accommodation_records
+220,Agra,Uttar Pradesh,True,name_token_match,375,0,no_osm_accommodation_records
+221,Fatehpur Sikri,Uttar Pradesh,True,name_token_match,12,0,no_osm_accommodation_records
+222,Varanasi,Uttar Pradesh,True,name_token_match,157,0,no_osm_accommodation_records
+223,Lucknow,Uttar Pradesh,True,name_token_match,296,0,no_osm_accommodation_records
+224,Mathura and Vrindavan,Uttar Pradesh,False,missing_or_invalid,0,0,missing_or_invalid_coordinates;no_osm_attraction_records;no_osm_accommodation_records
+225,Ayodhya,Uttar Pradesh,True,name_token_match,87,0,no_osm_accommodation_records
+226,Prayagraj,Uttar Pradesh,True,name_token_match,168,0,no_osm_accommodation_records
+227,Sarnath,Uttar Pradesh,True,name_token_match,145,0,no_osm_accommodation_records
+228,Dudhwa National Park,Uttar Pradesh,True,name_token_match,0,0,no_osm_attraction_records;no_osm_accommodation_records
+229,Jhansi,Uttar Pradesh,True,name_token_match,3,0,no_osm_accommodation_records
+230,Kushinagar,Uttar Pradesh,True,name_token_match,32,0,no_osm_accommodation_records
+231,Rishikesh,Uttarakhand,True,name_token_match,88,0,no_osm_accommodation_records
+232,Haridwar,Uttarakhand,True,name_token_match,18,0,no_osm_accommodation_records
+233,Nainital,Uttarakhand,True,name_token_match,6,0,no_osm_accommodation_records
+234,Mussoorie,Uttarakhand,True,name_token_match,47,0,no_osm_accommodation_records
+235,Jim Corbett National Park,Uttarakhand,True,name_token_match,3,0,no_osm_accommodation_records
+236,Auli,Uttarakhand,True,name_token_match,4,0,no_osm_accommodation_records
+237,Valley of Flowers,Uttarakhand,True,name_token_match,5,0,no_osm_accommodation_records
+238,Kedarnath,Uttarakhand,True,name_token_match,29,0,no_osm_accommodation_records
+239,Badrinath,Uttarakhand,True,name_token_match,22,0,no_osm_accommodation_records
+240,Chopta and Tungnath,Uttarakhand,False,missing_or_invalid,0,0,missing_or_invalid_coordinates;no_osm_attraction_records;no_osm_accommodation_records
+241,Kausani,Uttarakhand,True,name_token_match,23,0,no_osm_accommodation_records
+242,Lansdowne,Uttarakhand,True,name_token_match,5,0,no_osm_accommodation_records
+243,Munsiyari,Uttarakhand,True,name_token_match,2,0,no_osm_accommodation_records
+244,Kolkata,West Bengal,True,name_token_match,694,0,no_osm_accommodation_records
+245,Darjeeling,West Bengal,True,name_token_match,69,0,no_osm_accommodation_records
+246,Sundarbans,West Bengal,True,name_token_match,4,0,no_osm_accommodation_records
+247,Kalimpong,West Bengal,True,name_token_match,24,0,no_osm_accommodation_records
+248,Digha,West Bengal,True,name_token_match,18,0,no_osm_accommodation_records
+249,Shantiniketan,West Bengal,True,name_token_match,21,0,no_osm_accommodation_records
+250,Bishnupur,West Bengal,True,name_token_match,27,0,no_osm_accommodation_records
+251,Dooars (Gorumara and Jaldapara),West Bengal,False,missing_or_invalid,0,0,missing_or_invalid_coordinates;no_osm_attraction_records;no_osm_accommodation_records
+252,Mirik,West Bengal,True,name_token_match,9,0,no_osm_accommodation_records
+253,Sandakphu,West Bengal,True,name_token_match,8,0,no_osm_accommodation_records
+254,Sri Vijaya Puram (Port Blair),Andaman and Nicobar Islands,True,name_token_match,54,0,no_osm_accommodation_records
+255,Swaraj Dweep (Havelock Island),Andaman and Nicobar Islands,True,name_token_match,11,0,no_osm_accommodation_records
+256,Shaheed Dweep (Neil Island),Andaman and Nicobar Islands,True,name_token_match,10,0,no_osm_accommodation_records
+257,Baratang Island,Andaman and Nicobar Islands,True,name_token_match,3,0,no_osm_accommodation_records
+258,Netaji Subhas Chandra Bose Dweep (Ross Island),Andaman and Nicobar Islands,False,missing_or_invalid,0,0,missing_or_invalid_coordinates;no_osm_attraction_records;no_osm_accommodation_records
+259,North Bay Island,Andaman and Nicobar Islands,False,missing_or_invalid,0,0,missing_or_invalid_coordinates;no_osm_attraction_records;no_osm_accommodation_records
+260,Diglipur,Andaman and Nicobar Islands,True,name_token_match,3,0,no_osm_accommodation_records
+261,Little Andaman,Andaman and Nicobar Islands,True,name_token_match,1,0,no_osm_accommodation_records
+262,Rock Garden,Chandigarh,True,name_token_match,5,0,no_osm_accommodation_records
+263,Capitol Complex,Chandigarh,False,missing_or_invalid,0,0,missing_or_invalid_coordinates;no_osm_attraction_records;no_osm_accommodation_records
+264,Sukhna Lake,Chandigarh,True,name_token_match,184,0,no_osm_accommodation_records
+265,Diu,Dadra and Nagar Haveli and Daman and Diu,True,name_token_match,18,0,no_osm_accommodation_records
+266,Daman,Dadra and Nagar Haveli and Daman and Diu,True,name_token_match,17,0,no_osm_accommodation_records
+267,Silvassa,Dadra and Nagar Haveli and Daman and Diu,True,name_token_match,17,0,no_osm_accommodation_records
+268,Red Fort,Delhi,True,name_token_match,304,0,no_osm_accommodation_records
+269,Qutub Minar,Delhi,True,name_token_match,21,0,no_osm_accommodation_records
+270,Humayun's Tomb,Delhi,True,manual_review_name_match,13,0,verify_geocoded_place_matches_destination;no_osm_accommodation_records
+271,Old Delhi and Chandni Chowk,Delhi,False,missing_or_invalid,0,0,missing_or_invalid_coordinates;no_osm_attraction_records;no_osm_accommodation_records
+272,India Gate and Kartavya Path,Delhi,False,missing_or_invalid,0,0,missing_or_invalid_coordinates;no_osm_attraction_records;no_osm_accommodation_records
+273,Hauz Khas Village,Delhi,True,name_token_match,149,0,no_osm_accommodation_records
+274,Akshardham,Delhi,True,name_token_match,518,0,no_osm_accommodation_records
+275,Lotus Temple,Delhi,True,name_token_match,910,0,no_osm_accommodation_records
+276,Srinagar,Jammu and Kashmir,True,name_token_match,483,0,no_osm_accommodation_records
+277,Gulmarg,Jammu and Kashmir,True,name_token_match,17,0,no_osm_accommodation_records
+278,Pahalgam,Jammu and Kashmir,True,name_token_match,9,0,no_osm_accommodation_records
+279,Sonamarg,Jammu and Kashmir,True,name_token_match,17,0,no_osm_accommodation_records
+280,Vaishno Devi (Katra),Jammu and Kashmir,True,name_token_match,7,0,no_osm_accommodation_records
+281,Patnitop,Jammu and Kashmir,True,name_token_match,8,0,no_osm_accommodation_records
+282,Jammu,Jammu and Kashmir,True,name_token_match,105,0,no_osm_accommodation_records
+283,Doodhpathri,Jammu and Kashmir,True,name_token_match,3,0,no_osm_accommodation_records
+284,Gurez Valley,Jammu and Kashmir,True,name_token_match,3,0,no_osm_accommodation_records
+285,Leh,Ladakh,True,name_token_match,80,0,no_osm_accommodation_records
+286,Pangong Tso,Ladakh,True,name_token_match,8,0,no_osm_accommodation_records
+287,Nubra Valley,Ladakh,True,name_token_match,4,0,no_osm_accommodation_records
+288,Tso Moriri,Ladakh,True,name_token_match,2,0,no_osm_accommodation_records
+289,Zanskar,Ladakh,True,name_token_match,10,0,no_osm_accommodation_records
+290,Kargil and Drass,Ladakh,False,missing_or_invalid,0,0,missing_or_invalid_coordinates;no_osm_attraction_records;no_osm_accommodation_records
+291,Lamayuru,Ladakh,True,name_token_match,9,0,no_osm_accommodation_records
+292,Hemis,Ladakh,True,name_token_match,16,0,no_osm_accommodation_records
+293,Agatti,Lakshadweep,True,name_token_match,0,0,no_osm_attraction_records;no_osm_accommodation_records
+294,Bangaram,Lakshadweep,True,name_token_match,0,0,no_osm_attraction_records;no_osm_accommodation_records
+295,Kavaratti,Lakshadweep,True,name_token_match,1,0,no_osm_accommodation_records
+296,Minicoy,Lakshadweep,True,name_token_match,2,0,no_osm_accommodation_records
+297,Puducherry White Town,Puducherry,False,missing_or_invalid,0,0,missing_or_invalid_coordinates;no_osm_attraction_records;no_osm_accommodation_records
+298,Auroville,Puducherry,True,name_token_match,110,0,no_osm_accommodation_records
+299,Paradise Beach,Puducherry,True,name_token_match,151,0,no_osm_accommodation_records

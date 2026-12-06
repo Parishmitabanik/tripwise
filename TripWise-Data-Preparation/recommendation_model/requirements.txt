@@ -1,0 +1,7 @@
+# Python recommendation + bandit API (same versions as the team's laptops)
+fastapi==0.162.5
+uvicorn==0.54.0
+numpy==2.2.6
+pydantic==2.14.4
+# Only used when MONGODB_URI is set (online hosting); harmless otherwise
+pymongo==4.20.2

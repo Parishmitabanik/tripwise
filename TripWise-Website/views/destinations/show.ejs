@@ -1,0 +1,362 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title><%= destination.name %> | TripWise</title>
+
+    <link rel="stylesheet" href="/css/style.css">
+    <link rel="stylesheet" href="/css/destinations.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<nav class="navbar">
+    <a href="/" class="logo">Trip<span>Wise.</span></a>
+
+    <div class="nav-links">
+        <a href="/">Home</a>
+        <a href="/destinations">Destinations</a>
+        <a href="/bandit">How it learns</a>
+        <a href="/#about">About</a>
+    </div>
+
+    <a href="/destinations" class="nav-button">Explore More ↗</a>
+</nav>
+
+<main class="detail-container">
+
+    <a href="/destinations" class="back-link">← Back to destinations</a>
+
+    <!-- Destination photograph -->
+    <div
+        class="destination-detail-image"
+        data-destination-image-id="<%= destination.destination_id %>"
+        data-destination-name="<%= destination.name %>"
+        data-destination-state="<%= destination.state || '' %>"
+        data-destination-types="<%= JSON.stringify(destination.types || []) %>"
+        data-destination-activities="<%= JSON.stringify(destination.activities || []) %>"
+    >
+        <div class="attraction-image-placeholder">
+            <span>LOADING PHOTOGRAPH...</span>
+        </div>
+    </div>
+
+    <p class="eyebrow">DISCOVER INDIA</p>
+
+    <h1><%= destination.name %></h1>
+
+    <p class="detail-location">
+        <%= destination.state || destination.country || "India" %>
+    </p>
+
+    <div class="detail-description">
+        <h2>About this destination</h2>
+
+        <!-- Full description from Wikipedia, loaded by /js/placeInfo.js -->
+        <p
+            class="place-info"
+            data-info-destination="<%= destination.destination_id %>"
+            data-info-length="long"
+            data-missing="<%= destination.why_popular || 'More information about this destination will be added soon.' %>"
+        >
+            <%= destination.why_popular || "Loading description…" %>
+        </p>
+
+        <% if (destination.why_popular) { %>
+            <p class="destination-why"><strong>Why travellers go:</strong> <%= destination.why_popular %></p>
+        <% } %>
+    </div>
+    <div class="build-itinerary-section">
+    <div>
+        <h2>Planning a visit?</h2>
+        <p>Create a personalized day-wise itinerary for this destination.</p>
+    </div>
+
+    <a
+        href="/itinerary?destination_id=<%= encodeURIComponent(destination.destination_id) %>"
+        class="build-itinerary-button"
+    >
+        Build My Itinerary →
+    </a>
+    </div>
+    <div class="detail-information">
+        <div>
+            <span>Destination type</span>
+            <strong><%= destination.region_type || "Not available" %></strong>
+        </div>
+
+        <div>
+            <span>Budget category</span>
+            <strong><%= destination.price_level || "Not available" %></strong>
+        </div>
+
+        <div>
+            <span>TripWise rating</span>
+            <!-- Starts from the dataset popularity, then learns from clicks (filled by /js/feedback.js) -->
+            <strong data-rating-destination="<%= destination.destination_id %>">
+                <%= destination.popularity != null ? "★ " + (1 + 4 * Number(destination.popularity)).toFixed(1) : "Not rated yet" %>
+            </strong>
+        </div>
+    </div>
+
+    <p class="learning-note">
+        The TripWise rating starts from our dataset and rises as more travellers open this destination.
+        <a href="/bandit">See how it learns →</a>
+    </p>
+
+    <section class="detail-section">
+        <h2>Travel interests</h2>
+
+        <div class="detail-tags">
+            <% (Array.isArray(destination.types) ? destination.types : []).forEach(type => { %>
+                <span><%= type %></span>
+            <% }) %>
+        </div>
+    </section>
+
+    <section class="detail-section">
+        <h2>Activities</h2>
+
+        <div class="detail-tags">
+            <% (Array.isArray(destination.activities) ? destination.activities : []).forEach(activity => { %>
+                <span><%= activity %></span>
+            <% }) %>
+
+            <% if (!destination.activities || destination.activities.length === 0) { %>
+                <p>Activity information is not available yet.</p>
+            <% } %>
+        </div>
+    </section>
+
+    <!-- Attractions -->
+    <section class="detail-section attractions-section">
+
+        <div class="attractions-heading">
+            <div>
+                <p class="eyebrow">PLACES TO DISCOVER</p>
+                <h2>Attractions near <%= destination.name %></h2>
+            </div>
+
+            <div class="attractions-controls">
+                <span class="attraction-count">
+                    <%= attractions.length %> places<% if (attractions.length > 2) { %> · scroll sideways<% } %>
+                </span>
+
+                <% if (attractions.length > 2) { %>
+                    <button type="button" class="attractions-arrow" data-scroll="-1" aria-label="Previous attractions">←</button>
+                    <button type="button" class="attractions-arrow" data-scroll="1" aria-label="Next attractions">→</button>
+                <% } %>
+            </div>
+        </div>
+
+        <% if (attractions.length > 0) { %>
+
+            <div class="attractions-grid attractions-row" tabindex="0" aria-label="Attractions near <%= destination.name %>">
+
+                <% attractions.forEach(attraction => { %>
+
+                    <article class="attraction-card">
+
+                        <!-- Attraction photograph -->
+                        <div
+                            class="attraction-image-container"
+                            data-attraction-image-id="<%= attraction.attraction_id %>"
+                            data-attraction-name="<%= attraction.name %>"
+                            data-attraction-category="<%= attraction.category || '' %>"
+                            data-attraction-activities="<%= JSON.stringify(attraction.activities || []) %>"
+                            data-existing-image="<%= attraction.image_url || '' %>"
+                        >
+                            <div class="attraction-image-placeholder">
+                                <span>LOADING PHOTOGRAPH...</span>
+                            </div>
+                        </div>
+
+                        <div class="attraction-content">
+
+                            <span class="attraction-category">
+                                <%= (attraction.category || "place").replace(/_/g, " ") %>
+                            </span>
+
+                            <h3><%= attraction.name %></h3>
+
+                            <% if (attraction.description) { %>
+                                <p><%= attraction.description %></p>
+                            <% } else { %>
+                                <!-- Description from Wikipedia, matched by name and location (/js/placeInfo.js) -->
+                                <p
+                                    class="attraction-description"
+                                    data-info-attraction="<%= attraction.attraction_id %>"
+                                    data-missing="No online description found for this place yet."
+                                >
+                                    Looking for a description…
+                                </p>
+                            <% } %>
+
+                            <% if (attraction.distance_from_destination_km != null) { %>
+                                <p class="attraction-distance">
+                                    <%= Number(attraction.distance_from_destination_km).toFixed(2) %>
+                                    km from destination centre
+                                </p>
+                            <% } %>
+
+                            <span class="verification-status">
+                                <%= attraction.verification_status === "verified"
+                                    ? "Verified"
+                                    : "Unverified OSM candidate" %>
+                            </span>
+
+                            <div class="attraction-links">
+
+                                <% if (attraction.latitude != null &&
+                                       attraction.longitude != null) { %>
+
+                                    <a
+                                        href="https://www.google.com/maps?q=<%= attraction.latitude %>,<%= attraction.longitude %>"
+                                        target="_blank"
+                                        rel="noopener noreferrer"
+                                    >
+                                        View on map ↗
+                                    </a>
+
+                                <% } %>
+
+                                <% if (attraction.source_url) { %>
+                                    <a
+                                        href="<%= attraction.source_url %>"
+                                        target="_blank"
+                                        rel="noopener noreferrer"
+                                    >
+                                        Source ↗
+                                    </a>
+                                <% } %>
+
+                            </div>
+
+                        </div>
+
+                    </article>
+
+                <% }) %>
+
+            </div>
+
+        <% } else { %>
+
+            <div class="no-attractions">
+                <h3>Attractions coming soon</h3>
+
+                <p>
+                    We don't currently have attraction records for this
+                    destination in our dataset.
+                </p>
+            </div>
+
+        <% } %>
+
+    </section>
+
+    <section class="detail-section">
+        <h2>Coordinates</h2>
+
+        <% const lat = destination.coordinates ? Number(destination.coordinates.latitude) : NaN; %>
+        <% const lon = destination.coordinates ? Number(destination.coordinates.longitude) : NaN; %>
+        <% if (Number.isFinite(lat) && Number.isFinite(lon)) { %>
+            <p>
+                <%= lat.toFixed(4) %>° N, <%= lon.toFixed(4) %>° E ·
+                <a
+                    href="https://www.google.com/maps?q=<%= lat %>,<%= lon %>"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                >View on map ↗</a>
+            </p>
+        <% } else { %>
+            <p>Location coordinates are not available yet.</p>
+        <% } %>
+    </section>
+    <!-- SIMILAR DESTINATIONS -->
+
+<section class="detail-section similar-destinations-section">
+
+    <p class="eyebrow">KEEP EXPLORING</p>
+
+    <h2>You might also like</h2>
+
+    <p class="similar-description">
+        Discover other destinations across India that match your travel interests.
+    </p>
+
+    <% if (similarDestinations && similarDestinations.length > 0) { %>
+
+        <div class="similar-destinations-grid">
+
+            <% similarDestinations.forEach(place => { %>
+
+                <article class="similar-destination-card">
+
+                    <div
+                        class="similar-destination-image"
+                        data-similar-destination-id="<%= place.destination_id %>"
+                        data-destination-name="<%= place.name %>"
+                        data-destination-state="<%= place.state || 'India' %>"
+                        data-destination-types="<%= JSON.stringify(place.types || []) %>"
+                        data-destination-activities="<%= JSON.stringify(place.activities || []) %>"
+                    >
+                        <span>EXPLORE INDIA</span>
+                    </div>
+
+                    <div class="similar-destination-content">
+
+                        <h3><%= place.name %></h3>
+
+                        <p class="destination-rating" data-rating-destination="<%= place.destination_id %>"></p>
+
+                        <p><%= place.state || "India" %></p>
+
+                        <div class="detail-tags">
+                            <% (Array.isArray(place.types) ? place.types : []).slice(0, 3).forEach(type => { %>
+                                <span><%= type %></span>
+                            <% }) %>
+                        </div>
+
+                        <a href="/destinations/<%= encodeURIComponent(place.destination_id) %>">
+                            Explore Destination →
+                        </a>
+
+                    </div>
+
+                </article>
+
+            <% }) %>
+
+        </div>
+
+    <% } else { %>
+
+        <p>
+            We don't have enough matching information to suggest similar destinations yet.
+        </p>
+
+    <% } %>
+
+</section>
+
+</main>
+
+<footer>
+    <a href="/" class="logo">Trip<span>Wise.</span></a>
+    <p>Discover differently. Travel meaningfully.</p>
+    <p>© 2026 TripWise</p>
+</footer>
+
+<script src="/js/placeInfo.js"></script>
+<script src="/js/feedback.js"></script>
+<script src="/js/destinationFeedback.js"></script>
+<script src="/js/destinationDetailImages.js"></script>
+
+</body>
+</html>

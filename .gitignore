@@ -1,0 +1,27 @@
+# Dependencies (each laptop / the server installs its own)
+node_modules/
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Secrets and local settings (your .env has your laptop's paths)
+.env
+.env.*
+!.env.example
+
+# Caches and learned state (each machine / the server keeps its own)
+TripWise-Website/data/wiki-cache.json
+TripWise-Data-Preparation/recommendation_model/bandit_state.json
+TripWise-Data-Preparation/recommendation_model/bandit_state.tmp
+TripWise-Data-Preparation/recommendation_model/bandit_events.jsonl
+TripWise-Data-Preparation/recommendation_model/simulation_results.csv
+
+# Old experiment output (49 MB)
+TripWise-Data-Preparation/recommendation_model/bandit_model*.json
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

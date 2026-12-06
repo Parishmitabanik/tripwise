@@ -1,0 +1,323 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Explore Destinations | TripWise</title>
+
+    <link rel="stylesheet" href="/css/style.css">
+    <link rel="stylesheet" href="/css/destinations.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<nav class="navbar">
+
+    <a href="/" class="logo">Trip<span>Wise.</span></a>
+
+    <div class="nav-links">
+        <a href="/">Home</a>
+        <a href="/destinations">Destinations</a>
+        <a href="/bandit">How it learns</a>
+        <a href="/#about">About</a>
+    </div>
+
+    <a href="/#explore" class="nav-button">Plan a Trip ↗</a>
+
+</nav>
+
+
+<section class="explore-header">
+
+    <p class="eyebrow">FIND YOUR NEXT ADVENTURE</p>
+
+    <h1>Explore India</h1>
+
+    <p>Discover destinations that match your travel style.</p>
+
+</section>
+
+
+<section class="explore-container">
+
+    <form action="/destinations" method="GET" class="filter-panel">
+
+        <input
+            type="text"
+            name="search"
+            placeholder="Search destinations or states..."
+            value="<%= search %>"
+        >
+
+        <select name="type">
+
+            <option value="">All destination types</option>
+
+            <% types.forEach(type => { %>
+
+                <option
+                    value="<%= type %>"
+                    <%= selectedType === type ? "selected" : "" %>
+                >
+                    <%= type %>
+                </option>
+
+            <% }) %>
+
+        </select>
+
+
+        <select name="budget">
+
+            <option value="">All budgets</option>
+
+            <option value="Budget" <%= selectedBudget === "Budget" ? "selected" : "" %>>
+                Budget
+            </option>
+
+            <option value="Mid-range" <%= selectedBudget === "Mid-range" ? "selected" : "" %>>
+                Mid-range
+            </option>
+
+            <option value="Luxury" <%= selectedBudget === "Luxury" ? "selected" : "" %>>
+                Luxury
+            </option>
+
+        </select>
+
+
+        <button type="submit">Search</button>
+
+        <a href="/destinations" class="clear-filter">Clear</a>
+
+    </form>
+
+
+    <div class="results-heading">
+
+        <h2>Destinations to discover</h2>
+
+        <p><%= destinations.length %> destinations found</p>
+
+    </div>
+
+
+    <% if (destinations.length > 0) { %>
+
+        <div class="explore-grid">
+
+            <% destinations.forEach(destination => { %>
+
+                <article class="explore-card">
+
+                    <!-- AUTOMATIC DESTINATION IMAGE -->
+
+                    <div
+                        class="destination-image-container"
+                        data-destination-id="<%= destination.destination_id %>"
+                    >
+
+                        <div class="destination-placeholder">
+                            <span>LOADING PHOTOGRAPH...</span>
+                        </div>
+
+                    </div>
+
+
+                    <div class="explore-card-content">
+
+                        <p class="destination-location">
+                            <%= destination.state || destination.country || "India" %>
+                        </p>
+
+                        <h3><%= destination.name %></h3>
+
+                        <!-- Live rating learned from clicks (filled by /js/feedback.js) -->
+                        <p class="destination-rating" data-rating-destination="<%= destination.destination_id %>"></p>
+
+                        <% if (destination.why_popular) { %>
+                            <p class="destination-why"><%= destination.why_popular %></p>
+                        <% } %>
+
+                        <!-- Filled from Wikipedia by /js/placeInfo.js when the card scrolls into view -->
+                        <p
+                            class="destination-description place-info"
+                            data-info-destination="<%= destination.destination_id %>"
+                            data-missing="No online description found for this place yet."
+                        >
+                            Fetching a description…
+                        </p>
+
+
+                        <div class="destination-tags">
+
+                            <% (Array.isArray(destination.types) ? destination.types : []).slice(0, 3).forEach(type => { %>
+
+                                <span><%= type %></span>
+
+                            <% }) %>
+
+                        </div>
+
+
+                        <a
+                            href="/destinations/<%= encodeURIComponent(destination.destination_id) %>"
+                            class="details-link"
+                        >
+                            Explore destination →
+                        </a>
+
+                    </div>
+
+                </article>
+
+            <% }) %>
+
+        </div>
+
+
+    <% } else { %>
+
+        <div class="empty-state">
+
+            <h3>No destinations found</h3>
+
+            <p>Try changing your search or filters.</p>
+
+            <a href="/destinations">View all destinations</a>
+
+        </div>
+
+    <% } %>
+
+</section>
+
+
+<footer>
+
+    <a href="/" class="logo">Trip<span>Wise.</span></a>
+
+    <p>Discover differently. Travel meaningfully.</p>
+
+    <p>© 2026 TripWise</p>
+
+</footer>
+
+
+<script src="/js/placeInfo.js"></script>
+<script src="/js/feedback.js"></script>
+
+<!-- AUTOMATIC IMAGE LOADING -->
+
+<script>
+
+document.addEventListener("DOMContentLoaded", () => {
+
+    const cards = document.querySelectorAll(
+        ".destination-image-container"
+    );
+
+
+    async function loadImage(container) {
+
+        const id = container.dataset.destinationId;
+
+        try {
+
+            const response = await fetch(
+                `/api/images/destination/${encodeURIComponent(id)}`
+            );
+
+            if (!response.ok) {
+                throw new Error("Image unavailable");
+            }
+
+            const image = await response.json();
+
+
+            if (!image.found) {
+
+                container.innerHTML = `
+                    <div class="destination-placeholder">
+                        <span>PHOTO COMING SOON</span>
+                    </div>
+                `;
+
+                return;
+            }
+
+
+            const img = document.createElement("img");
+
+            img.src = image.imageUrl;
+
+            img.alt = "Wikimedia Commons: " + image.title;
+
+            img.className = "destination-card-image";
+
+            img.loading = "lazy";
+
+
+            img.onerror = () => {
+
+                container.innerHTML = `
+                    <div class="destination-placeholder">
+                        <span>PHOTO COMING SOON</span>
+                    </div>
+                `;
+
+            };
+
+
+            container.replaceChildren(img);
+
+
+        } catch (error) {
+
+            console.error("Could not load image:", error);
+
+            container.innerHTML = `
+                <div class="destination-placeholder">
+                    <span>PHOTO COMING SOON</span>
+                </div>
+            `;
+
+        }
+
+    }
+
+
+    const observer = new IntersectionObserver(entries => {
+
+        entries.forEach(entry => {
+
+            if (entry.isIntersecting) {
+
+                observer.unobserve(entry.target);
+
+                loadImage(entry.target);
+
+            }
+
+        });
+
+    }, {
+
+        rootMargin: "200px"
+
+    });
+
+
+    cards.forEach(card => observer.observe(card));
+
+});
+
+</script>
+
+
+</body>
+</html>

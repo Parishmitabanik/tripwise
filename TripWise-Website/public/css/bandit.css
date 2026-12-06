@@ -1,0 +1,472 @@
+/* =================================
+   HOW TRIPWISE LEARNS (bandit dashboard)
+================================= */
+
+.bandit-page {
+    width: min(1120px, 88%);
+    margin: 30px auto 80px;
+}
+
+.bandit-intro {
+    max-width: 760px;
+    margin-bottom: 36px;
+}
+
+.bandit-intro .eyebrow {
+    margin-bottom: 14px;
+}
+
+.bandit-intro h1 {
+    font-family: "Playfair Display", serif;
+    color: #183d32;
+    font-size: clamp(32px, 5vw, 50px);
+    font-weight: 500;
+    line-height: 1.12;
+    margin-bottom: 16px;
+}
+
+.bandit-intro p,
+.card-note {
+    color: #6c756e;
+    font-size: 15px;
+    line-height: 1.7;
+}
+
+.bandit-steps {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 16px;
+    margin-bottom: 28px;
+}
+
+.bandit-steps article {
+    background: white;
+    border: 1px solid #ecebe5;
+    border-radius: 8px;
+    padding: 20px;
+}
+
+.step-number {
+    display: inline-grid;
+    place-items: center;
+    width: 28px;
+    height: 28px;
+    border-radius: 50%;
+    background: #183d32;
+    color: white;
+    font-size: 13px;
+    font-weight: 700;
+    margin-bottom: 12px;
+}
+
+.bandit-steps h2 {
+    font-family: "Playfair Display", serif;
+    color: #183d32;
+    font-size: 21px;
+    font-weight: 500;
+    margin-bottom: 8px;
+}
+
+.bandit-steps p {
+    color: #6c756e;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.bandit-status {
+    color: #6c756e;
+    font-size: 13px;
+    margin-bottom: 14px;
+}
+
+.stat-row {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+    gap: 12px;
+    margin-bottom: 28px;
+}
+
+.stat-tile {
+    background: white;
+    border: 1px solid #ecebe5;
+    border-radius: 8px;
+    padding: 16px 18px;
+}
+
+.stat-label {
+    display: block;
+    color: #6c756e;
+    font-size: 12px;
+    line-height: 1.4;
+    min-height: 2.8em;
+}
+
+.stat-value {
+    display: block;
+    color: #24342d;
+    font-size: 28px;
+    font-weight: 600;
+    margin-top: 4px;
+}
+
+.bandit-card {
+    background: white;
+    border: 1px solid #ecebe5;
+    border-radius: 8px;
+    padding: 28px;
+    margin-bottom: 24px;
+}
+
+.card-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin-bottom: 20px;
+}
+
+.card-heading .eyebrow {
+    margin-bottom: 8px;
+}
+
+.card-heading h2 {
+    font-family: "Playfair Display", serif;
+    color: #183d32;
+    font-size: 26px;
+    font-weight: 500;
+    margin-bottom: 6px;
+}
+
+/* ---------- what-if ---------- */
+
+.what-if {
+    display: grid;
+    grid-template-columns: minmax(240px, 340px) 1fr;
+    gap: 28px;
+    align-items: start;
+}
+
+.what-if > * {
+    min-width: 0;
+}
+
+.what-if-controls {
+    display: grid;
+    gap: 18px;
+}
+
+.what-if-controls label {
+    display: grid;
+    gap: 8px;
+    color: #24342d;
+    font-size: 14px;
+}
+
+.what-if-controls select {
+    width: 100%;
+    max-width: 100%;
+    padding: 10px 12px;
+    border: 1px solid #d7ddd6;
+    border-radius: 6px;
+    font: inherit;
+    background: white;
+}
+
+.what-if-controls input[type="range"] {
+    accent-color: #1f7a57;
+    width: 100%;
+}
+
+.what-if-result {
+    padding: 16px;
+    background: #f6f7f3;
+    border-radius: 8px;
+}
+
+.what-if-result p + p {
+    margin-top: 4px;
+}
+
+.what-if-now {
+    color: #6c756e;
+    font-size: 14px;
+}
+
+.what-if-after {
+    color: #24342d;
+    font-size: 26px;
+    font-weight: 600;
+}
+
+.what-if-change {
+    color: #24342d;
+    font-weight: 600;
+    margin-bottom: 8px;
+}
+
+.what-if-result .card-note {
+    font-size: 13px;
+    line-height: 1.55;
+}
+
+.what-if-chart figcaption {
+    color: #6c756e;
+    font-size: 13px;
+    margin-bottom: 8px;
+}
+
+.chart-frame svg {
+    display: block;
+    width: 100%;
+    height: auto;
+    overflow: visible;
+    font-family: "DM Sans", sans-serif;
+    cursor: crosshair;
+}
+
+/* ---------- weights ---------- */
+
+.chart-legend {
+    display: flex;
+    gap: 18px;
+    color: #6c756e;
+    font-size: 13px;
+}
+
+.chart-legend span {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+}
+
+.key-bar {
+    display: inline-block;
+    width: 16px;
+    height: 10px;
+    border-radius: 0 3px 3px 0;
+    background: #1f7a57;
+}
+
+.key-tick {
+    display: inline-block;
+    width: 3px;
+    height: 16px;
+    border-radius: 2px;
+    background: #c47f2c;
+}
+
+.weights-chart {
+    display: grid;
+    gap: 6px;
+    margin-bottom: 14px;
+}
+
+.weight-row {
+    display: grid;
+    grid-template-columns: minmax(150px, 260px) 1fr;
+    align-items: center;
+    gap: 16px;
+    padding: 4px 6px;
+    border-radius: 6px;
+    outline: none;
+}
+
+.weight-row:hover,
+.weight-row:focus-visible {
+    background: #f6f7f3;
+}
+
+.weight-row:focus-visible {
+    box-shadow: 0 0 0 2px #183d32;
+}
+
+.weight-label {
+    color: #24342d;
+    font-size: 14px;
+}
+
+.weight-track {
+    position: relative;
+    height: 30px;
+}
+
+.weight-zero {
+    position: absolute;
+    top: 2px;
+    bottom: 2px;
+    width: 1px;
+    background: #cfd5cd;
+}
+
+.weight-bar {
+    position: absolute;
+    top: 7px;
+    height: 16px;
+    background: #1f7a57;
+    border-radius: 0 4px 4px 0;
+}
+
+.weight-bar.is-negative {
+    border-radius: 4px 0 0 4px;
+}
+
+.weight-tick {
+    position: absolute;
+    top: 3px;
+    width: 3px;
+    height: 24px;
+    margin-left: -1px;
+    border-radius: 2px;
+    background: #c47f2c;
+    box-shadow: 0 0 0 2px white;
+}
+
+.weight-value {
+    position: absolute;
+    top: 6px;
+    color: #24342d;
+    font-size: 13px;
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+/* ---------- table ---------- */
+
+.table-scroll {
+    overflow-x: auto;
+}
+
+.bandit-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 14px;
+}
+
+.bandit-table th,
+.bandit-table td {
+    padding: 11px 12px;
+    text-align: right;
+    border-bottom: 1px solid #eeeee8;
+    white-space: nowrap;
+    color: #24342d;
+}
+
+.bandit-table thead th {
+    color: #6c756e;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.bandit-table th:first-child {
+    text-align: left;
+}
+
+.bandit-table tbody th a {
+    color: #183d32;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.bandit-table tbody th small {
+    display: block;
+    color: #6c756e;
+    font-weight: 400;
+    font-size: 12px;
+}
+
+.live-rating {
+    font-weight: 600;
+}
+
+.live-rating small {
+    font-size: 12px;
+    font-weight: 500;
+    color: #6c756e;
+}
+
+.empty-note {
+    margin-top: 14px;
+}
+
+/* ---------- events ---------- */
+
+.event-list {
+    list-style: none;
+    display: grid;
+    gap: 2px;
+}
+
+.event-list li {
+    display: flex;
+    justify-content: space-between;
+    gap: 16px;
+    padding: 10px 0;
+    border-bottom: 1px solid #f0f0ea;
+    font-size: 14px;
+}
+
+.event-what {
+    color: #24342d;
+}
+
+.event-meta {
+    color: #6c756e;
+    font-size: 13px;
+    white-space: nowrap;
+}
+
+/* ---------- tooltip ---------- */
+
+.chart-tooltip {
+    position: fixed;
+    z-index: 30;
+    display: grid;
+    gap: 2px;
+    max-width: 280px;
+    padding: 9px 12px;
+    background: #183d32;
+    color: white;
+    border-radius: 6px;
+    font-size: 12px;
+    pointer-events: none;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, .15);
+}
+
+.chart-tooltip strong {
+    font-size: 15px;
+}
+
+.chart-tooltip[hidden] {
+    display: none;
+}
+
+@media (max-width: 900px) {
+    .bandit-steps {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .what-if {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 560px) {
+    .bandit-steps {
+        grid-template-columns: 1fr;
+    }
+
+    .bandit-card {
+        padding: 20px;
+    }
+
+    .weight-row {
+        grid-template-columns: 1fr;
+        gap: 2px;
+    }
+
+    .event-list li {
+        flex-direction: column;
+        gap: 2px;
+    }
+}

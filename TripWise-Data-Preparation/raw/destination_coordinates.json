@@ -1,0 +1,2082 @@
+{
+  "1": {
+    "lat": 17.6935526,
+    "lon": 83.2921297,
+    "display_name": "Visakhapatnam, Visakhapatnam Urban Mandal, Visakhapatnam District, Andhra Pradesh, 530001, India",
+    "osm_type": "node",
+    "osm_id": 245641840,
+    "geocoder": "Nominatim"
+  },
+  "2": {
+    "lat": 18.323442,
+    "lon": 82.8805825,
+    "display_name": "Araku Valley, Araku Valley Mandal, Alluri Sitharama Raju District, Andhra Pradesh, 531149, India",
+    "osm_type": "node",
+    "osm_id": 1341380743,
+    "geocoder": "Nominatim"
+  },
+  "3": {
+    "lat": 18.2939056,
+    "lon": 83.0597306,
+    "display_name": "Borra Caves, Borra Caves Road, Koltiguda, Eguvamamidi, Ananthagiri Mandal, Alluri Sitharama Raju District, Andhra Pradesh, 531150, India",
+    "osm_type": "node",
+    "osm_id": 4325539761,
+    "geocoder": "Nominatim"
+  },
+  "4": {
+    "lat": 13.8031581,
+    "lon": 77.6097474,
+    "display_name": "Lepakshi, Lepakshi Mandal, Sri Sathya Sai District, Andhra Pradesh, 515331, India",
+    "osm_type": "node",
+    "osm_id": 3181622497,
+    "geocoder": "Nominatim"
+  },
+  "5": {
+    "lat": 14.8149942,
+    "lon": 78.2870012,
+    "display_name": "Gandikota, Jammalamadugu Mandal, YSR  Kadapa District, Andhra Pradesh, 516434, India",
+    "osm_type": "node",
+    "osm_id": 2062017043,
+    "geocoder": "Nominatim"
+  },
+  "6": {
+    "lat": 16.0750457,
+    "lon": 78.8725703,
+    "display_name": "Srisailam, Srisailam Mandal, Nandyal District, Andhra Pradesh, 518101, India",
+    "osm_type": "node",
+    "osm_id": 571512844,
+    "geocoder": "Nominatim"
+  },
+  "7": {
+    "lat": 16.5191525,
+    "lon": 80.6238204,
+    "display_name": "Vijayawada, Vijayawada Urban Mandal, NTR District, Andhra Pradesh, 520001, India",
+    "osm_type": "node",
+    "osm_id": 1880441437,
+    "geocoder": "Nominatim"
+  },
+  "8": {
+    "lat": 13.6508702,
+    "lon": 78.3965255,
+    "display_name": "Horsley Hills, Mogasalamarri, Beerangi Kothakota Mandal, Annamayya, Andhra Pradesh, India",
+    "osm_type": "node",
+    "osm_id": 732234962,
+    "geocoder": "Nominatim"
+  },
+  "9": {
+    "lat": 27.594917,
+    "lon": 91.8717153,
+    "display_name": "Tawang, Tawang Circle, Tawang district, Arunachal Pradesh, 790104, India",
+    "osm_type": "node",
+    "osm_id": 342097760,
+    "geocoder": "Nominatim"
+  },
+  "10": {
+    "lat": 27.6091037,
+    "lon": 93.8315973,
+    "display_name": "Ziro Valley School, NH13, Silyo, Old Ziro, Old Ziro SDO, Lower Subansiri, Arunachal Pradesh, 791120, India",
+    "osm_type": "node",
+    "osm_id": 4483805863,
+    "geocoder": "Nominatim"
+  },
+  "11": {
+    "lat": 27.36008,
+    "lon": 92.24121,
+    "display_name": "Dirang, Dirang ADC, West Kameng, Arunachal Pradesh, 790101, India",
+    "osm_type": "node",
+    "osm_id": 342098150,
+    "geocoder": "Nominatim"
+  },
+  "12": {
+    "lat": 27.4708813,
+    "lon": 96.5552426,
+    "display_name": "Namdapha National Park / Tiger Reserve, Miao ADC, Changlang, Arunachal Pradesh, India",
+    "osm_type": "way",
+    "osm_id": 126752611,
+    "geocoder": "Nominatim"
+  },
+  "13": {
+    "lat": 27.264445,
+    "lon": 92.4206519,
+    "display_name": "Bomdila, Bomdila HQ, West Kameng, Arunachal Pradesh, 790001, India",
+    "osm_type": "node",
+    "osm_id": 342097673,
+    "geocoder": "Nominatim"
+  },
+  "14": {
+    "lat": 28.5987453,
+    "lon": 94.1335827,
+    "display_name": "Mechuka, Mechuka ADC, Shi Yomi, Arunachal Pradesh, 791003, India",
+    "osm_type": "node",
+    "osm_id": 342099777,
+    "geocoder": "Nominatim"
+  },
+  "15": {
+    "lat": 28.0589676,
+    "lon": 95.3324944,
+    "display_name": "Pasighat, Pasighat HQ, East Siang district, Arunachal Pradesh, 791102, India",
+    "osm_type": "node",
+    "osm_id": 5228170550,
+    "geocoder": "Nominatim"
+  },
+  "16": {
+    "lat": 27.0979659,
+    "lon": 93.6237291,
+    "display_name": "Itanagar, Itanagar EAC, Papum Pare, Arunachal Pradesh, 791111, India",
+    "osm_type": "node",
+    "osm_id": 245756095,
+    "geocoder": "Nominatim"
+  },
+  "17": {
+    "lat": 26.6581047,
+    "lon": 93.3927441,
+    "display_name": "Kaziranga National Park, Bokakhat, Golaghat, Assam, India",
+    "osm_type": "relation",
+    "osm_id": 9483703,
+    "geocoder": "Nominatim"
+  },
+  "18": {
+    "lat": 26.1805978,
+    "lon": 91.753943,
+    "display_name": "Guwahati, Kamrup Metropolitan, Assam, 781001, India",
+    "osm_type": "node",
+    "osm_id": 566672802,
+    "geocoder": "Nominatim"
+  },
+  "19": {
+    "lat": 27.0219529,
+    "lon": 94.327423,
+    "display_name": "Majuli, Assam, India",
+    "osm_type": "relation",
+    "osm_id": 9521299,
+    "geocoder": "Nominatim"
+  },
+  "20": {
+    "lat": 26.7227946,
+    "lon": 90.977888,
+    "display_name": "Manas National Park, Barnagar, Baksa, Assam, India",
+    "osm_type": "way",
+    "osm_id": 126713905,
+    "geocoder": "Nominatim"
+  },
+  "21": {
+    "lat": 26.9834936,
+    "lon": 94.6394226,
+    "display_name": "Sivasagar, Sibsagar, Sivasagar, Assam, 785640, India",
+    "osm_type": "node",
+    "osm_id": 245755348,
+    "geocoder": "Nominatim"
+  },
+  "23": {
+    "lat": 26.2594006,
+    "lon": 91.984768,
+    "display_name": "Pobitora (Bura Mayang) Wildlife Sanctuary, Sanaka, Mayong, Marigaon, Assam, India",
+    "osm_type": "way",
+    "osm_id": 120581332,
+    "geocoder": "Nominatim"
+  },
+  "24": {
+    "lat": 25.1825103,
+    "lon": 92.8984045,
+    "display_name": "Haflong, Dima Hasao, Assam, India",
+    "osm_type": "relation",
+    "osm_id": 10052294,
+    "geocoder": "Nominatim"
+  },
+  "25": {
+    "lat": 27.6855209,
+    "lon": 95.3947507,
+    "display_name": "Dibru-Saikhowa National Park, Tinsukia, Assam, India",
+    "osm_type": "way",
+    "osm_id": 120851795,
+    "geocoder": "Nominatim"
+  },
+  "26": {
+    "lat": 24.6817365,
+    "lon": 84.968231,
+    "display_name": "Indian Institute of Management Bodh Gaya, Gaya-Dobhi-Road, Bodhgaya, Gaya, Bihar, 824231, India",
+    "osm_type": "way",
+    "osm_id": 1530871991,
+    "geocoder": "Nominatim"
+  },
+  "27": {
+    "lat": 25.1364914,
+    "lon": 85.4436546,
+    "display_name": "Nalanda, Kapatia, Silao, Nalanda, Bihar, 803111, India",
+    "osm_type": "way",
+    "osm_id": 217765474,
+    "geocoder": "Nominatim"
+  },
+  "28": {
+    "lat": 25.0299973,
+    "lon": 85.4207368,
+    "display_name": "Rajgir, Nalanda, Bihar, India",
+    "osm_type": "way",
+    "osm_id": 335736609,
+    "geocoder": "Nominatim"
+  },
+  "29": {
+    "lat": 25.6093239,
+    "lon": 85.1235252,
+    "display_name": "Patna, Patna Rural, Patna, Bihar, India",
+    "osm_type": "relation",
+    "osm_id": 21860173,
+    "geocoder": "Nominatim"
+  },
+  "30": {
+    "lat": 25.7491703,
+    "lon": 85.3972164,
+    "display_name": "Vaishali, Bihar, India",
+    "osm_type": "relation",
+    "osm_id": 1960289,
+    "geocoder": "Nominatim"
+  },
+  "31": {
+    "lat": 27.3710108,
+    "lon": 84.2935616,
+    "display_name": "Valmiki WLS/Tiger Reserve, Ramnagar, West Champaran, Bihar, India",
+    "osm_type": "relation",
+    "osm_id": 2640060,
+    "geocoder": "Nominatim"
+  },
+  "32": {
+    "lat": 25.2889002,
+    "lon": 87.1506802,
+    "display_name": "Vikramshila Gangetic Dolphin WLS, Ismailpur, Bhagalpur, Bihar, India",
+    "osm_type": "way",
+    "osm_id": 668848106,
+    "geocoder": "Nominatim"
+  },
+  "34": {
+    "lat": 19.0867339,
+    "lon": 82.0251886,
+    "display_name": "State Bank of India, NH30;NH63, Jagdalpur, Jagdalpur Tahsil, Bastar, Chhattisgarh, 494001, India",
+    "osm_type": "node",
+    "osm_id": 6110306698,
+    "geocoder": "Nominatim"
+  },
+  "35": {
+    "lat": 18.8339836,
+    "lon": 82.0201053,
+    "display_name": "Kanger Ghati National Park, Chamrupara, Darbha Tahsil, Bastar, Chhattisgarh, India",
+    "osm_type": "way",
+    "osm_id": 680051181,
+    "geocoder": "Nominatim"
+  },
+  "36": {
+    "lat": 21.3470248,
+    "lon": 82.1846857,
+    "display_name": "Sirpur, Mahasamund Tahsil, Mahasamund, Chhattisgarh, 493558, India",
+    "osm_type": "node",
+    "osm_id": 4547312473,
+    "geocoder": "Nominatim"
+  },
+  "37": {
+    "lat": 21.2380912,
+    "lon": 81.6336993,
+    "display_name": "Raipur, Raipur Tahsil, Raipur, Chhattisgarh, 493332, India",
+    "osm_type": "node",
+    "osm_id": 5308437250,
+    "geocoder": "Nominatim"
+  },
+  "39": {
+    "lat": 22.7964591,
+    "lon": 83.3061887,
+    "display_name": "Mainpat Tahsil, Surguja, Chhattisgarh, India",
+    "osm_type": "relation",
+    "osm_id": 9907835,
+    "geocoder": "Nominatim"
+  },
+  "42": {
+    "lat": 15.012796,
+    "lon": 74.0219498,
+    "display_name": "Palolem, Canacona, Kushavati, Goa, 403702, India",
+    "osm_type": "node",
+    "osm_id": 2122430557,
+    "geocoder": "Nominatim"
+  },
+  "43": {
+    "lat": 15.5023329,
+    "lon": 73.9117432,
+    "display_name": "Old Goa, Tiswadi, North Goa, Goa, 403402, India",
+    "osm_type": "node",
+    "osm_id": 245632163,
+    "geocoder": "Nominatim"
+  },
+  "45": {
+    "lat": 15.3156176,
+    "lon": 74.3142493,
+    "display_name": "Dudhsagar Falls, Dharbandora, Kushavati, Goa, India",
+    "osm_type": "node",
+    "osm_id": 1241285499,
+    "geocoder": "Nominatim"
+  },
+  "46": {
+    "lat": 15.3519463,
+    "lon": 73.7772301,
+    "display_name": "Grandi Island, South Goa, Goa, India",
+    "osm_type": "way",
+    "osm_id": 19852717,
+    "geocoder": "Nominatim"
+  },
+  "47": {
+    "lat": 15.0411042,
+    "lon": 73.9882421,
+    "display_name": "Agonda, Canacona, Kushavati, Goa, 403702, India",
+    "osm_type": "node",
+    "osm_id": 6120107630,
+    "geocoder": "Nominatim"
+  },
+  "49": {
+    "lat": 23.7905519,
+    "lon": 70.4966137,
+    "display_name": "Rann of Kutch, Gujarat, India",
+    "osm_type": "relation",
+    "osm_id": 5448448,
+    "geocoder": "Nominatim"
+  },
+  "50": {
+    "lat": 21.0915475,
+    "lon": 70.8086344,
+    "display_name": "Gir National Park, Visavadar Taluka, Junagadh, Gujarat, India",
+    "osm_type": "relation",
+    "osm_id": 21061186,
+    "geocoder": "Nominatim"
+  },
+  "51": {
+    "lat": 23.0215374,
+    "lon": 72.5800568,
+    "display_name": "Ahmedabad, Gujarat, 380001, India",
+    "osm_type": "node",
+    "osm_id": 245711197,
+    "geocoder": "Nominatim"
+  },
+  "52": {
+    "lat": 23.8589305,
+    "lon": 72.10173,
+    "display_name": "Rani-ki-Vav (Queen's Stepwell), NH68, Patan, Patan Taluka, Patan, Gujarat, 384265, India",
+    "osm_type": "way",
+    "osm_id": 673179151,
+    "geocoder": "Nominatim"
+  },
+  "53": {
+    "lat": 20.8957174,
+    "lon": 70.4080467,
+    "display_name": "Somnath, NH51, Somnath, Veraval, Patan Veraval Taluka, Gir Somnath, Gujarat, 362265, India",
+    "osm_type": "node",
+    "osm_id": 918556470,
+    "geocoder": "Nominatim"
+  },
+  "54": {
+    "lat": 22.2424747,
+    "lon": 68.9671448,
+    "display_name": "Devbhumi Dwarka, Okhamandal Taluka, Devbhumi Dwaraka, Gujarat, 361335, India",
+    "osm_type": "way",
+    "osm_id": 91573194,
+    "geocoder": "Nominatim"
+  },
+  "55": {
+    "lat": 22.4832847,
+    "lon": 73.5330746,
+    "display_name": "Champaner-Pavagadh Archaeological Park, Pavagadh Hills Road, Manchi Haveli, Pavagadh, Halol Taluka, Panchmahal, Gujarat, 389360, India",
+    "osm_type": "node",
+    "osm_id": 4547356590,
+    "geocoder": "Nominatim"
+  },
+  "56": {
+    "lat": 20.579669,
+    "lon": 73.7478878,
+    "display_name": "Saputara, Ahava Taluka, Dang, Gujarat, 394720, India",
+    "osm_type": "node",
+    "osm_id": 2283805036,
+    "geocoder": "Nominatim"
+  },
+  "57": {
+    "lat": 23.8750114,
+    "lon": 70.2179591,
+    "display_name": "ધોળાવીરા, Bhachau Taluka, Kutch, Gujarat, 370165, India",
+    "osm_type": "node",
+    "osm_id": 1421958769,
+    "geocoder": "Nominatim"
+  },
+  "58": {
+    "lat": 22.2973142,
+    "lon": 73.1942567,
+    "display_name": "Vadodara, Vadodara Rural Taluka, Vadodara, Gujarat, 390001, India",
+    "osm_type": "node",
+    "osm_id": 2022807192,
+    "geocoder": "Nominatim"
+  },
+  "59": {
+    "lat": 23.9531558,
+    "lon": 73.2815255,
+    "display_name": "Vijaynagar (Polo) Forest, Vijayanagar Taluka, Sabarkantha, Gujarat, India",
+    "osm_type": "way",
+    "osm_id": 566643558,
+    "geocoder": "Nominatim"
+  },
+  "60": {
+    "lat": 29.9693747,
+    "lon": 76.8482787,
+    "display_name": "Kurukshetra, Thanesar, Kurukshetra, Haryana, 136118, India",
+    "osm_type": "node",
+    "osm_id": 245769169,
+    "geocoder": "Nominatim"
+  },
+  "61": {
+    "lat": 28.4646148,
+    "lon": 77.0299194,
+    "display_name": "Gurugram, Haryana, 122001, India",
+    "osm_type": "node",
+    "osm_id": 2718939516,
+    "geocoder": "Nominatim"
+  },
+  "62": {
+    "lat": 28.4600139,
+    "lon": 76.888971,
+    "display_name": "Sultanpur National Park, Farrukhnagar, Gurugram, Haryana, India",
+    "osm_type": "relation",
+    "osm_id": 21132682,
+    "geocoder": "Nominatim"
+  },
+  "63": {
+    "lat": 30.7923402,
+    "lon": 76.9117525,
+    "display_name": "Yadavindra Gardens, Pinjore, Kalka, Panchkula, Haryana, India",
+    "osm_type": "way",
+    "osm_id": 138959019,
+    "geocoder": "Nominatim"
+  },
+  "64": {
+    "lat": 30.7046579,
+    "lon": 76.9544712,
+    "display_name": "Morni Hills (Khol-Hi-Raitan) WLS, Barwala, Panchkula, Haryana, India",
+    "osm_type": "way",
+    "osm_id": 668498256,
+    "geocoder": "Nominatim"
+  },
+  "65": {
+    "lat": 32.2454608,
+    "lon": 77.1872926,
+    "display_name": "Manali, Kullu, Himachal Pradesh, 175131, India",
+    "osm_type": "node",
+    "osm_id": 245773022,
+    "geocoder": "Nominatim"
+  },
+  "66": {
+    "lat": 31.1040393,
+    "lon": 77.1707923,
+    "display_name": "Shimla, Shimla (urban), Shimla, Himachal Pradesh, 171001, India",
+    "osm_type": "node",
+    "osm_id": 316417040,
+    "geocoder": "Nominatim"
+  },
+  "71": {
+    "lat": 31.9578974,
+    "lon": 77.1089232,
+    "display_name": "Kullu, Himachal Pradesh, 175101, India",
+    "osm_type": "node",
+    "osm_id": 287468687,
+    "geocoder": "Nominatim"
+  },
+  "72": {
+    "lat": 30.8999479,
+    "lon": 76.9619744,
+    "display_name": "Kasauli, Solan, Himachal Pradesh, 173204, India",
+    "osm_type": "node",
+    "osm_id": 3209419734,
+    "geocoder": "Nominatim"
+  },
+  "73": {
+    "lat": 32.0472187,
+    "lon": 76.7406502,
+    "display_name": "Bir Billing Road, Bir Khas, Billing, Bir, Baijnath, Kangra, Himachal Pradesh, 176077, India",
+    "osm_type": "way",
+    "osm_id": 43165949,
+    "geocoder": "Nominatim"
+  },
+  "74": {
+    "lat": 31.7968335,
+    "lon": 77.7239269,
+    "display_name": "Great Himalayan National Park, Bhuntar, Kullu, Himachal Pradesh, India",
+    "osm_type": "relation",
+    "osm_id": 8815513,
+    "geocoder": "Nominatim"
+  },
+  "77": {
+    "lat": 23.3700501,
+    "lon": 85.3250387,
+    "display_name": "Ranchi, Kanke, Ranchi, Jharkhand, 834001, India",
+    "osm_type": "node",
+    "osm_id": 2510123017,
+    "geocoder": "Nominatim"
+  },
+  "78": {
+    "lat": 23.4745963,
+    "lon": 84.2677594,
+    "display_name": "Netarhat, Mahuadanr, Latehar, Jharkhand, 835218, India",
+    "osm_type": "node",
+    "osm_id": 245713788,
+    "geocoder": "Nominatim"
+  },
+  "79": {
+    "lat": 23.7163975,
+    "lon": 84.1900704,
+    "display_name": "Betla National Park, Barwadih, Latehar, Jharkhand, 844118, India",
+    "osm_type": "way",
+    "osm_id": 667664511,
+    "geocoder": "Nominatim"
+  },
+  "80": {
+    "lat": 24.4898318,
+    "lon": 86.6990182,
+    "display_name": "Deoghar, Jharkhand, 814112, India",
+    "osm_type": "node",
+    "osm_id": 245723288,
+    "geocoder": "Nominatim"
+  },
+  "81": {
+    "lat": 22.8015194,
+    "lon": 86.2029579,
+    "display_name": "Jamshedpur, Golmuri-Cum-Jugsalai, East Singhbhum, Jharkhand, 831001, India",
+    "osm_type": "node",
+    "osm_id": 566174729,
+    "geocoder": "Nominatim"
+  },
+  "82": {
+    "lat": 23.9633131,
+    "lon": 86.1321895,
+    "display_name": "Shikharji, NH19, Bātto, Dumri, Giridih, Jharkhand, 828401, India",
+    "osm_type": "way",
+    "osm_id": 1013206474,
+    "geocoder": "Nominatim"
+  },
+  "83": {
+    "lat": 12.9767936,
+    "lon": 77.590082,
+    "display_name": "Bengaluru, Bangalore North, Bengaluru Urban, Karnataka, India",
+    "osm_type": "relation",
+    "osm_id": 7902476,
+    "geocoder": "Nominatim"
+  },
+  "84": {
+    "lat": 12.3041464,
+    "lon": 76.6529521,
+    "display_name": "Mysuru, Mysuru taluk, Mysuru District, Karnataka, 570001, India",
+    "osm_type": "relation",
+    "osm_id": 19125269,
+    "geocoder": "Nominatim"
+  },
+  "85": {
+    "lat": 15.3358,
+    "lon": 76.4610201,
+    "display_name": "Hampi, Hosapete taluk, Vijayanagara, Karnataka, 583239, India",
+    "osm_type": "node",
+    "osm_id": 345110048,
+    "geocoder": "Nominatim"
+  },
+  "86": {
+    "lat": 12.4245184,
+    "lon": 75.7351168,
+    "display_name": "IDBI Bank, College Road, Madikeri, Madikeri taluku, Kodagu, Karnataka, 571201, India",
+    "osm_type": "node",
+    "osm_id": 1162923420,
+    "geocoder": "Nominatim"
+  },
+  "87": {
+    "lat": 13.4058699,
+    "lon": 75.638758,
+    "display_name": "Chikkamagaluru, Karnataka, India",
+    "osm_type": "relation",
+    "osm_id": 2020603,
+    "geocoder": "Nominatim"
+  },
+  "88": {
+    "lat": 14.5439629,
+    "lon": 74.3184418,
+    "display_name": "Gokarna, Kumata taluk, Uttara Kannada, Karnataka, 581326, India",
+    "osm_type": "node",
+    "osm_id": 245628061,
+    "geocoder": "Nominatim"
+  },
+  "90": {
+    "lat": 12.0140065,
+    "lon": 76.4152088,
+    "display_name": "Kabini, Karnataka, India",
+    "osm_type": "relation",
+    "osm_id": 3628542,
+    "geocoder": "Nominatim"
+  },
+  "91": {
+    "lat": 11.7866822,
+    "lon": 76.4206959,
+    "display_name": "Bandipur National Park, Gundlupet taluk, Chamarajanagar, Karnataka, India",
+    "osm_type": "way",
+    "osm_id": 159049291,
+    "geocoder": "Nominatim"
+  },
+  "93": {
+    "lat": 15.3410864,
+    "lon": 75.1197114,
+    "display_name": "Murudeshwar Ceramics , Padmaraj Nagar, Hubballi, Hubballi Urban Taluku, Dharwad, Karnataka, 580020, India",
+    "osm_type": "way",
+    "osm_id": 112381933,
+    "geocoder": "Nominatim"
+  },
+  "94": {
+    "lat": 14.2292983,
+    "lon": 74.8123093,
+    "display_name": "Jog Falls, Kargal, Sagara taluk, Shimoga, Karnataka, India",
+    "osm_type": "node",
+    "osm_id": 459795464,
+    "geocoder": "Nominatim"
+  },
+  "95": {
+    "lat": 15.2490284,
+    "lon": 74.6236037,
+    "display_name": "Dandeli, Dandeli taluku, Uttara Kannada, Karnataka, 581325, India",
+    "osm_type": "node",
+    "osm_id": 612546262,
+    "geocoder": "Nominatim"
+  },
+  "96": {
+    "lat": 10.0869959,
+    "lon": 77.0600915,
+    "display_name": "Munnar, Devikulam, Idukki, Kerala, 685612, India",
+    "osm_type": "node",
+    "osm_id": 3870703092,
+    "geocoder": "Nominatim"
+  },
+  "98": {
+    "lat": 9.9679032,
+    "lon": 76.2444378,
+    "display_name": "Kochi, Ernakulam, Kerala, 682001, India",
+    "osm_type": "node",
+    "osm_id": 3862624198,
+    "geocoder": "Nominatim"
+  },
+  "99": {
+    "lat": 8.7340434,
+    "lon": 76.7252855,
+    "display_name": "Varkala, Thiruvananthapuram, Kerala, 695141, India",
+    "osm_type": "node",
+    "osm_id": 1185039574,
+    "geocoder": "Nominatim"
+  },
+  "100": {
+    "lat": 8.3902593,
+    "lon": 76.9785152,
+    "display_name": "Kovalam, Neyyattinkara, Thiruvananthapuram, Kerala, 695527, India",
+    "osm_type": "node",
+    "osm_id": 304916587,
+    "geocoder": "Nominatim"
+  },
+  "101": {
+    "lat": 9.5771973,
+    "lon": 77.1798687,
+    "display_name": "Periyar Tiger Reserve, East Division, Thekkady, Ticket Counter Boat Landing, Kumily - Thekkady Road, 1st Mile, Thekkady, Peerumade, Idukki, Kerala, 685509, India",
+    "osm_type": "way",
+    "osm_id": 872144683,
+    "geocoder": "Nominatim"
+  },
+  "102": {
+    "lat": 11.7151291,
+    "lon": 76.1271185,
+    "display_name": "Wayanad, Kerala, India",
+    "osm_type": "relation",
+    "osm_id": 2018203,
+    "geocoder": "Nominatim"
+  },
+  "103": {
+    "lat": 9.5960545,
+    "lon": 76.4305378,
+    "display_name": "Kumarakom, Kottayam, Kerala, 686563, India",
+    "osm_type": "node",
+    "osm_id": 245584504,
+    "geocoder": "Nominatim"
+  },
+  "104": {
+    "lat": 8.4882267,
+    "lon": 76.947551,
+    "display_name": "Thiruvananthapuram, Kerala, 695001, India",
+    "osm_type": "node",
+    "osm_id": 245581432,
+    "geocoder": "Nominatim"
+  },
+  "105": {
+    "lat": 12.395725,
+    "lon": 75.0371916,
+    "display_name": "Bekal, Hosdurg, Kasaragod, Kerala, 671316, India",
+    "osm_type": "node",
+    "osm_id": 654011434,
+    "geocoder": "Nominatim"
+  },
+  "106": {
+    "lat": 10.2847989,
+    "lon": 76.5691181,
+    "display_name": "Athirappilly and Vazhachal Waterfalls, Aluva, Ernakulam, Kerala, India",
+    "osm_type": "node",
+    "osm_id": 2013145760,
+    "geocoder": "Nominatim"
+  },
+  "107": {
+    "lat": 9.6885988,
+    "lon": 76.9068551,
+    "display_name": "Vagamon, Peerumade, Idukki, Kerala, 685503, India",
+    "osm_type": "node",
+    "osm_id": 2909519387,
+    "geocoder": "Nominatim"
+  },
+  "108": {
+    "lat": 10.4786969,
+    "lon": 76.2736512,
+    "display_name": "Thrissur, Kerala, India",
+    "osm_type": "relation",
+    "osm_id": 2018177,
+    "geocoder": "Nominatim"
+  },
+  "109": {
+    "lat": 24.8515132,
+    "lon": 79.9259786,
+    "display_name": "Khajuraho, Rajnagar Tahsil, Chhatarpur, Madhya Pradesh, 471606, India",
+    "osm_type": "node",
+    "osm_id": 568438817,
+    "geocoder": "Nominatim"
+  },
+  "111": {
+    "lat": 23.6444125,
+    "lon": 81.0245023,
+    "display_name": "Bandhavgarh National Park, Manpur Tahsil, Umaria, Madhya Pradesh, 484661, India",
+    "osm_type": "relation",
+    "osm_id": 15694340,
+    "geocoder": "Nominatim"
+  },
+  "112": {
+    "lat": 21.6950552,
+    "lon": 79.2487702,
+    "display_name": "Pench National Park, Ramtek Taluka, Nagpur, Maharashtra, India",
+    "osm_type": "way",
+    "osm_id": 155466998,
+    "geocoder": "Nominatim"
+  },
+  "113": {
+    "lat": 23.1885131,
+    "lon": 75.7716562,
+    "display_name": "Ujjain, Ujjain NagarTahsil, Ujjain, Madhya Pradesh, 456001, India",
+    "osm_type": "node",
+    "osm_id": 245712057,
+    "geocoder": "Nominatim"
+  },
+  "114": {
+    "lat": 25.3528706,
+    "lon": 78.6402465,
+    "display_name": "Orchha, Orchha Tahsil, Niwari, Madhya Pradesh, 472246, India",
+    "osm_type": "node",
+    "osm_id": 82799649,
+    "geocoder": "Nominatim"
+  },
+  "115": {
+    "lat": 23.4876339,
+    "lon": 77.7360676,
+    "display_name": "Sanchi, Vidisha Road, Sanchi, Raisen Tahsil, Raisen, Madhya Pradesh, 464661, India",
+    "osm_type": "node",
+    "osm_id": 1124758497,
+    "geocoder": "Nominatim"
+  },
+  "116": {
+    "lat": 22.3397517,
+    "lon": 75.4054509,
+    "display_name": "Mandu, Pithampur Tahsil, Dhar, Madhya Pradesh, India",
+    "osm_type": "relation",
+    "osm_id": 16632784,
+    "geocoder": "Nominatim"
+  },
+  "117": {
+    "lat": 22.4736824,
+    "lon": 78.4360537,
+    "display_name": "Pachmarhi, Pipariya Tahsil, Narmadapuram, Madhya Pradesh, 461881, India",
+    "osm_type": "node",
+    "osm_id": 2213255853,
+    "geocoder": "Nominatim"
+  },
+  "118": {
+    "lat": 23.2584857,
+    "lon": 77.401989,
+    "display_name": "Bhopal, Huzur Tahsil, Bhopal, Madhya Pradesh, 462001, India",
+    "osm_type": "node",
+    "osm_id": 245712627,
+    "geocoder": "Nominatim"
+  },
+  "119": {
+    "lat": 26.2037247,
+    "lon": 78.1573628,
+    "display_name": "Gwalior, Gird Tahsil, Gwalior, Madhya Pradesh, 474001, India",
+    "osm_type": "node",
+    "osm_id": 568412253,
+    "geocoder": "Nominatim"
+  },
+  "120": {
+    "lat": 22.177435,
+    "lon": 75.5873514,
+    "display_name": "Maheshwar, Maheshwar Tahsil, Khargone, Madhya Pradesh, 451224, India",
+    "osm_type": "node",
+    "osm_id": 245703270,
+    "geocoder": "Nominatim"
+  },
+  "121": {
+    "lat": 19.054999,
+    "lon": 72.8692035,
+    "display_name": "Mumbai, Mumbai Suburban District, Maharashtra, India",
+    "osm_type": "relation",
+    "osm_id": 7888990,
+    "geocoder": "Nominatim"
+  },
+  "122": {
+    "lat": 20.5524497,
+    "lon": 75.6994201,
+    "display_name": "Ajanta Caves, NH753F, Phardapur, Soegaon, Chhatrapati Sambhajinagar, Maharashtra, 431118, India",
+    "osm_type": "way",
+    "osm_id": 115567314,
+    "geocoder": "Nominatim"
+  },
+  "123": {
+    "lat": 20.0267525,
+    "lon": 75.1775152,
+    "display_name": "Ellora Caves, Beed Chalisgaon, Ellora, Khuldabad, Chhatrapati Sambhajinagar, Maharashtra, India",
+    "osm_type": "way",
+    "osm_id": 115566920,
+    "geocoder": "Nominatim"
+  },
+  "124": {
+    "lat": 18.7503694,
+    "lon": 73.4069436,
+    "display_name": "Lonavala, Mahatma Gandhi Road, Summer Hill, Lonavala, Mawal Subdistrict, Pune, Maharashtra, 410400, India",
+    "osm_type": "node",
+    "osm_id": 276569986,
+    "geocoder": "Nominatim"
+  },
+  "125": {
+    "lat": 17.9242764,
+    "lon": 73.6575799,
+    "display_name": "Mahabaleshwar, Satara, Maharashtra, 412806, India",
+    "osm_type": "node",
+    "osm_id": 912111421,
+    "geocoder": "Nominatim"
+  },
+  "126": {
+    "lat": 18.5213738,
+    "lon": 73.8545071,
+    "display_name": "Pune, Pune City Subdistrict, Pune, Maharashtra, 411001, India",
+    "osm_type": "node",
+    "osm_id": 16174445,
+    "geocoder": "Nominatim"
+  },
+  "127": {
+    "lat": 18.6498427,
+    "lon": 72.8765469,
+    "display_name": "Alibag, Alibag Taluka, Raigad, Maharashtra, 402200, India",
+    "osm_type": "node",
+    "osm_id": 628932479,
+    "geocoder": "Nominatim"
+  },
+  "128": {
+    "lat": 20.2670283,
+    "lon": 79.4945193,
+    "display_name": "Tadoba Andhari National Park/Tiger Reserve, Sindewahi Taluka, Chandrapur, Maharashtra, India",
+    "osm_type": "way",
+    "osm_id": 679249389,
+    "geocoder": "Nominatim"
+  },
+  "129": {
+    "lat": 18.2358199,
+    "lon": 73.4455222,
+    "display_name": "रायगड, Raigad Fort Trail, Hirkaniwadi, Mahad Taluka, Raigad, Maharashtra, 402305, India",
+    "osm_type": "way",
+    "osm_id": 604528475,
+    "geocoder": "Nominatim"
+  },
+  "130": {
+    "lat": 16.006814,
+    "lon": 73.4918404,
+    "display_name": "Tarkarli, Malvan Taluka, Sindhudurg, Maharashtra, 416605, India",
+    "osm_type": "node",
+    "osm_id": 342119716,
+    "geocoder": "Nominatim"
+  },
+  "131": {
+    "lat": 20.0112475,
+    "lon": 73.7902364,
+    "display_name": "Nashik, Nashik Subdistrict, Nashik, Maharashtra, 422001, India",
+    "osm_type": "node",
+    "osm_id": 245686763,
+    "geocoder": "Nominatim"
+  },
+  "132": {
+    "lat": 19.7668121,
+    "lon": 74.4754386,
+    "display_name": "Shirdi, Rahta, Ahilyanagar District, Maharashtra, 423109, India",
+    "osm_type": "node",
+    "osm_id": 4861569311,
+    "geocoder": "Nominatim"
+  },
+  "134": {
+    "lat": 24.5584253,
+    "lon": 93.8132376,
+    "display_name": "Loktak Lake, Karang, Nambol block, Bishnupur block, Bishnupur district, Manipur, India",
+    "osm_type": "relation",
+    "osm_id": 9207024,
+    "geocoder": "Nominatim"
+  },
+  "135": {
+    "lat": 24.7991162,
+    "lon": 93.9364419,
+    "display_name": "Imphal, Lamphelpat, Imphal West, Manipur, 795001, India",
+    "osm_type": "node",
+    "osm_id": 569040820,
+    "geocoder": "Nominatim"
+  },
+  "136": {
+    "lat": 25.0978641,
+    "lon": 94.3610713,
+    "display_name": "Ukhrul, Ukhrul subdivision, Ukhrul district, Manipur, 795142, India",
+    "osm_type": "node",
+    "osm_id": 1848134157,
+    "geocoder": "Nominatim"
+  },
+  "137": {
+    "lat": 24.5005506,
+    "lon": 93.7767476,
+    "display_name": "Moirang, Moirang block, Bishnupur district, Manipur, 795133, India",
+    "osm_type": "node",
+    "osm_id": 3881502677,
+    "geocoder": "Nominatim"
+  },
+  "138": {
+    "lat": 24.7547931,
+    "lon": 94.0467274,
+    "display_name": "Andro, Keirao Bitra, Imphal East, Manipur, 795149, India",
+    "osm_type": "node",
+    "osm_id": 6233139095,
+    "geocoder": "Nominatim"
+  },
+  "139": {
+    "lat": 25.5759931,
+    "lon": 91.8827872,
+    "display_name": "Shillong, East Khasi Hills, Meghalaya, 793001, India",
+    "osm_type": "node",
+    "osm_id": 245735780,
+    "geocoder": "Nominatim"
+  },
+  "140": {
+    "lat": 25.2777336,
+    "lon": 91.7292416,
+    "display_name": "Sohra (Cherrapunji), Shella Bholaganj, East Khasi Hills, Meghalaya, 793108, India",
+    "osm_type": "node",
+    "osm_id": 245731299,
+    "geocoder": "Nominatim"
+  },
+  "142": {
+    "lat": 25.1856343,
+    "lon": 92.0215717,
+    "display_name": "Dawki, Amlarem, West Jaintia Hills, Meghalaya, 793109, India",
+    "osm_type": "node",
+    "osm_id": 830103865,
+    "geocoder": "Nominatim"
+  },
+  "143": {
+    "lat": 25.2019507,
+    "lon": 91.9155148,
+    "display_name": "Mawlynnong, Pynursla, East Khasi Hills, Meghalaya, 793110, India",
+    "osm_type": "node",
+    "osm_id": 3178190161,
+    "geocoder": "Nominatim"
+  },
+  "145": {
+    "lat": 25.2075864,
+    "lon": 92.0088404,
+    "display_name": "Shnongpdeng, Pynursla, East Khasi Hills, Meghalaya, India",
+    "osm_type": "node",
+    "osm_id": 6191064769,
+    "geocoder": "Nominatim"
+  },
+  "147": {
+    "lat": 23.7277631,
+    "lon": 92.7179947,
+    "display_name": "Aizawl, Tlangnuam, Aizawl, Mizoram, 796190, India",
+    "osm_type": "node",
+    "osm_id": 245716231,
+    "geocoder": "Nominatim"
+  },
+  "148": {
+    "lat": 23.7291861,
+    "lon": 92.5828745,
+    "display_name": "Reiek, Mamit, Mizoram, India",
+    "osm_type": "relation",
+    "osm_id": 10079749,
+    "geocoder": "Nominatim"
+  },
+  "149": {
+    "lat": 22.6551755,
+    "lon": 93.0465248,
+    "display_name": "Phawngpui Blue Mountain National Park, Thaltlang, Sangau, Lawngtlai, Mizoram, India",
+    "osm_type": "way",
+    "osm_id": 663504914,
+    "geocoder": "Nominatim"
+  },
+  "150": {
+    "lat": 23.6317319,
+    "lon": 93.3493185,
+    "display_name": "Champhai, Champhai district, Mizoram, 796321, India",
+    "osm_type": "relation",
+    "osm_id": 10081134,
+    "geocoder": "Nominatim"
+  },
+  "151": {
+    "lat": 22.2018154,
+    "lon": 92.8891446,
+    "display_name": "Palak Dïl, Tipa, Saiha, Mizoram, India",
+    "osm_type": "way",
+    "osm_id": 244566856,
+    "geocoder": "Nominatim"
+  },
+  "152": {
+    "lat": 25.6618755,
+    "lon": 94.1019156,
+    "display_name": "Kohima, Kohima Sadar, Kohima, Nagaland, 797001, India",
+    "osm_type": "node",
+    "osm_id": 3613137018,
+    "geocoder": "Nominatim"
+  },
+  "153": {
+    "lat": 25.5516751,
+    "lon": 94.1216786,
+    "display_name": "Dzükou Valley road, Viswema, Jakhama, Kohima, Nagaland, 797005, India",
+    "osm_type": "way",
+    "osm_id": 751045581,
+    "geocoder": "Nominatim"
+  },
+  "154": {
+    "lat": 25.6542904,
+    "lon": 94.0220132,
+    "display_name": "Khonoma, Sechu-Zubza, Kohima, Nagaland, 797002, India",
+    "osm_type": "node",
+    "osm_id": 245736456,
+    "geocoder": "Nominatim"
+  },
+  "155": {
+    "lat": 26.4795861,
+    "lon": 94.5105275,
+    "display_name": "Mokokchung, Nagaland, India",
+    "osm_type": "relation",
+    "osm_id": 2027986,
+    "geocoder": "Nominatim"
+  },
+  "156": {
+    "lat": 26.666667,
+    "lon": 95.0,
+    "display_name": "Mon, Nagaland, India",
+    "osm_type": "relation",
+    "osm_id": 2027987,
+    "geocoder": "Nominatim"
+  },
+  "157": {
+    "lat": 19.8076083,
+    "lon": 85.8252538,
+    "display_name": "Puri, Puri (M), Puri, Odisha, 752001, India",
+    "osm_type": "node",
+    "osm_id": 245685894,
+    "geocoder": "Nominatim"
+  },
+  "158": {
+    "lat": 19.9074292,
+    "lon": 86.1420195,
+    "display_name": "Konark, Puri, Odisha, 752111, India",
+    "osm_type": "relation",
+    "osm_id": 10108740,
+    "geocoder": "Nominatim"
+  },
+  "159": {
+    "lat": 20.2602964,
+    "lon": 85.8394521,
+    "display_name": "Bhubaneswar, Bhubaneswar Municipal Corporation, Bhubaneswar (M.Corp.), Khordha, Odisha, 751001, India",
+    "osm_type": "node",
+    "osm_id": 1051669585,
+    "geocoder": "Nominatim"
+  },
+  "160": {
+    "lat": 19.6853195,
+    "lon": 85.2503699,
+    "display_name": "Chilika Lake, Krushna Prasad, Puri, Odisha, India",
+    "osm_type": "relation",
+    "osm_id": 1917079,
+    "geocoder": "Nominatim"
+  },
+  "161": {
+    "lat": 21.8045685,
+    "lon": 86.4221264,
+    "display_name": "Simlipal National Park, Baripada Sadar, Mayurbhanj, Odisha, India",
+    "osm_type": "way",
+    "osm_id": 1396527952,
+    "geocoder": "Nominatim"
+  },
+  "162": {
+    "lat": 20.7195382,
+    "lon": 86.8619116,
+    "display_name": "Bhitarkanika National Park, Rajnagar, Kendrapara, Odisha, India",
+    "osm_type": "relation",
+    "osm_id": 8815438,
+    "geocoder": "Nominatim"
+  },
+  "163": {
+    "lat": 19.2598878,
+    "lon": 84.9051656,
+    "display_name": "Gopalpur, Rangeilunda, Ganjam, Odisha, 761002, India",
+    "osm_type": "node",
+    "osm_id": 2274054487,
+    "geocoder": "Nominatim"
+  },
+  "164": {
+    "lat": 19.9160842,
+    "lon": 84.1164906,
+    "display_name": "Daringbadi, Kandhamal, Odisha, 762104, India",
+    "osm_type": "relation",
+    "osm_id": 10114733,
+    "geocoder": "Nominatim"
+  },
+  "165": {
+    "lat": 19.8853717,
+    "lon": 85.8265431,
+    "display_name": "Raghurajpur, Chandanpur, Puri, Odisha, 752012, India",
+    "osm_type": "node",
+    "osm_id": 4156997240,
+    "geocoder": "Nominatim"
+  },
+  "166": {
+    "lat": 20.5871728,
+    "lon": 84.8616266,
+    "display_name": "Satkosia Tiger Reserve, Purunakot, Angul, Odisha, India",
+    "osm_type": "way",
+    "osm_id": 682775618,
+    "geocoder": "Nominatim"
+  },
+  "167": {
+    "lat": 31.6356659,
+    "lon": 74.8787496,
+    "display_name": "Amritsar, Amritsar I Tahsil, Amritsar, Punjab, 143001, India",
+    "osm_type": "node",
+    "osm_id": 245772397,
+    "geocoder": "Nominatim"
+  },
+  "168": {
+    "lat": 31.2299862,
+    "lon": 76.5005778,
+    "display_name": "Anandpur Sahib, NH503, Ghattiwal, Anandpur Sahib, Anandpur Sahib Tahsil, Rupnagar, Punjab, 140118, India",
+    "osm_type": "node",
+    "osm_id": 1364801853,
+    "geocoder": "Nominatim"
+  },
+  "169": {
+    "lat": 30.2092778,
+    "lon": 76.3397231,
+    "display_name": "Patiala, Punjab, India",
+    "osm_type": "relation",
+    "osm_id": 1948585,
+    "geocoder": "Nominatim"
+  },
+  "170": {
+    "lat": 31.3856476,
+    "lon": 75.3053304,
+    "display_name": "Kapurthala, Punjab, India",
+    "osm_type": "relation",
+    "osm_id": 1948549,
+    "geocoder": "Nominatim"
+  },
+  "172": {
+    "lat": 26.9154576,
+    "lon": 75.8189817,
+    "display_name": "Jaipur, Jaipur Municipal Corporation, Jaipur Tehsil, Jaipur, Rajasthan, 302001, India",
+    "osm_type": "node",
+    "osm_id": 315734346,
+    "geocoder": "Nominatim"
+  },
+  "173": {
+    "lat": 24.578721,
+    "lon": 73.6862571,
+    "display_name": "Udaipur, Girwa Tehsil, Udaipur, Rajasthan, 313001, India",
+    "osm_type": "node",
+    "osm_id": 2409551371,
+    "geocoder": "Nominatim"
+  },
+  "174": {
+    "lat": 27.0264162,
+    "lon": 70.777512,
+    "display_name": "Jaisalmer, Rajasthan, India",
+    "osm_type": "relation",
+    "osm_id": 1798847,
+    "geocoder": "Nominatim"
+  },
+  "175": {
+    "lat": 26.2967719,
+    "lon": 73.0351433,
+    "display_name": "Jodhpur, Jodhpur Tehsil, Jodhpur, Rajasthan, India",
+    "osm_type": "way",
+    "osm_id": 31725312,
+    "geocoder": "Nominatim"
+  },
+  "176": {
+    "lat": 26.4876472,
+    "lon": 74.5578484,
+    "display_name": "Pushkar, Pushkar Tehsil, Ajmer, Rajasthan, 305022, India",
+    "osm_type": "node",
+    "osm_id": 82799646,
+    "geocoder": "Nominatim"
+  },
+  "178": {
+    "lat": 24.592433,
+    "lon": 72.7081876,
+    "display_name": "Mount Abu, Abu Road Tehsil, Sirohi, Rajasthan, 307500, India",
+    "osm_type": "node",
+    "osm_id": 2846237707,
+    "geocoder": "Nominatim"
+  },
+  "179": {
+    "lat": 24.7171578,
+    "lon": 74.4718129,
+    "display_name": "Chittorgarh, Rajasthan, India",
+    "osm_type": "relation",
+    "osm_id": 9510594,
+    "geocoder": "Nominatim"
+  },
+  "180": {
+    "lat": 28.0159286,
+    "lon": 73.3171367,
+    "display_name": "Bikaner, Bikaner Tehsil, Bikaner, Rajasthan, 334001, India",
+    "osm_type": "node",
+    "osm_id": 1405754324,
+    "geocoder": "Nominatim"
+  },
+  "181": {
+    "lat": 25.1480528,
+    "lon": 73.5827479,
+    "display_name": "Kumbhalgarh, Kumbhalgarh Tehsil, Rajsamand, Rajasthan, India",
+    "osm_type": "node",
+    "osm_id": 3952017383,
+    "geocoder": "Nominatim"
+  },
+  "182": {
+    "lat": 25.4367659,
+    "lon": 75.7361471,
+    "display_name": "Bundi, Rajasthan, India",
+    "osm_type": "relation",
+    "osm_id": 1950132,
+    "geocoder": "Nominatim"
+  },
+  "183": {
+    "lat": 27.1650571,
+    "lon": 77.5186504,
+    "display_name": "Keoladeo National Park, Chak Darapur No 1, Bharatpur Tehsil, Bharatpur, Rajasthan, India",
+    "osm_type": "relation",
+    "osm_id": 15743640,
+    "geocoder": "Nominatim"
+  },
+  "184": {
+    "lat": 28.0558375,
+    "lon": 75.1483915,
+    "display_name": "Mandawa, Jhunjhunun Tehsil, Jhunjhunu, Rajasthan, 333704, India",
+    "osm_type": "node",
+    "osm_id": 245763930,
+    "geocoder": "Nominatim"
+  },
+  "185": {
+    "lat": 26.4691,
+    "lon": 74.639,
+    "display_name": "Ajmer, Ajmer Tehsil, Ajmer, Rajasthan, India",
+    "osm_type": "way",
+    "osm_id": 22826534,
+    "geocoder": "Nominatim"
+  },
+  "186": {
+    "lat": 27.329046,
+    "lon": 88.6122673,
+    "display_name": "Gangtok, Gangtok subdivision, Gangtok, Sikkim, 737101, India",
+    "osm_type": "node",
+    "osm_id": 342097621,
+    "geocoder": "Nominatim"
+  },
+  "188": {
+    "lat": 27.3003722,
+    "lon": 88.2356503,
+    "display_name": "Pelling, Gyalshing, Sikkim, 737113, India",
+    "osm_type": "node",
+    "osm_id": 342098565,
+    "geocoder": "Nominatim"
+  },
+  "191": {
+    "lat": 27.3051271,
+    "lon": 88.3644723,
+    "display_name": "Ravangla, Ravongla, Namchi, Sikkim, 737139, India",
+    "osm_type": "node",
+    "osm_id": 342098351,
+    "geocoder": "Nominatim"
+  },
+  "193": {
+    "lat": 27.3031019,
+    "lon": 88.3785961,
+    "display_name": "Namchi, Sikkim, India",
+    "osm_type": "relation",
+    "osm_id": 1790816,
+    "geocoder": "Nominatim"
+  },
+  "194": {
+    "lat": 13.0800915,
+    "lon": 80.2807978,
+    "display_name": "Chennai, Chennai Metropolitan Area, Chennai District, Tamil Nadu, India",
+    "osm_type": "relation",
+    "osm_id": 1766358,
+    "geocoder": "Nominatim"
+  },
+  "195": {
+    "lat": 12.6195981,
+    "lon": 80.1936497,
+    "display_name": "Mahabalipuram, Chennai Metropolitan Area, Tirukalukundram, Chengalpattu, Tamil Nadu, 603104, India",
+    "osm_type": "node",
+    "osm_id": 6187308686,
+    "geocoder": "Nominatim"
+  },
+  "196": {
+    "lat": 9.9261153,
+    "lon": 78.1140983,
+    "display_name": "Madurai, Madurai South, Madurai, Tamil Nadu, India",
+    "osm_type": "relation",
+    "osm_id": 11268397,
+    "geocoder": "Nominatim"
+  },
+  "197": {
+    "lat": 11.4126769,
+    "lon": 76.7030504,
+    "display_name": "Udhagamandalam, Nilgiris, Tamil Nadu, 643001, India",
+    "osm_type": "node",
+    "osm_id": 245592179,
+    "geocoder": "Nominatim"
+  },
+  "198": {
+    "lat": 10.233712,
+    "lon": 77.4919719,
+    "display_name": "Kodaikanal, Dindigul, Tamil Nadu, India",
+    "osm_type": "way",
+    "osm_id": 668284157,
+    "geocoder": "Nominatim"
+  },
+  "199": {
+    "lat": 9.2844657,
+    "lon": 79.3125553,
+    "display_name": "Rameswaram, Ramanathapuram, Tamil Nadu, 623526, India",
+    "osm_type": "node",
+    "osm_id": 339884241,
+    "geocoder": "Nominatim"
+  },
+  "200": {
+    "lat": 10.659037,
+    "lon": 79.2014278,
+    "display_name": "Thanjavur, Tamil Nadu, India",
+    "osm_type": "relation",
+    "osm_id": 1819594,
+    "geocoder": "Nominatim"
+  },
+  "201": {
+    "lat": 8.079252,
+    "lon": 77.5499338,
+    "display_name": "Kanyakumari, Agastheeswaram, Kanniyakumari, Tamil Nadu, 629702, India",
+    "osm_type": "node",
+    "osm_id": 353039871,
+    "geocoder": "Nominatim"
+  },
+  "202": {
+    "lat": 11.6191251,
+    "lon": 76.474585,
+    "display_name": "Mudumalai National Park, Gudalur, Nilgiris, Tamil Nadu, 643223, India",
+    "osm_type": "way",
+    "osm_id": 159049306,
+    "geocoder": "Nominatim"
+  },
+  "203": {
+    "lat": 11.7852074,
+    "lon": 78.2075392,
+    "display_name": "Yercaud, Salem, Tamil Nadu, 636602, India",
+    "osm_type": "node",
+    "osm_id": 245598638,
+    "geocoder": "Nominatim"
+  },
+  "204": {
+    "lat": 10.0706748,
+    "lon": 78.7713601,
+    "display_name": "State Bank of India, பெரியார் சிலை ரோடு, Soodamanipuram, Karaikudi, Karaikkudi, Sivagangai, Tamil Nadu, 630001, India",
+    "osm_type": "node",
+    "osm_id": 13843987316,
+    "geocoder": "Nominatim"
+  },
+  "205": {
+    "lat": 12.9647163,
+    "lon": 79.9839686,
+    "display_name": "Kanchipuram, Tamil Nadu, India",
+    "osm_type": "relation",
+    "osm_id": 1819589,
+    "geocoder": "Nominatim"
+  },
+  "206": {
+    "lat": 10.3279931,
+    "lon": 76.9557258,
+    "display_name": "Valparai, Coimbatore, Tamil Nadu, 642127, India",
+    "osm_type": "node",
+    "osm_id": 661050991,
+    "geocoder": "Nominatim"
+  },
+  "207": {
+    "lat": 17.360589,
+    "lon": 78.4740613,
+    "display_name": "Hyderabad, Bahadurpura mandal, Hyderabad, Telangana, India",
+    "osm_type": "relation",
+    "osm_id": 7868535,
+    "geocoder": "Nominatim"
+  },
+  "208": {
+    "lat": 18.2591948,
+    "lon": 79.9433082,
+    "display_name": "Ramappa Temple, Ramappa Temple Rd, Palampet, Venkatapur mandal, Mulugu, Telangana, 506345, India",
+    "osm_type": "way",
+    "osm_id": 968086314,
+    "geocoder": "Nominatim"
+  },
+  "209": {
+    "lat": 17.9820644,
+    "lon": 79.5970954,
+    "display_name": "Warangal, Warangal mandal, Warangal, Telangana, 506002, India",
+    "osm_type": "node",
+    "osm_id": 2885001475,
+    "geocoder": "Nominatim"
+  },
+  "210": {
+    "lat": 16.495012,
+    "lon": 79.2208087,
+    "display_name": "Nagarjuna Sagar, Vijayapuri South, Macherla Mandal, Palnadu District, Andhra Pradesh, India",
+    "osm_type": "relation",
+    "osm_id": 1956402,
+    "geocoder": "Nominatim"
+  },
+  "211": {
+    "lat": 17.6688019,
+    "lon": 80.8940083,
+    "display_name": "Bhadrachalam, Bhadradri Kothagudem, Telangana, 507111, India",
+    "osm_type": "node",
+    "osm_id": 571122172,
+    "geocoder": "Nominatim"
+  },
+  "212": {
+    "lat": 17.322833,
+    "lon": 77.8618594,
+    "display_name": "Ananthagiri Hills, Godamguda, Vikarabad mandal, Vikarabad, Telangana, India",
+    "osm_type": "way",
+    "osm_id": 177760375,
+    "geocoder": "Nominatim"
+  },
+  "215": {
+    "lat": 23.8312377,
+    "lon": 91.2823821,
+    "display_name": "Agartala, Mohanpur, West Tripura, Tripura, 799001, India",
+    "osm_type": "node",
+    "osm_id": 245717374,
+    "geocoder": "Nominatim"
+  },
+  "216": {
+    "lat": 23.5069284,
+    "lon": 91.3149943,
+    "display_name": "Neermahal, NH8, Melaghar, Melaghar Urban, Sonamura, Sipahijala, Tripura, 799115, India",
+    "osm_type": "way",
+    "osm_id": 721245607,
+    "geocoder": "Nominatim"
+  },
+  "217": {
+    "lat": 24.1909849,
+    "lon": 92.0460483,
+    "display_name": "Unakoti, Tripura, India",
+    "osm_type": "relation",
+    "osm_id": 9520112,
+    "geocoder": "Nominatim"
+  },
+  "218": {
+    "lat": 23.5090775,
+    "lon": 91.4979989,
+    "display_name": "Tripura Sundari Temple, NH-8, Udaipur, Matarbari, Udaipur, Gomati, Tripura, 799120, India",
+    "osm_type": "way",
+    "osm_id": 656848966,
+    "geocoder": "Nominatim"
+  },
+  "219": {
+    "lat": 24.0534967,
+    "lon": 92.277453,
+    "display_name": "Jampui Hills, NH-108, Vanghmun, Jampuii Hills, Kanchanpur, North Tripura, Tripura, India",
+    "osm_type": "node",
+    "osm_id": 5243827925,
+    "geocoder": "Nominatim"
+  },
+  "220": {
+    "lat": 27.1752554,
+    "lon": 78.0098161,
+    "display_name": "Agra, Uttar Pradesh, 280001, India",
+    "osm_type": "node",
+    "osm_id": 567267943,
+    "geocoder": "Nominatim"
+  },
+  "221": {
+    "lat": 27.0972404,
+    "lon": 77.665233,
+    "display_name": "फ़तेहपुर सीकरी, SH45, Fatehpur Sikri, Kiraoli, Agra, Uttar Pradesh, 283110, India",
+    "osm_type": "way",
+    "osm_id": 1564172826,
+    "geocoder": "Nominatim"
+  },
+  "222": {
+    "lat": 25.3356491,
+    "lon": 83.0076292,
+    "display_name": "Varanasi, Sadar, Varanasi, Uttar Pradesh, 221001, India",
+    "osm_type": "node",
+    "osm_id": 287687798,
+    "geocoder": "Nominatim"
+  },
+  "223": {
+    "lat": 26.8381,
+    "lon": 80.9346001,
+    "display_name": "Lucknow, Uttar Pradesh, 226001, India",
+    "osm_type": "node",
+    "osm_id": 245753718,
+    "geocoder": "Nominatim"
+  },
+  "225": {
+    "lat": 26.7990707,
+    "lon": 82.2052321,
+    "display_name": "Ayodhya, Faizabad, Ayodhya, Uttar Pradesh, 224123, India",
+    "osm_type": "node",
+    "osm_id": 245753026,
+    "geocoder": "Nominatim"
+  },
+  "226": {
+    "lat": 25.4381302,
+    "lon": 81.8338005,
+    "display_name": "Prayagraj, Allahabad, Prayagraj, Uttar Pradesh, 211001, India",
+    "osm_type": "node",
+    "osm_id": 245733956,
+    "geocoder": "Nominatim"
+  },
+  "227": {
+    "lat": 25.3776274,
+    "lon": 83.0275999,
+    "display_name": "Sarnath, Sadar, Varanasi, Uttar Pradesh, 221007, India",
+    "osm_type": "node",
+    "osm_id": 245732958,
+    "geocoder": "Nominatim"
+  },
+  "228": {
+    "lat": 28.5081868,
+    "lon": 80.6623711,
+    "display_name": "Dudhwa National Park, Palia, Lakhimpur Kheri, Uttar Pradesh, India",
+    "osm_type": "way",
+    "osm_id": 136086033,
+    "geocoder": "Nominatim"
+  },
+  "229": {
+    "lat": 25.529855,
+    "lon": 78.6527802,
+    "display_name": "Jhansi, Uttar Pradesh, India",
+    "osm_type": "relation",
+    "osm_id": 1959122,
+    "geocoder": "Nominatim"
+  },
+  "230": {
+    "lat": 26.7438272,
+    "lon": 83.9162322,
+    "display_name": "Kushinagar, Kasya, Kushinagar, Uttar Pradesh, 274402, India",
+    "osm_type": "node",
+    "osm_id": 888585563,
+    "geocoder": "Nominatim"
+  },
+  "231": {
+    "lat": 30.1086537,
+    "lon": 78.2916193,
+    "display_name": "Rishikesh, Dehradun, Uttarakhand, 249201, India",
+    "osm_type": "node",
+    "osm_id": 3735821429,
+    "geocoder": "Nominatim"
+  },
+  "232": {
+    "lat": 29.9384473,
+    "lon": 78.1452985,
+    "display_name": "Haridwār, Hardwar, Haridwar, Uttarakhand, 249401, India",
+    "osm_type": "node",
+    "osm_id": 1211180500,
+    "geocoder": "Nominatim"
+  },
+  "233": {
+    "lat": 29.294995,
+    "lon": 79.4162511,
+    "display_name": "Nainital, Uttarakhand, India",
+    "osm_type": "relation",
+    "osm_id": 7398838,
+    "geocoder": "Nominatim"
+  },
+  "234": {
+    "lat": 30.4569012,
+    "lon": 78.0782906,
+    "display_name": "Mussoorie, Dehradun, Uttarakhand, 248179, India",
+    "osm_type": "node",
+    "osm_id": 245770206,
+    "geocoder": "Nominatim"
+  },
+  "235": {
+    "lat": 29.5574752,
+    "lon": 78.842495,
+    "display_name": "Jim Corbett National Park, Kotdwara, Pauri Garhwal, Uttarakhand, India",
+    "osm_type": "relation",
+    "osm_id": 16831555,
+    "geocoder": "Nominatim"
+  },
+  "236": {
+    "lat": 30.5377872,
+    "lon": 79.5657242,
+    "display_name": "Auli, Joshimath Tehsil, Chamoli, Uttarakhand, India",
+    "osm_type": "node",
+    "osm_id": 342105710,
+    "geocoder": "Nominatim"
+  },
+  "237": {
+    "lat": 30.7056798,
+    "lon": 79.5958552,
+    "display_name": "Valley of Flowers (Entry), Kankul Pass, Vishnuprayāg, Bhyudar, Joshimath Tehsil, Chamoli, Uttarakhand, India",
+    "osm_type": "node",
+    "osm_id": 4421850089,
+    "geocoder": "Nominatim"
+  },
+  "238": {
+    "lat": 30.7338877,
+    "lon": 79.0669073,
+    "display_name": "Kedarnath, Ukhimath, Rudraprayag, Uttarakhand, India",
+    "osm_type": "node",
+    "osm_id": 1188262619,
+    "geocoder": "Nominatim"
+  },
+  "239": {
+    "lat": 30.7423302,
+    "lon": 79.4930256,
+    "display_name": "Badrinath, Joshimath Tehsil, Chamoli, Uttarakhand, 246422, India",
+    "osm_type": "node",
+    "osm_id": 342104576,
+    "geocoder": "Nominatim"
+  },
+  "241": {
+    "lat": 29.3375718,
+    "lon": 79.5047951,
+    "display_name": "Kausani, Dogaon, Nainital, Uttarakhand, 263127, India",
+    "osm_type": "node",
+    "osm_id": 7894069667,
+    "geocoder": "Nominatim"
+  },
+  "242": {
+    "lat": 29.8378415,
+    "lon": 78.681756,
+    "display_name": "Lansdowne, Pauri Garhwal, Uttarakhand, 246155, India",
+    "osm_type": "node",
+    "osm_id": 342110029,
+    "geocoder": "Nominatim"
+  },
+  "243": {
+    "lat": 30.1224907,
+    "lon": 80.2415348,
+    "display_name": "Munsiyari - Milam Trail, Dhapa, Jalath, Munsiari tehsil, Pithoragarh district, Uttarakhand, India",
+    "osm_type": "way",
+    "osm_id": 311274690,
+    "geocoder": "Nominatim"
+  },
+  "244": {
+    "lat": 22.5726459,
+    "lon": 88.3638953,
+    "display_name": "Kolkata, Greater Kolkata, Kolkata, West Bengal, India",
+    "osm_type": "relation",
+    "osm_id": 9381363,
+    "geocoder": "Nominatim"
+  },
+  "245": {
+    "lat": 27.0377554,
+    "lon": 88.263176,
+    "display_name": "Darjeeling, Darjeeling Pulbazar, Darjeeling, West Bengal, 734101, India",
+    "osm_type": "node",
+    "osm_id": 3411073296,
+    "geocoder": "Nominatim"
+  },
+  "246": {
+    "lat": 22.0315881,
+    "lon": 88.6873161,
+    "display_name": "Royal Sundarbans Wild Resort, Lot-126, Basanti, South 24 Parganas, West Bengal, India",
+    "osm_type": "way",
+    "osm_id": 1239071890,
+    "geocoder": "Nominatim"
+  },
+  "247": {
+    "lat": 27.0702869,
+    "lon": 88.4723676,
+    "display_name": "Kalimpong, Kalimpong -I, Kalimpong, West Bengal, 734316, India",
+    "osm_type": "node",
+    "osm_id": 8599315953,
+    "geocoder": "Nominatim"
+  },
+  "248": {
+    "lat": 21.623077,
+    "lon": 87.5082534,
+    "display_name": "Digha, Digha Contai Road, Old Digha, Digha, Ramnagar-I, Purba Medinipur, West Bengal, 721428, India",
+    "osm_type": "node",
+    "osm_id": 3826724096,
+    "geocoder": "Nominatim"
+  },
+  "249": {
+    "lat": 23.682708,
+    "lon": 87.6880296,
+    "display_name": "Shantiniketan, Bolpur, Bolpur Sriniketan, Birbhum, West Bengal, 731235, India",
+    "osm_type": "node",
+    "osm_id": 2396423056,
+    "geocoder": "Nominatim"
+  },
+  "250": {
+    "lat": 23.0757335,
+    "lon": 87.3146343,
+    "display_name": "Bishnupur, Vishnupur, Bankura, West Bengal, India",
+    "osm_type": "way",
+    "osm_id": 117569405,
+    "geocoder": "Nominatim"
+  },
+  "252": {
+    "lat": 26.8881872,
+    "lon": 88.1888396,
+    "display_name": "Mirik, Mirik Subdivision, Darjeeling, West Bengal, 734214, India",
+    "osm_type": "node",
+    "osm_id": 1138142345,
+    "geocoder": "Nominatim"
+  },
+  "253": {
+    "lat": 27.1044365,
+    "lon": 88.000482,
+    "display_name": "Sandakphu, Darjeeling Pulbazar, Darjeeling, West Bengal, India",
+    "osm_type": "node",
+    "osm_id": 2720675800,
+    "geocoder": "Nominatim"
+  },
+  "254": {
+    "lat": 11.6644385,
+    "lon": 92.7401576,
+    "display_name": "Anthropological Survey of India, Port Blair, Port Blair Tehsil, South Andaman, Andaman and Nicobar Islands, India",
+    "osm_type": "way",
+    "osm_id": 407171657,
+    "geocoder": "Nominatim"
+  },
+  "255": {
+    "lat": 11.9651954,
+    "lon": 92.9956211,
+    "display_name": "Havelock Island, Vijay Nagar, South Andaman, Andaman and Nicobar Islands, 744211, India",
+    "osm_type": "relation",
+    "osm_id": 1928126,
+    "geocoder": "Nominatim"
+  },
+  "256": {
+    "lat": 11.831374,
+    "lon": 93.0419302,
+    "display_name": "Neil Island, South Andaman, Andaman and Nicobar Islands, India",
+    "osm_type": "way",
+    "osm_id": 22825672,
+    "geocoder": "Nominatim"
+  },
+  "257": {
+    "lat": 12.1883182,
+    "lon": 92.8110351,
+    "display_name": "Baratang Island, Gandhighat Jetty, Rangat, North and Middle Andaman, Andaman and Nicobar Islands, 744210, India",
+    "osm_type": "relation",
+    "osm_id": 10995160,
+    "geocoder": "Nominatim"
+  },
+  "260": {
+    "lat": 13.2277144,
+    "lon": 92.9394925,
+    "display_name": "Diglipur, North and Middle Andaman, Andaman and Nicobar Islands, 744202, India",
+    "osm_type": "relation",
+    "osm_id": 10088816,
+    "geocoder": "Nominatim"
+  },
+  "261": {
+    "lat": 10.7056905,
+    "lon": 92.4874679,
+    "display_name": "Little Andaman, South Andaman, Andaman and Nicobar Islands, 744207, India",
+    "osm_type": "relation",
+    "osm_id": 10088886,
+    "geocoder": "Nominatim"
+  },
+  "262": {
+    "lat": 30.7531959,
+    "lon": 76.8066302,
+    "display_name": "Rock Garden, Sector 1, Ward 1, Chandigarh, 160001, India",
+    "osm_type": "way",
+    "osm_id": 225022775,
+    "geocoder": "Nominatim"
+  },
+  "264": {
+    "lat": 30.7419776,
+    "lon": 76.8176747,
+    "display_name": "Sukhna Lake, Ward 1, Kishangarh, Chandigarh, India",
+    "osm_type": "relation",
+    "osm_id": 8421510,
+    "geocoder": "Nominatim"
+  },
+  "265": {
+    "lat": 20.7137783,
+    "lon": 70.9853635,
+    "display_name": "Diu, Dadra and Nagar Haveli and Daman and Diu, 362520, India",
+    "osm_type": "node",
+    "osm_id": 708952315,
+    "geocoder": "Nominatim"
+  },
+  "266": {
+    "lat": 20.4169701,
+    "lon": 72.833173,
+    "display_name": "Daman, Dadra and Nagar Haveli and Daman and Diu, 396210, India",
+    "osm_type": "node",
+    "osm_id": 3148784714,
+    "geocoder": "Nominatim"
+  },
+  "267": {
+    "lat": 20.2736768,
+    "lon": 73.0045787,
+    "display_name": "Silvassa, Nagar Haveli, Dadra and Nagar Haveli, Dadra and Nagar Haveli and Daman and Diu, 396230, India",
+    "osm_type": "node",
+    "osm_id": 245687871,
+    "geocoder": "Nominatim"
+  },
+  "268": {
+    "lat": 28.656081,
+    "lon": 77.2407959,
+    "display_name": "Red Fort, Ring Road, Old Delhi, City & Sadar, Delhi, Old Delhi, Delhi, 110003, India",
+    "osm_type": "way",
+    "osm_id": 264863907,
+    "geocoder": "Nominatim"
+  },
+  "269": {
+    "lat": 28.524413,
+    "lon": 77.1854501,
+    "display_name": "Qutb Minar, Kalka Das Marg, Mehrauli, South, Delhi, South Delhi, Delhi, 110030, India",
+    "osm_type": "way",
+    "osm_id": 369140381,
+    "geocoder": "Nominatim"
+  },
+  "270": {
+    "lat": 28.5932856,
+    "lon": 77.2506468,
+    "display_name": "हुमायूँ का मकबरा, Mathura Road, Central, Delhi, South East Delhi, Delhi, 110013, India",
+    "osm_type": "way",
+    "osm_id": 220385654,
+    "geocoder": "Nominatim"
+  },
+  "273": {
+    "lat": 28.5533674,
+    "lon": 77.194849,
+    "display_name": "Hauz Khas Village, Hauz Khas, South, Delhi, South Delhi, Delhi, 110016, India",
+    "osm_type": "way",
+    "osm_id": 400623271,
+    "geocoder": "Nominatim"
+  },
+  "274": {
+    "lat": 28.6125167,
+    "lon": 77.2773184,
+    "display_name": "Swaminarayan's Akshardham Temple, NH24 Bypass, Mayur Vihar, Shahdara South, Delhi, East Delhi, Delhi, 110091, India",
+    "osm_type": "way",
+    "osm_id": 400921719,
+    "geocoder": "Nominatim"
+  },
+  "275": {
+    "lat": 28.5533633,
+    "lon": 77.2586061,
+    "display_name": "Lotus Temple, Lotus Temple Road, Govindpuri, Okhla, Central, Delhi, South East Delhi, Delhi, 110020, India",
+    "osm_type": "way",
+    "osm_id": 44827278,
+    "geocoder": "Nominatim"
+  },
+  "276": {
+    "lat": 34.0747444,
+    "lon": 74.8204443,
+    "display_name": "سرينغر, Srinagar (South), Srinagar, Jammu and Kashmir, 190008, India",
+    "osm_type": "node",
+    "osm_id": 273658993,
+    "geocoder": "Nominatim"
+  },
+  "277": {
+    "lat": 34.04897,
+    "lon": 74.39212,
+    "display_name": "Gulmarg, Tangmarg, Baramulla, Jammu and Kashmir, 193403, India",
+    "osm_type": "node",
+    "osm_id": 513158380,
+    "geocoder": "Nominatim"
+  },
+  "278": {
+    "lat": 34.0322048,
+    "lon": 75.3226479,
+    "display_name": "Pahalgam, Anantnag, Jammu and Kashmir, 192126, India",
+    "osm_type": "node",
+    "osm_id": 165089167,
+    "geocoder": "Nominatim"
+  },
+  "279": {
+    "lat": 34.302387,
+    "lon": 75.2965551,
+    "display_name": "Sonamarg, Kangan, Ganderbal, Jammu and Kashmir, India",
+    "osm_type": "node",
+    "osm_id": 342119097,
+    "geocoder": "Nominatim"
+  },
+  "280": {
+    "lat": 32.9830373,
+    "lon": 74.934995,
+    "display_name": "Shri Mata Vaishno Devi Katra, Katra Udhampur Road, Katra, Reasi, Reasi district, Jammu and Kashmir, 182301, India",
+    "osm_type": "node",
+    "osm_id": 2671401164,
+    "geocoder": "Nominatim"
+  },
+  "281": {
+    "lat": 33.09082,
+    "lon": 75.32639,
+    "display_name": "Patnitop, Ramban, Ramban district, Jammu and Kashmir, 182142, India",
+    "osm_type": "node",
+    "osm_id": 342119120,
+    "geocoder": "Nominatim"
+  },
+  "282": {
+    "lat": 32.7185614,
+    "lon": 74.8580917,
+    "display_name": "Jammu, Jammu district, Jammu and Kashmir, 180001, India",
+    "osm_type": "node",
+    "osm_id": 1685767121,
+    "geocoder": "Nominatim"
+  },
+  "283": {
+    "lat": 33.8614179,
+    "lon": 74.5671701,
+    "display_name": "Doodhpathri, Khansahib Tehsil, Budgam, Jammu and Kashmir, India",
+    "osm_type": "node",
+    "osm_id": 6724594333,
+    "geocoder": "Nominatim"
+  },
+  "284": {
+    "lat": 34.6450417,
+    "lon": 74.7081819,
+    "display_name": "Gurez Valley, Kanzalwan, Bāramūla, Bandipore, Jammu and Kashmir, 193503, India",
+    "osm_type": "node",
+    "osm_id": 245775053,
+    "geocoder": "Nominatim"
+  },
+  "285": {
+    "lat": 34.1642029,
+    "lon": 77.5848133,
+    "display_name": "Leh, Leh district, Ladakh, 194101, India",
+    "osm_type": "node",
+    "osm_id": 245774579,
+    "geocoder": "Nominatim"
+  },
+  "286": {
+    "lat": 33.6827293,
+    "lon": 78.7186862,
+    "display_name": "班公湖中方声索地区 China Claiming Area in Pangong Tso, Leh district, Ladakh, India",
+    "osm_type": "relation",
+    "osm_id": 11272119,
+    "geocoder": "Nominatim"
+  },
+  "287": {
+    "lat": 34.8249525,
+    "lon": 77.4848745,
+    "display_name": "Nubra, Ladakh, 194401, India",
+    "osm_type": "relation",
+    "osm_id": 10391802,
+    "geocoder": "Nominatim"
+  },
+  "288": {
+    "lat": 32.889283,
+    "lon": 78.3215269,
+    "display_name": "Tso Moriri, Karzok, Leh district, Ladakh, India",
+    "osm_type": "relation",
+    "osm_id": 2310419,
+    "geocoder": "Nominatim"
+  },
+  "289": {
+    "lat": 33.6361805,
+    "lon": 76.9884192,
+    "display_name": "Zanskar, Pishu, Kargil district, Ladakh, India",
+    "osm_type": "way",
+    "osm_id": 1159769090,
+    "geocoder": "Nominatim"
+  },
+  "291": {
+    "lat": 34.2827066,
+    "lon": 76.773959,
+    "display_name": "Lamayuru, Sham, Ladakh, India",
+    "osm_type": "node",
+    "osm_id": 245774824,
+    "geocoder": "Nominatim"
+  },
+  "292": {
+    "lat": 33.9083119,
+    "lon": 77.6341507,
+    "display_name": "Hemis, Leh district, Ladakh, India",
+    "osm_type": "node",
+    "osm_id": 4539949531,
+    "geocoder": "Nominatim"
+  },
+  "293": {
+    "lat": 10.9478981,
+    "lon": 72.3177271,
+    "display_name": "Agatti, Lakshadweep, India",
+    "osm_type": "relation",
+    "osm_id": 10088366,
+    "geocoder": "Nominatim"
+  },
+  "294": {
+    "lat": 10.9404119,
+    "lon": 72.287159,
+    "display_name": "Bangaram Island, Agatti, Lakshadweep, India",
+    "osm_type": "way",
+    "osm_id": 22825646,
+    "geocoder": "Nominatim"
+  },
+  "295": {
+    "lat": 10.5672203,
+    "lon": 72.6394636,
+    "display_name": "Kavaratti, Lakshadweep, 262240, India",
+    "osm_type": "node",
+    "osm_id": 3995066055,
+    "geocoder": "Nominatim"
+  },
+  "296": {
+    "lat": 8.295235,
+    "lon": 73.0648394,
+    "display_name": "Minicoy, Lakshadweep, 682559, India",
+    "osm_type": "relation",
+    "osm_id": 10088357,
+    "geocoder": "Nominatim"
+  },
+  "298": {
+    "lat": 11.9340377,
+    "lon": 79.8337751,
+    "display_name": "Bus stop to auroville 8am 12.15pm, 6.10pm, Victor Simonel Street, Bharathipuram, Odiansalai, Puducherry, Puducherry Taluk, Puducherry, 605001, India",
+    "osm_type": "node",
+    "osm_id": 11675869570,
+    "geocoder": "Nominatim"
+  },
+  "299": {
+    "lat": 11.8698341,
+    "lon": 79.8198877,
+    "display_name": "Paradise Beach, Pooranamkuppam, Puducherry Taluk, Puducherry, India",
+    "osm_type": "way",
+    "osm_id": 326909927,
+    "geocoder": "Nominatim"
+  }
+}

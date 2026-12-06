@@ -1,0 +1,201 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Plan Your Journey | TripWise</title>
+
+    <link rel="stylesheet" href="/css/style.css">
+    <link rel="stylesheet" href="/css/recommendations.css">
+    <link rel="stylesheet" href="/css/itinerary.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<nav class="navbar">
+    <a href="/" class="logo">Trip<span>Wise.</span></a>
+
+    <div class="nav-links">
+        <a href="/">Home</a>
+        <a href="/destinations">Destinations</a>
+        <a href="/bandit">How it learns</a>
+        <a href="/recommendations">Recommendations</a>
+    </div>
+
+    <a href="/itinerary" class="nav-button">Plan a Trip ↗</a>
+</nav>
+
+<main class="itinerary-page">
+    <!-- DESTINATION SELECTED FROM THE DETAIL PAGE -->
+<div
+    id="preselectedDestination"
+    data-destination-id="<%= selectedDestination ? selectedDestination.destination_id : '' %>"
+    data-destination-name="<%= selectedDestination ? selectedDestination.name : '' %>"
+    data-destination-state="<%= selectedDestination ? (selectedDestination.state || '') : '' %>"
+    data-destination-activities="<%= selectedDestination ? JSON.stringify(selectedDestination.activities || []) : '[]' %>"
+    hidden>
+</div>
+    <section class="itinerary-intro">
+        <p class="eyebrow">YOUR JOURNEY, YOUR WAY</p>
+
+        <h1>Every day deserves<br><span>a beautiful plan.</span></h1>
+
+        <p>
+            Discover destinations that match your interests
+            and build a personalized day-wise travel itinerary.
+        </p>
+    </section>
+
+    <!-- STAGE 1: FIND DESTINATION -->
+
+    <section class="itinerary-form-panel" id="discoveryPanel">
+
+        <form id="discoveryForm">
+
+            <div class="planner-field">
+                <label for="stateSelect">Where would you like to go?</label>
+
+                <select id="stateSelect" required>
+                    <option value="">Loading states...</option>
+                </select>
+            </div>
+
+            <div class="planner-field">
+                <label>What activities interest you?</label>
+
+                <p class="field-note">
+                    Choose one or more activities you enjoy.
+                </p>
+
+                <div id="activitiesContainer" class="activity-options">
+                    <p>Loading activities...</p>
+                </div>
+            </div>
+
+            <p id="discoveryMessage" class="itinerary-message" role="status"></p>
+
+            <button type="submit" id="findDestinationsButton" class="generate-button" disabled>
+                Find My Destinations →
+            </button>
+
+        </form>
+
+    </section>
+
+    <!-- RECOMMENDED DESTINATIONS -->
+
+    <section id="destinationResults" class="destination-results" hidden>
+
+        <div class="generated-heading">
+            <p class="eyebrow">EXPLORE YOUR OPTIONS</p>
+            <h2>Destinations picked for you</h2>
+            <p id="destinationResultsDescription"></p>
+        </div>
+
+        <div id="destinationCards" class="destination-cards"></div>
+
+    </section>
+
+    <!-- STAGE 2: BUILD ITINERARY -->
+
+    <section id="buildItineraryPanel" class="itinerary-form-panel" hidden>
+
+        <div class="generated-heading">
+            <p class="eyebrow">YOUR SELECTED DESTINATION</p>
+            <h2 id="selectedDestinationName"></h2>
+            <p id="selectedDestinationState"></p>
+            <div id="selectedDestinationAbout" class="selected-destination-about"></div>
+        </div>
+
+        <div class="planner-field">
+            <label>What would you like to do there?</label>
+            <p class="field-note">The planner ranks places that match these first. Leave all unticked to see the best-known sights.</p>
+            <div id="buildActivities" class="activity-options"></div>
+        </div>
+
+        <div class="planner-field">
+            <label for="pace">How full should each day be?</label>
+            <select id="pace">
+                <option value="relaxed">Relaxed: about 3 places a day</option>
+                <option value="balanced" selected>Balanced: about 4 places a day</option>
+                <option value="packed">Packed: about 5 places a day</option>
+            </select>
+        </div>
+
+        <div class="planner-field">
+            <label for="days">How long is your trip?</label>
+
+            <select id="days">
+                <% for (let day = 1; day <= 7; day++) { %>
+                    <option value="<%= day %>" <%= day === 3 ? "selected" : "" %>>
+                        <%= day %> <%= day === 1 ? "day" : "days" %>
+                    </option>
+                <% } %>
+            </select>
+        </div>
+
+        <div class="planner-field">
+            <label for="budget">What's your budget preference?</label>
+
+            <select id="budget">
+                <option value="Budget">Budget</option>
+                <option value="Mid-range" selected>Mid-range</option>
+                <option value="Luxury">Luxury</option>
+            </select>
+
+            <p class="field-note">
+                Budget is recorded as a preference. Reliable attraction
+                costs are not yet available for every destination.
+            </p>
+        </div>
+
+        <p id="itineraryMessage" class="itinerary-message" role="status"></p>
+
+        <button type="button" id="generateButton" class="generate-button">
+            Build My Itinerary →
+        </button>
+
+        <button type="button" id="changeDestinationButton" class="plan-again-button">
+            Choose another destination
+        </button>
+
+    </section>
+
+    <!-- GENERATED ITINERARY -->
+
+    <section id="itineraryResults" class="itinerary-results" hidden>
+
+        <div class="generated-heading">
+            <p class="eyebrow">YOUR TRIP IS READY</p>
+            <h2 id="generatedDestination"></h2>
+            <p id="generatedSummary"></p>
+        </div>
+
+        <div id="itineraryDays" class="itinerary-days"></div>
+
+        <p id="itineraryDisclaimer" class="itinerary-disclaimer"></p>
+
+        <button type="button" id="planAgainButton" class="plan-again-button">
+            Plan another trip
+        </button>
+
+    </section>
+
+</main>
+
+<footer>
+    <a href="/" class="logo">Trip<span>Wise.</span></a>
+    <p>Discover differently. Travel meaningfully.</p>
+    <p>© 2026 TripWise</p>
+</footer>
+
+<script src="/js/placeInfo.js"></script>
+<script src="/js/feedback.js"></script>
+<script src="/js/itinerary.js"></script>
+
+</body>
+</html>

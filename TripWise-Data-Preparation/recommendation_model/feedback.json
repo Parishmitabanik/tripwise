@@ -1,0 +1,94 @@
+[
+    {
+        "timestamp": "2026-12-05T12:30:25.654421+00:00",
+        "context": {
+            "types": [
+                "Beach"
+            ],
+            "activities": [
+                "relaxing"
+            ],
+            "budget": "Mid-range"
+        },
+        "destination_id": 40,
+        "destination": "Baga and Calangute",
+        "rank": 1,
+        "impression": 1,
+        "clicked": 0,
+        "reward": 0
+    },
+    {
+        "timestamp": "2026-12-05T12:30:25.654421+00:00",
+        "context": {
+            "types": [
+                "Beach"
+            ],
+            "activities": [
+                "relaxing"
+            ],
+            "budget": "Mid-range"
+        },
+        "destination_id": 1,
+        "destination": "Visakhapatnam",
+        "rank": 2,
+        "impression": 1,
+        "clicked": 1,
+        "reward": 1
+    },
+    {
+        "timestamp": "2026-12-05T12:30:25.654421+00:00",
+        "context": {
+            "types": [
+                "Beach"
+            ],
+            "activities": [
+                "relaxing"
+            ],
+            "budget": "Mid-range"
+        },
+        "destination_id": 41,
+        "destination": "Anjuna and Vagator",
+        "rank": 3,
+        "impression": 1,
+        "clicked": 0,
+        "reward": 0
+    },
+    {
+        "timestamp": "2026-12-05T13:06:01.968502+00:00",
+        "context": {
+            "types": [
+                "Nature"
+            ],
+            "activities": [
+                "Photography",
+                "Hiking"
+            ],
+            "budget": "Budget"
+        },
+        "destination_id": 2,
+        "destination": "Araku Valley",
+        "rank": 1,
+        "impression": 1,
+        "clicked": 0,
+        "reward": 0
+    },
+    {
+        "timestamp": "2026-12-05T13:06:01.968502+00:00",
+        "context": {
+            "types": [
+                "Nature"
+            ],
+            "activities": [
+                "Photography",
+                "Hiking"
+            ],
+            "budget": "Budget"
+        },
+        "destination_id": 141,
+        "destination": "Nongriat living root bridges",
+        "rank": 2,
+        "impression": 1,
+        "clicked": 1,
+        "reward": 1
+    }
+]

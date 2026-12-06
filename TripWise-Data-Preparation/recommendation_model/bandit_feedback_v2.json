@@ -1,0 +1,202 @@
+[
+    {
+        "timestamp": "2026-12-05T12:50:34.579541+00:00",
+        "context": {
+            "types": [
+                "Beach",
+                "Nature"
+            ],
+            "activities": [
+                "Swimming",
+                "Relaxation"
+            ],
+            "budget": "Mid-range"
+        },
+        "destination_id": 59,
+        "destination": "Polo Forest",
+        "rank": 1,
+        "impression": 1,
+        "clicked": 0,
+        "reward": 0
+    },
+    {
+        "timestamp": "2026-12-05T12:50:34.579541+00:00",
+        "context": {
+            "types": [
+                "Beach",
+                "Nature"
+            ],
+            "activities": [
+                "Swimming",
+                "Relaxation"
+            ],
+            "budget": "Mid-range"
+        },
+        "destination_id": 31,
+        "destination": "Valmiki Tiger Reserve",
+        "rank": 2,
+        "impression": 1,
+        "clicked": 0,
+        "reward": 0
+    },
+    {
+        "timestamp": "2026-12-05T12:50:34.579541+00:00",
+        "context": {
+            "types": [
+                "Beach",
+                "Nature"
+            ],
+            "activities": [
+                "Swimming",
+                "Relaxation"
+            ],
+            "budget": "Mid-range"
+        },
+        "destination_id": 48,
+        "destination": "Statue of Unity (Ekta Nagar)",
+        "rank": 3,
+        "impression": 1,
+        "clicked": 0,
+        "reward": 0
+    },
+    {
+        "timestamp": "2026-12-05T12:50:34.579541+00:00",
+        "context": {
+            "types": [
+                "Beach",
+                "Nature"
+            ],
+            "activities": [
+                "Swimming",
+                "Relaxation"
+            ],
+            "budget": "Mid-range"
+        },
+        "destination_id": 171,
+        "destination": "Harike Wetland",
+        "rank": 4,
+        "impression": 1,
+        "clicked": 0,
+        "reward": 0
+    },
+    {
+        "timestamp": "2026-12-05T12:50:34.579541+00:00",
+        "context": {
+            "types": [
+                "Beach",
+                "Nature"
+            ],
+            "activities": [
+                "Swimming",
+                "Relaxation"
+            ],
+            "budget": "Mid-range"
+        },
+        "destination_id": 27,
+        "destination": "Nalanda",
+        "rank": 5,
+        "impression": 1,
+        "clicked": 1,
+        "reward": 1
+    },
+    {
+        "timestamp": "2026-12-05T12:59:53.319814+00:00",
+        "context": {
+            "types": [
+                "Beach",
+                "Nature"
+            ],
+            "activities": [
+                "Swimming",
+                "Relaxation"
+            ],
+            "budget": "Mid-range"
+        },
+        "destination_id": 257,
+        "destination": "Baratang Island",
+        "rank": 1,
+        "impression": 1,
+        "clicked": 0,
+        "reward": 0
+    },
+    {
+        "timestamp": "2026-12-05T12:59:53.319814+00:00",
+        "context": {
+            "types": [
+                "Beach",
+                "Nature"
+            ],
+            "activities": [
+                "Swimming",
+                "Relaxation"
+            ],
+            "budget": "Mid-range"
+        },
+        "destination_id": 255,
+        "destination": "Swaraj Dweep (Havelock Island)",
+        "rank": 2,
+        "impression": 1,
+        "clicked": 1,
+        "reward": 1
+    },
+    {
+        "timestamp": "2026-12-05T12:59:53.319814+00:00",
+        "context": {
+            "types": [
+                "Beach",
+                "Nature"
+            ],
+            "activities": [
+                "Swimming",
+                "Relaxation"
+            ],
+            "budget": "Mid-range"
+        },
+        "destination_id": 217,
+        "destination": "Unakoti",
+        "rank": 3,
+        "impression": 1,
+        "clicked": 0,
+        "reward": 0
+    },
+    {
+        "timestamp": "2026-12-05T12:59:53.319814+00:00",
+        "context": {
+            "types": [
+                "Beach",
+                "Nature"
+            ],
+            "activities": [
+                "Swimming",
+                "Relaxation"
+            ],
+            "budget": "Mid-range"
+        },
+        "destination_id": 239,
+        "destination": "Badrinath",
+        "rank": 4,
+        "impression": 1,
+        "clicked": 0,
+        "reward": 0
+    },
+    {
+        "timestamp": "2026-12-05T12:59:53.319814+00:00",
+        "context": {
+            "types": [
+                "Beach",
+                "Nature"
+            ],
+            "activities": [
+                "Swimming",
+                "Relaxation"
+            ],
+            "budget": "Mid-range"
+        },
+        "destination_id": 195,
+        "destination": "Mahabalipuram",
+        "rank": 5,
+        "impression": 1,
+        "clicked": 0,
+        "reward": 0
+    }
+]

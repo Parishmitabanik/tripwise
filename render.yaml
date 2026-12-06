@@ -1,0 +1,22 @@
+# Render Blueprint: one free web service built from the Dockerfile.
+# Every push to main is deployed automatically once the GitHub checks pass.
+services:
+  - type: web
+    name: tripwise
+    runtime: docker
+    plan: free
+    region: singapore
+    dockerfilePath: ./Dockerfile
+    dockerContext: .
+    autoDeployTrigger: checksPass
+    healthCheckPath: /
+    envVars:
+      # MongoDB Atlas connection string, so the bandit's learning survives restarts.
+      # Render asks for it when you create the Blueprint.
+      - key: MONGODB_URI
+        sync: false
+      - key: MONGODB_DB
+        value: tripwise
+      # Contact details Wikipedia asks API users to send, e.g. "TripWiseGroup10/1.0 (you@example.com)"
+      - key: WIKI_USER_AGENT
+        sync: false

@@ -1,0 +1,6966 @@
+[
+  {
+    "destinationId": 0,
+    "name": "Tirupati (Tirumala)",
+    "country": "India",
+    "state": "Andhra Pradesh",
+    "region_type": "State",
+    "types": [
+      "Cultural",
+      "Historical"
+    ],
+    "activities": [
+      "Cultural experiences",
+      "Sightseeing",
+      "Shopping"
+    ],
+    "accommodations": [
+      "Hotel",
+      "Hostel"
+    ],
+    "popularity": 0.8,
+    "popularity_tier": 5,
+    "price_level": "Budget",
+    "why_popular": "The Sri Venkateswara temple on Tirumala hill is one of the most visited pilgrimage shrines in the world."
+  },
+  {
+    "destinationId": 1,
+    "name": "Visakhapatnam",
+    "country": "India",
+    "state": "Andhra Pradesh",
+    "region_type": "State",
+    "types": [
+      "City",
+      "Beach"
+    ],
+    "activities": [
+      "Swimming",
+      "Sightseeing",
+      "Food tours",
+      "Museum visits"
+    ],
+    "accommodations": [
+      "Hotel",
+      "Resort",
+      "Apartment"
+    ],
+    "popularity": 0.62,
+    "popularity_tier": 4,
+    "price_level": "Mid-range",
+    "why_popular": "Port city with RK Beach, the INS Kursura submarine museum and the Kailasagiri hilltop park above the Bay of Bengal."
+  },
+  {
+    "destinationId": 2,
+    "name": "Araku Valley",
+    "country": "India",
+    "state": "Andhra Pradesh",
+    "region_type": "State",
+    "types": [
+      "Mountain",
+      "Nature"
+    ],
+    "activities": [
+      "Hiking",
+      "Photography",
+      "Camping",
+      "Cultural experiences"
+    ],
+    "accommodations": [
+      "Resort",
+      "Camping",
+      "Hotel"
+    ],
+    "popularity": 0.62,
+    "popularity_tier": 4,
+    "price_level": "Budget",
+    "why_popular": "Eastern Ghats valley of coffee plantations and tribal culture, reached by a scenic hill railway from Visakhapatnam."
+  },
+  {
+    "destinationId": 3,
+    "name": "Borra Caves",
+    "country": "India",
+    "state": "Andhra Pradesh",
+    "region_type": "State",
+    "types": [
+      "Nature",
+      "Adventure"
+    ],
+    "activities": [
+      "Sightseeing",
+      "Photography"
+    ],
+    "accommodations": [
+      "Hotel"
+    ],
+    "popularity": 0.45,
+    "popularity_tier": 3,
+    "price_level": "Budget",
+    "why_popular": "Large limestone caves in the Ananthagiri hills with striking stalactite and stalagmite formations."
+  },
+  {
+    "destinationId": 4,
+    "name": "Lepakshi",
+    "country": "India",
+    "state": "Andhra Pradesh",
+    "region_type": "State",
+    "types": [
+      "Historical",
+      "Cultural"
+    ],
+    "activities": [
+      "Sightseeing",
+      "Photography"
+    ],
+    "accommodations": [
+      "Hotel"
+    ],
+    "popularity": 0.3,
+    "popularity_tier": 2,
+    "price_level": "Budget",
+    "why_popular": "Vijayanagara-era Veerabhadra temple known for its hanging pillar, ceiling murals and a giant monolithic Nandi."
+  },
+  {
+    "destinationId": 5,
+    "name": "Gandikota",
+    "country": "India",
+    "state": "Andhra Pradesh",
+    "region_type": "State",
+    "types": [
+      "Adventure",
+      "Historical",
+      "Nature"
+    ],
+    "activities": [
+      "Camping",
+      "Hiking",
+      "Photography"
+    ],
+    "accommodations": [
+      "Camping",
+      "Hostel"
+    ],
+    "popularity": 0.45,
+    "popularity_tier": 3,
+    "price_level": "Budget",
+    "why_popular": "Often called the Grand Canyon of India: a fort above a deep gorge cut by the Pennar River, popular for camping."
+  },
+  {
+    "destinationId": 6,
+    "name": "Srisailam",
+    "country": "India",
+    "state": "Andhra Pradesh",
+    "region_type": "State",
+    "types": [
+      "Cultural",
+      "Wildlife"
+    ],
+    "activities": [
+      "Cultural experiences",
+      "Sightseeing",
+      "Safari",
+      "Photography"
+    ],
+    "accommodations": [
+      "Hotel"
+    ],
+    "popularity": 0.45,
+    "popularity_tier": 3,
+    "price_level": "Budget",
+    "why_popular": "Mallikarjuna Jyotirlinga temple above the Krishna River, inside the Nagarjunasagar-Srisailam tiger reserve."
+  },
+  {
+    "destinationId": 7,
+    "name": "Vijayawada",
+    "country": "India",
+    "state": "Andhra Pradesh",
+    "region_type": "State",
+    "types": [
+      "City",
+      "Cultural"
+    ],
+    "activities": [
+      "Cultural experiences",
+      "Sightseeing",
+      "Food tours",
+      "Shopping"
+    ],
+    "accommodations": [
+      "Hotel",
+      "Hostel"
+    ],
+    "popularity": 0.45,
+    "popularity_tier": 3,
+    "price_level": "Budget",
+    "why_popular": "Riverside city on the Krishna known for the Kanaka Durga temple, the Undavalli caves and Andhra cuisine."
+  },
+  {
+    "destinationId": 8,
+    "name": "Horsley Hills",
+    "country": "India",
+    "state": "Andhra Pradesh",
+    "region_type": "State",
+    "types": [
+      "Mountain",
+      "Relaxation"
+    ],
+    "activities": [
+      "Sightseeing",
+      "Hiking"
+    ],
+    "accommodations": [
+      "Resort"
+    ],
+    "popularity": 0.18,
+    "popularity_tier": 1,
+    "price_level": "Budget",
+    "why_popular": "Small hill resort in Chittoor district with eucalyptus forest and wide viewpoints."
+  },
+  {
+    "destinationId": 9,
+    "name": "Tawang",
+    "country": "India",
+    "state": "Arunachal Pradesh",
+    "region_type": "State",
+    "types": [
+      "Mountain",
+      "Cultural"
+    ],
+    "activities": [
+      "Cultural experiences",
+      "Sightseeing",
+      "Photography",
+      "Hiking"
+    ],
+    "accommodations": [
+      "Hotel",
+      "B&B"
+    ],
+    "popularity": 0.62,
+    "popularity_tier": 4,
+    "price_level": "Mid-range",
+    "why_popular": "Home to Tawang Monastery, India's largest Buddhist monastery, reached over the high Sela Pass."
+  },
+  {
+    "destinationId": 10,
+    "name": "Ziro Valley",
+    "country": "India",
+    "state": "Arunachal Pradesh",
+    "region_type": "State",
+    "types": [
+      "Nature",
+      "Cultural"
+    ],
+    "activities": [
+      "Cultural experiences",
+      "Photography",
+      "Hiking",
+      "Camping"
+    ],
+    "accommodations": [
+      "B&B",
+      "Camping"
+    ],
+    "popularity": 0.45,
+    "popularity_tier": 3,
+    "price_level": "Budget",
+    "why_popular": "Pine-ringed valley of the Apatani people, known for paddy-cum-fish farming and the Ziro Music Festival."
+  },
+  {
+    "destinationId": 11,
+    "name": "Dirang",
+    "country": "India",
+    "state": "Arunachal Pradesh",
+    "region_type": "State",
+    "types": [
+      "Mountain",
+      "Nature"
+    ],
+    "activities": [
+      "Hiking",
+      "Photography",
+      "Sightseeing"
+    ],
+    "accommodations": [
+      "B&B",
+      "Hotel"
+    ],
+    "popularity": 0.3,
+    "popularity_tier": 2,
+    "price_level": "Budget",
+    "why_popular": "Quiet valley town with hot springs, apple orchards and Monpa villages on the road to Tawang."
+  },
+  {
+    "destinationId": 12,
+    "name": "Namdapha National Park",
+    "country": "India",
+    "state": "Arunachal Pradesh",
+    "region_type": "State",
+    "types": [
+      "Wildlife",
+      "Nature"
+    ],
+    "activities": [
+      "Hiking",
+      "Camping",
+      "Photography"
+    ],
+    "accommodations": [
+      "Camping"
+    ],
+    "popularity": 0.3,
+    "popularity_tier": 2,
+    "price_level": "Budget",
+    "why_popular": "Vast rainforest reserve on the Myanmar border, home to tigers, leopards and clouded leopards."
+  },
+  {
+    "destinationId": 13,
+    "name": "Bomdila",
+    "country": "India",
+    "state": "Arunachal Pradesh",
+    "region_type": "State",
+    "types": [
+      "Mountain",
+      "Cultural"
+    ],
+    "activities": [
+      "Sightseeing",
+      "Cultural experiences",
+      "Photography"
+    ],
+    "accommodations": [
+      "Hotel",
+      "B&B"
+    ],
+    "popularity": 0.3,
+    "popularity_tier": 2,
+    "price_level": "Budget",
+    "why_popular": "Hill town with Buddhist monasteries and Himalayan views, a common stop between Assam and Tawang."
+  },
+  {
+    "destinationId": 14,
+    "name": "Mechuka",
+    "country": "India",
+    "state": "Arunachal Pradesh",
+    "region_type": "State",
+    "types": [
+      "Mountain",
+      "Nature",
+      "Adventure"
+    ],
+    "activities": [
+      "Hiking",
+      "Camping",
+      "Photography"
+    ],
+    "accommodations": [
+      "B&B",
+      "Camping"
+    ],
+    "popularity": 0.3,
+    "popularity_tier": 2,
+    "price_level": "Mid-range",
+    "why_popular": "Remote, wide Himalayan valley of meadows, rivers and Buddhist monasteries, popular with adventure travellers."
+  },
+  {
+    "destinationId": 15,
+    "name": "Pasighat",
+    "country": "India",
+    "state": "Arunachal Pradesh",
+    "region_type": "State",
+    "types": [
+      "Nature",
+      "Adventure"
+    ],
+    "activities": [
+      "Camping",
+      "Photography",
+      "Sightseeing"
+    ],
+    "accommodations": [
+      "Hotel",
+      "Camping"
+    ],
+    "popularity": 0.18,
+    "popularity_tier": 1,
+    "price_level": "Budget",
+    "why_popular": "Arunachal's oldest town, on the Siang River, a base for river rafting and the Daying Ering wildlife sanctuary."
+  },
+  {
+    "destinationId": 16,
+    "name": "Itanagar",
+    "country": "India",
+    "state": "Arunachal Pradesh",
+    "region_type": "State",
+    "types": [
+      "City",
+      "Historical"
+    ],
+    "activities": [
+      "Museum visits",
+      "Sightseeing"
+    ],
+    "accommodations": [
+      "Hotel"
+    ],
+    "popularity": 0.3,
+    "popularity_tier": 2,
+    "price_level": "Budget",
+    "why_popular": "State capital with the Ita Fort ruins, Ganga Lake and the Jawaharlal Nehru State Museum."
+  },
+  {
+    "destinationId": 17,
+    "name": "Kaziranga National Park",
+    "country": "India",
+    "state": "Assam",
+    "region_type": "State",
+    "types": [
+      "Wildlife",
+      "Nature"
+    ],
+    "activities": [
+      "Safari",
+      "Photography",
+      "Sightseeing"
+    ],
+    "accommodations": [
+      "Resort",
+      "Hotel"
+    ],
+    "popularity": 0.8,
+    "popularity_tier": 5,
+    "price_level": "Mid-range",
+    "why_popular": "UNESCO World Heritage park with the world's largest population of one-horned rhinoceros, seen on jeep and elephant safaris."
+  },
+  {
+    "destinationId": 18,
+    "name": "Guwahati",
+    "country": "India",
+    "state": "Assam",
+    "region_type": "State",
+    "types": [
+      "City",
+      "Cultural"
+    ],
+    "activities": [
+      "Cultural experiences",
+      "Sightseeing",
+      "Shopping",
+      "Food tours"
+    ],
+    "accommodations": [
+      "Hotel",
+      "Hostel"
+    ],
+    "popularity": 0.62,
+    "popularity_tier": 4,
+    "price_level": "Budget",
+    "why_popular": "Gateway to the Northeast on the Brahmaputra, known for the Kamakhya temple and river cruises."
+  },
+  {
+    "destinationId": 19,
+    "name": "Majuli",
+    "country": "India",
+    "state": "Assam",
+    "region_type": "State",
+    "types": [
+      "Island",
+      "Cultural"
+    ],
+    "activities": [
+      "Cultural experiences",
+      "Photography",
+      "Camping"
+    ],
+    "accommodations": [
+      "B&B",
+      "Hostel"
+    ],
+    "popularity": 0.45,
+    "popularity_tier": 3,
+    "price_level": "Budget",
+    "why_popular": "Large river island in the Brahmaputra with Vaishnavite satras, mask-making traditions and Mishing villages."
+  },
+  {
+    "destinationId": 20,
+    "name": "Manas National Park",
+    "country": "India",
+    "state": "Assam",
+    "region_type": "State",
+    "types": [
+      "Wildlife",
+      "Nature"
+    ],
+    "activities": [
+      "Safari",
+      "Photography"
+    ],
+    "accommodations": [
+      "Resort",
+      "Camping"
+    ],
+    "popularity": 0.45,
+    "popularity_tier": 3,
+    "price_level": "Mid-range",
+    "why_popular": "UNESCO World Heritage site on the Bhutan border, known for tigers, golden langurs and wild water buffalo."
+  },
+  {
+    "destinationId": 21,
+    "name": "Sivasagar",
+    "country": "India",
+    "state": "Assam",
+    "region_type": "State",
+    "types": [
+      "Historical",
+      "Cultural"
+    ],
+    "activities": [
+      "Sightseeing",
+      "Museum visits",
+      "Photography"
+    ],
+    "accommodations": [
+      "Hotel"
+    ],
+    "popularity": 0.3,
+    "popularity_tier": 2,
+    "price_level": "Budget",
+    "why_popular": "Former Ahom capital with the Rang Ghar pavilion, the Talatal Ghar palace and the Sivadol temple."
+  },
+  {
+    "destinationId": 22,
+    "name": "Jorhat tea estates",
+    "country": "India",
+    "state": "Assam",
+    "region_type": "State",
+    "types": [
+      "Nature",
+      "Cultural",
+      "Relaxation"
+    ],
+    "activities": [
+      "Food tours",
+      "Photography",
+      "Sightseeing"
+    ],
+    "accommodations": [
+      "Villa",
+      "Resort",
+      "B&B"
+    ],
+    "popularity": 0.3,
+    "popularity_tier": 2,
+    "price_level": "Premium",
+    "why_popular": "Heart of Assam tea country, with heritage tea-bungalow stays and the Tocklai tea research institute."
+  },
+  {
+    "destinationId": 23,
+    "name": "Pobitora Wildlife Sanctuary",
+    "country": "India",
+    "state": "Assam",
+    "region_type": "State",
+    "types": [
+      "Wildlife"
+    ],
+    "activities": [
+      "Safari",
+      "Photography"
+    ],
+    "accommodations": [
+      "Resort"
+    ],
+    "popularity": 0.3,
+    "popularity_tier": 2,
+    "price_level": "Budget",
+    "why_popular": "Small sanctuary near Guwahati with a very high density of one-horned rhinos, ideal for a day safari."
+  },
+  {
+    "destinationId": 24,
+    "name": "Haflong",
+    "country": "India",
+    "state": "Assam",
+    "region_type": "State",
+    "types": [
+      "Mountain",
+      "Nature"
+    ],
+    "activities": [
+      "Hiking",
+      "Photography",
+      "Sightseeing"
+    ],
+    "accommodations": [
+      "Hotel"
+    ],
+    "popularity": 0.18,
+    "popularity_tier": 1,
+    "price_level": "Budget",
+    "why_popular": "Assam's only hill station, with a lake, rolling hills and the Jatinga bird phenomenon nearby."
+  },
+  {
+    "destinationId": 25,
+    "name": "Dibru-Saikhowa National Park",
+    "country": "India",
+    "state": "Assam",
+    "region_type": "State",
+    "types": [
+      "Wildlife",
+      "Nature"
+    ],
+    "activities": [
+      "Safari",
+      "Photography"
+    ],
+    "accommodations": [
+      "Resort"
+    ],
+    "popularity": 0.18,
+    "popularity_tier": 1,
+    "price_level": "Budget",
+    "why_popular": "River-island park on the Brahmaputra, famous for feral horses and rich birdlife."
+  },
+  {
+    "destinationId": 26,
+    "name": "Bodh Gaya",
+    "country": "India",
+    "state": "Bihar",
+    "region_type": "State",
+    "types": [
+      "Cultural",
+      "Historical"
+    ],
+    "activities": [
+      "Cultural experiences",
+      "Sightseeing",
+      "Museum visits"
+    ],
+    "accommodations": [
+      "Hotel",
+      "Hostel"
+    ],
+    "popularity": 0.62,
+    "popularity_tier": 4,
+    "price_level": "Budget",
+    "why_popular": "The UNESCO-listed Mahabodhi Temple marks where the Buddha attained enlightenment, drawing pilgrims from across Asia."
+  },
+  {
+    "destinationId": 27,
+    "name": "Nalanda",
+    "country": "India",
+    "state": "Bihar",
+    "region_type": "State",
+    "types": [
+      "Historical"
+    ],
+    "activities": [
+      "Sightseeing",
+      "Museum visits",
+      "Photography"
+    ],
+    "accommodations": [
+      "Hotel"
+    ],
+    "popularity": 0.45,
+    "popularity_tier": 3,
+    "price_level": "Budget",
+    "why_popular": "Ruins of the ancient Nalanda Mahavihara, a UNESCO World Heritage site and one of the earliest residential universities."
+  },
+  {
+    "destinationId": 28,
+    "name": "Rajgir",
+    "country": "India",
+    "state": "Bihar",
+    "region_type": "State",
+    "types": [
+      "Historical",
+      "Cultural",
+      "Nature"
+    ],
+    "activities": [
+      "Sightseeing",
+      "Cultural experiences",
+      "Photography",
+      "Spa"
+    ],
+    "accommodations": [
+      "Hotel",
+      "Resort"
+    ],
+    "popularity": 0.45,
+    "popularity_tier": 3,
+    "price_level": "Budget",
+    "why_popular": "Hill-ringed town linked to the Buddha and Mahavira, with the Vishwa Shanti Stupa ropeway and hot springs."
+  },
+  {
+    "destinationId": 29,
+    "name": "Patna",
+    "country": "India",
+    "state": "Bihar",
+    "region_type": "State",
+    "types": [
+      "City",
+      "Historical"
+    ],
+    "activities": [
+      "Museum visits",
+      "Sightseeing",
+      "Food tours",
+      "Shopping"
+    ],
+    "accommodations": [
+      "Hotel",
+      "Hostel"
+    ],
+    "popularity": 0.45,
+    "popularity_tier": 3,
+    "price_level": "Budget",
+    "why_popular": "State capital with the Bihar Museum, the Golghar granary, Takht Sri Patna Sahib and litti-chokha street food."
+  },
+  {
+    "destinationId": 30,
+    "name": "Vaishali",
+    "country": "India",
+    "state": "Bihar",
+    "region_type": "State",
+    "types": [
+      "Historical",
+      "Cultural"
+    ],
+    "activities": [
+      "Sightseeing",
+      "Museum visits"
+    ],
+    "accommodations": [
+      "Hotel"
+    ],
+    "popularity": 0.3,
+    "popularity_tier": 2,
+    "price_level": "Budget",
+    "why_popular": "Ancient republic city linked to the Buddha's final journey, with an Ashokan lion pillar and a relic stupa."
+  },
+  {
+    "destinationId": 31,
+    "name": "Valmiki Tiger Reserve",
+    "country": "India",
+    "state": "Bihar",
+    "region_type": "State",
+    "types": [
+      "Wildlife",
+      "Nature"
+    ],
+    "activities": [
+      "Safari",
+      "Camping",
+      "Photography"
+    ],
+    "accommodations": [
+      "Resort",
+      "Camping"
+    ],
+    "popularity": 0.18,
+    "popularity_tier": 1,
+    "price_level": "Budget",
+    "why_popular": "Bihar's only tiger reserve, in the Terai forests along the Nepal border."
+  },
+  {
+    "destinationId": 32,
+    "name": "Vikramshila",
+    "country": "India",
+    "state": "Bihar",
+    "region_type": "State",
+    "types": [
+      "Historical"
+    ],
+    "activities": [
+      "Sightseeing",
+      "Museum visits"
+    ],
+    "accommodations": [
+      "Hotel"
+    ],
+    "popularity": 0.18,
+    "popularity_tier": 1,
+    "price_level": "Budget",
+    "why_popular": "Ruins of the Pala-era Vikramshila monastic university near Bhagalpur, a major centre of Buddhist learning."
+  },
+  {
+    "destinationId": 33,
+    "name": "Chitrakote Falls",
+    "country": "India",
+    "state": "Chhattisgarh",
+    "region_type": "State",
+    "types": [
+      "Nature"
+    ],
+    "activities": [
+      "Photography",
+      "Sightseeing"
+    ],
+    "accommodations": [
+      "Resort",
+      "Hotel"
+    ],
+    "popularity": 0.45,
+    "popularity_tier": 3,
+    "price_level": "Budget",
+    "why_popular": "India's widest waterfall, on the Indravati River, often called the Niagara of India."
+  },
+  {
+    "destinationId": 34,
+    "name": "Jagdalpur (Bastar)",
+    "country": "India",
+    "state": "Chhattisgarh",
+    "region_type": "State",
+    "types": [
+      "Cultural",
+      "Nature"
+    ],
+    "activities": [
+      "Cultural experiences",
+      "Shopping",
+      "Museum visits"
+    ],
+    "accommodations": [
+      "Hotel"
+    ],
+    "popularity": 0.3,
+    "popularity_tier": 2,
+    "price_level": "Budget",
+    "why_popular": "Centre of Bastar's tribal culture, famous for the long Bastar Dussehra festival and dhokra metal craft."
+  },
+  {
+    "destinationId": 35,
+    "name": "Kanger Valley National Park",
+    "country": "India",
+    "state": "Chhattisgarh",
+    "region_type": "State",
+    "types": [
+      "Nature",
+      "Wildlife"
+    ],
+    "activities": [
+      "Hiking",
+      "Photography",
+      "Sightseeing"
+    ],
+    "accommodations": [
+      "Camping",
+      "Resort"
+    ],
+    "popularity": 0.3,
+    "popularity_tier": 2,
+    "price_level": "Budget",
+    "why_popular": "Forested park with the Kotumsar limestone caves and the Tirathgarh waterfall."
+  },
+  {
+    "destinationId": 36,
+    "name": "Sirpur",
+    "country": "India",
+    "state": "Chhattisgarh",
+    "region_type": "State",
+    "types": [
+      "Historical",
+      "Cultural"
+    ],
+    "activities": [
+      "Sightseeing",
+      "Museum visits"
+    ],
+    "accommodations": [
+      "Hotel"
+    ],
+    "popularity": 0.18,
+    "popularity_tier": 1,
+    "price_level": "Budget",
+    "why_popular": "Archaeological site with the brick Lakshmana temple and early-medieval Buddhist monasteries."
+  },
+  {
+    "destinationId": 37,
+    "name": "Raipur",
+    "country": "India",
+    "state": "Chhattisgarh",
+    "region_type": "State",
+    "types": [
+      "City"
+    ],
+    "activities": [
+      "Shopping",
+      "Food tours",
+      "Museum visits"
+    ],
+    "accommodations": [
+      "Hotel",
+      "Hostel"
+    ],
+    "popularity": 0.3,
+    "popularity_tier": 2,
+    "price_level": "Budget",
+    "why_popular": "State capital with the Purkhauti Muktangan open-air museum of tribal life; base for central Chhattisgarh."
+  },
+  {
+    "destinationId": 38,
+    "name": "Barnawapara Wildlife Sanctuary",
+    "country": "India",
+    "state": "Chhattisgarh",
+    "region_type": "State",
+    "types": [
+      "Wildlife"
+    ],
+    "activities": [
+      "Safari",
+      "Photography"
+    ],
+    "accommodations": [
+      "Resort",
+      "Camping"
+    ],
+    "popularity": 0.18,
+    "popularity_tier": 1,
+    "price_level": "Budget",
+    "why_popular": "Dry deciduous forest known for gaur, leopards and birdlife, a short drive from Raipur."
+  },
+  {
+    "destinationId": 39,
+    "name": "Mainpat",
+    "country": "India",
+    "state": "Chhattisgarh",
+    "region_type": "State",
+    "types": [
+      "Mountain"
+    ],
+    "activities": [
+      "Sightseeing",
+      "Photography"
+    ],
+    "accommodations": [
+      "Hotel"
+    ],
+    "popularity": 0.18,
+    "popularity_tier": 1,
+    "price_level": "Budget",
+    "why_popular": "Plateau called the Shimla of Chhattisgarh, home to a Tibetan settlement and monasteries."
+  },
+  {
+    "destinationId": 40,
+    "name": "Baga and Calangute",
+    "country": "India",
+    "state": "Goa",
+    "region_type": "State",
+    "types": [
+      "Beach"
+    ],
+    "activities": [
+      "Nightlife",
+      "Swimming",
+      "Food tours",
+      "Shopping"
+    ],
+    "accommodations": [
+      "Hotel",
+      "Resort",
+      "Hostel",
+      "Apartment"
+    ],
+    "popularity": 0.8,
+    "popularity_tier": 5,
+    "price_level": "Mid-range",
+    "why_popular": "North Goa's busiest beaches, known for water sports, beach shacks, night markets and nightlife."
+  },
+  {
+    "destinationId": 41,
+    "name": "Anjuna and Vagator",
+    "country": "India",
+    "state": "Goa",
+    "region_type": "State",
+    "types": [
+      "Beach"
+    ],
+    "activities": [
+      "Nightlife",
+      "Shopping",
+      "Swimming",
+      "Photography"
+    ],
+    "accommodations": [
+      "Hostel",
+      "Apartment",
+      "Villa"
+    ],
+    "popularity": 0.62,
+    "popularity_tier": 4,
+    "price_level": "Mid-range",
+    "why_popular": "Cliffside beaches famous for the Anjuna flea market, Chapora Fort views and party culture."
+  },
+  {
+    "destinationId": 42,
+    "name": "Palolem",
+    "country": "India",
+    "state": "Goa",
+    "region_type": "State",
+    "types": [
+      "Beach",
+      "Relaxation"
+    ],
+    "activities": [
+      "Swimming",
+      "Spa",
+      "Photography",
+      "Nightlife"
+    ],
+    "accommodations": [
+      "B&B",
+      "Villa",
+      "Resort"
+    ],
+    "popularity": 0.62,
+    "popularity_tier": 4,
+    "price_level": "Mid-range",
+    "why_popular": "Crescent-shaped South Goa beach known for calm water, kayaking, silent-disco nights and beach huts."
+  },
+  {
+    "destinationId": 43,
+    "name": "Old Goa",
+    "country": "India",
+    "state": "Goa",
+    "region_type": "State",
+    "types": [
+      "Historical",
+      "Cultural"
+    ],
+    "activities": [
+      "Sightseeing",
+      "Museum visits",
+      "Photography"
+    ],
+    "accommodations": [
+      "Hotel"
+    ],
+    "popularity": 0.62,
+    "popularity_tier": 4,
+    "price_level": "Mid-range",
+    "why_popular": "UNESCO-listed Portuguese-era churches, including the Basilica of Bom Jesus with St Francis Xavier's relics."
+  },
+  {
+    "destinationId": 44,
+    "name": "Panaji and Fontainhas",
+    "country": "India",
+    "state": "Goa",
+    "region_type": "State",
+    "types": [
+      "City",
+      "Cultural",
+      "Food"
+    ],
+    "activities": [
+      "Food tours",
+      "Sightseeing",
+      "Photography",
+      "Nightlife"
+    ],
+    "accommodations": [
+      "Hotel",
+      "Apartment",
+      "B&B"
+    ],
+    "popularity": 0.45,
+    "popularity_tier": 3,
+    "price_level": "Mid-range",
+    "why_popular": "Riverside capital with the colourful Latin Quarter of Fontainhas, river casinos and Goan-Portuguese food."
+  },
+  {
+    "destinationId": 45,
+    "name": "Dudhsagar Falls",
+    "country": "India",
+    "state": "Goa",
+    "region_type": "State",
+    "types": [
+      "Nature",
+      "Adventure"
+    ],
+    "activities": [
+      "Hiking",
+      "Photography",
+      "Swimming"
+    ],
+    "accommodations": [
+      "Resort",
+      "Camping"
+    ],
+    "popularity": 0.62,
+    "popularity_tier": 4,
+    "price_level": "Mid-range",
+    "why_popular": "Four-tiered waterfall in the Bhagwan Mahavir sanctuary, reached by jeep or trek in and after the monsoon."
+  },
+  {
+    "destinationId": 46,
+    "name": "Grande Island",
+    "country": "India",
+    "state": "Goa",
+    "region_type": "State",
+    "types": [
+      "Island",
+      "Adventure"
+    ],
+    "activities": [
+      "Diving",
+      "Swimming",
+      "Photography"
+    ],
+    "accommodations": [
+      "Resort"
+    ],
+    "popularity": 0.3,
+    "popularity_tier": 2,
+    "price_level": "Premium",
+    "why_popular": "Small island off Vasco reached by boat, popular for snorkelling, trial scuba dives and dolphin spotting."
+  },
+  {
+    "destinationId": 47,
+    "name": "Agonda",
+    "country": "India",
+    "state": "Goa",
+    "region_type": "State",
+    "types": [
+      "Beach",
+      "Relaxation"
+    ],
+    "activities": [
+      "Swimming",
+      "Spa",
+      "Photography"
+    ],
+    "accommodations": [
+      "Villa",
+      "B&B",
+      "Resort"
+    ],
+    "popularity": 0.3,
+    "popularity_tier": 2,
+    "price_level": "Premium",
+    "why_popular": "Quiet South Goa beach and olive ridley turtle nesting site, with yoga retreats and beach cottages."
+  },
+  {
+    "destinationId": 48,
+    "name": "Statue of Unity (Ekta Nagar)",
+    "country": "India",
+    "state": "Gujarat",
+    "region_type": "State",
+    "types": [
+      "Cultural",
+      "Historical"
+    ],
+    "activities": [
+      "Sightseeing",
+      "Photography",
+      "Museum visits"
+    ],
+    "accommodations": [
+      "Hotel",
+      "Resort"
+    ],
+    "popularity": 0.8,
+    "popularity_tier": 5,
+    "price_level": "Mid-range",
+    "why_popular": "The world's tallest statue, of Sardar Vallabhbhai Patel, beside the Sardar Sarovar dam with a viewing gallery."
+  },
+  {
+    "destinationId": 49,
+    "name": "Rann of Kutch",
+    "country": "India",
+    "state": "Gujarat",
+    "region_type": "State",
+    "types": [
+      "Nature",
+      "Cultural"
+    ],
+    "activities": [
+      "Cultural experiences",
+      "Camping",
+      "Photography",
+      "Shopping"
+    ],
+    "accommodations": [
+      "Camping",
+      "Resort"
+    ],
+    "popularity": 0.62,
+    "popularity_tier": 4,
+    "price_level": "Premium",
+    "why_popular": "Vast white salt desert that hosts the Rann Utsav tent city, with Kutchi embroidery villages nearby."
+  },
+  {
+    "destinationId": 50,
+    "name": "Gir National Park",
+    "country": "India",
+    "state": "Gujarat",
+    "region_type": "State",
+    "types": [
+      "Wildlife"
+    ],
+    "activities": [
+      "Safari",
+      "Photography"
+    ],
+    "accommodations": [
+      "Resort"
+    ],
+    "popularity": 0.62,
+    "popularity_tier": 4,
+    "price_level": "Premium",
+    "why_popular": "The only place in the world where wild Asiatic lions live, seen on jeep safaris from Sasan Gir."
+  },
+  {
+    "destinationId": 51,
+    "name": "Ahmedabad",
+    "country": "India",
+    "state": "Gujarat",
+    "region_type": "State",
+    "types": [
+      "City",
+      "Historical",
+      "Food"
+    ],
+    "activities": [
+      "Sightseeing",
+      "Food tours",
+      "Museum visits",
+      "Shopping"
+    ],
+    "accommodations": [
+      "Hotel",
+      "Hostel"
+    ],
+    "popularity": 0.62,
+    "popularity_tier": 4,
+    "price_level": "Budget",
+    "why_popular": "India's first UNESCO World Heritage City, known for its old pols, Sabarmati Ashram and Manek Chowk night food market."
+  },
+  {
+    "destinationId": 52,
+    "name": "Rani ki Vav (Patan)",
+    "country": "India",
+    "state": "Gujarat",
+    "region_type": "State",
+    "types": [
+      "Historical"
+    ],
+    "activities": [
+      "Sightseeing",
+      "Photography"
+    ],
+    "accommodations": [
+      "Hotel"
+    ],
+    "popularity": 0.45,
+    "popularity_tier": 3,
+    "price_level": "Budget",
+    "why_popular": "UNESCO-listed 11th-century stepwell with richly carved galleries; Patan is also known for Patola silk."
+  },
+  {
+    "destinationId": 53,
+    "name": "Somnath",
+    "country": "India",
+    "state": "Gujarat",
+    "region_type": "State",
+    "types": [
+      "Cultural",
+      "Beach"
+    ],
+    "activities": [
+      "Cultural experiences",
+      "Sightseeing"
+    ],
+    "accommodations": [
+      "Hotel"
+    ],
+    "popularity": 0.62,
+    "popularity_tier": 4,
+    "price_level": "Budget",
+    "why_popular": "Seaside Somnath temple, revered as the first of the twelve Jyotirlingas."
+  },
+  {
+    "destinationId": 54,
+    "name": "Dwarka",
+    "country": "India",
+    "state": "Gujarat",
+    "region_type": "State",
+    "types": [
+      "Cultural",
+      "Beach"
+    ],
+    "activities": [
+      "Cultural experiences",
+      "Sightseeing"
+    ],
+    "accommodations": [
+      "Hotel"
+    ],
+    "popularity": 0.62,
+    "popularity_tier": 4,
+    "price_level": "Budget",
+    "why_popular": "Krishna's legendary city, with the Dwarkadhish temple and the Sudarshan Setu bridge to Bet Dwarka."
+  },
+  {
+    "destinationId": 55,
+    "name": "Champaner-Pavagadh",
+    "country": "India",
+    "state": "Gujarat",
+    "region_type": "State",
+    "types": [
+      "Historical",
+      "Mountain"
+    ],
+    "activities": [
+      "Sightseeing",
+      "Hiking",
+      "Photography"
+    ],
+    "accommodations": [
+      "Hotel"
+    ],
+    "popularity": 0.3,
+    "popularity_tier": 2,
+    "price_level": "Budget",
+    "why_popular": "UNESCO-listed archaeological park with sultanate-era mosques below Pavagadh hill and its Kalika Mata temple."
+  },
+  {
+    "destinationId": 56,
+    "name": "Saputara",
+    "country": "India",
+    "state": "Gujarat",
+    "region_type": "State",
+    "types": [
+      "Mountain",
+      "Relaxation"
+    ],
+    "activities": [
+      "Sightseeing",
+      "Photography",
+      "Hiking"
+    ],
+    "accommodations": [
+      "Resort",
+      "Hotel"
+    ],
+    "popularity": 0.3,
+    "popularity_tier": 2,
+    "price_level": "Mid-range",
+    "why_popular": "Gujarat's main hill station in the Dang forests, with a lake, a ropeway and a monsoon festival."
+  },
+  {
+    "destinationId": 57,
+    "name": "Dholavira",
+    "country": "India",
+    "state": "Gujarat",
+    "region_type": "State",
+    "types": [
+      "Historical"
+    ],
+    "activities": [
+      "Sightseeing",
+      "Museum visits",
+      "Photography"
+    ],
+    "accommodations": [
+      "Resort",
+      "Hotel"
+    ],
+    "popularity": 0.3,
+    "popularity_tier": 2,
+    "price_level": "Mid-range",
+    "why_popular": "UNESCO-listed Harappan city in Kutch, famous for its ancient water-management system."
+  },
+  {
+    "destinationId": 58,
+    "name": "Vadodara",
+    "country": "India",
+    "state": "Gujarat",
+    "region_type": "State",
+    "types": [
+      "City",
+      "Historical"
+    ],
+    "activities": [
+      "Sightseeing",
+      "Museum visits"
+    ],
+    "accommodations": [
+      "Hotel"
+    ],
+    "popularity": 0.3,
+    "popularity_tier": 2,
+    "price_level": "Budget",
+    "why_popular": "Former Gaekwad capital with the Laxmi Vilas Palace and the Baroda Museum."
+  },
+  {
+    "destinationId": 59,
+    "name": "Polo Forest",
+    "country": "India",
+    "state": "Gujarat",
+    "region_type": "State",
+    "types": [
+      "Nature",
+      "Historical"
+    ],
+    "activities": [
+      "Hiking",
+      "Camping",
+      "Photography"
+    ],
+    "accommodations": [
+      "Camping",
+      "Resort"
+    ],
+    "popularity": 0.18,
+    "popularity_tier": 1,
+    "price_level": "Budget",
+    "why_popular": "Dense forest with ruined medieval temples and rivers, popular for monsoon camping."
+  },
+  {
+    "destinationId": 60,
+    "name": "Kurukshetra",
+    "country": "India",
+    "state": "Haryana",
+    "region_type": "State",
+    "types": [
+      "Cultural",
+      "Historical"
+    ],
+    "activities": [
+      "Cultural experiences",
+      "Museum visits",
+      "Sightseeing"
+    ],
+    "accommodations": [
+      "Hotel"
+    ],
+    "popularity": 0.45,
+    "popularity_tier": 3,
+    "price_level": "Budget",
+    "why_popular": "Battlefield of the Mahabharata, with Brahma Sarovar, Jyotisar and the International Gita Mahotsav."
+  },
+  {
+    "destinationId": 61,
+    "name": "Gurugram",
+    "country": "India",
+    "state": "Haryana",
+    "region_type": "State",
+    "types": [
+      "City"
+    ],
+    "activities": [
+      "Nightlife",
+      "Shopping",
+      "Food tours"
+    ],
+    "accommodations": [
+      "Hotel",
+      "Apartment"
+    ],
+    "popularity": 0.45,
+    "popularity_tier": 3,
+    "price_level": "Premium",
+    "why_popular": "Corporate hub known for Cyber Hub dining, large malls and nightlife."
+  },
+  {
+    "destinationId": 62,
+    "name": "Sultanpur National Park",
+    "country": "India",
+    "state": "Haryana",
+    "region_type": "State",
+    "types": [
+      "Wildlife",
+      "Nature"
+    ],
+    "activities": [
+      "Photography",
+      "Sightseeing"
+    ],
+    "accommodations": [
+      "Hotel"
+    ],
+    "popularity": 0.3,
+    "popularity_tier": 2,
+    "price_level": "Budget",
+    "why_popular": "Wetland bird park near Gurugram, busy with migratory birds in winter."
+  },
+  {
+    "destinationId": 63,
+    "name": "Pinjore Gardens",
+    "country": "India",
+    "state": "Haryana",
+    "region_type": "State",
+    "types": [
+      "Historical",
+      "Relaxation"
+    ],
+    "activities": [
+      "Sightseeing",
+      "Photography"
+    ],
+    "accommodations": [
+      "Hotel"
+    ],
+    "popularity": 0.3,
+    "popularity_tier": 2,
+    "price_level": "Budget",
+    "why_popular": "Terraced Mughal-style Yadavindra Gardens near Chandigarh, lit up in the evenings."
+  },
+  {
+    "destinationId": 64,
+    "name": "Morni Hills",
+    "country": "India",
+    "state": "Haryana",
+    "region_type": "State",
+    "types": [
+      "Mountain",
+      "Nature"
+    ],
+    "activities": [
+      "Hiking",
+      "Camping",
+      "Photography"
+    ],
+    "accommodations": [
+      "Resort",
+      "Camping"
+    ],
+    "popularity": 0.18,
+    "popularity_tier": 1,
+    "price_level": "Budget",
+    "why_popular": "Haryana's only hill station, with the Tikkar Taal lakes and trails in the Shivaliks."
+  },
+  {
+    "destinationId": 65,
+    "name": "Manali",
+    "country": "India",
+    "state": "Himachal Pradesh",
+    "region_type": "State",
+    "types": [
+      "Mountain",
+      "Adventure"
+    ],
+    "activities": [
+      "Skiing",
+      "Hiking",
+      "Camping",
+      "Shopping"
+    ],
+    "accommodations": [
+      "Hotel",
+      "Resort",
+      "Hostel",
+      "Villa"
+    ],
+    "popularity": 0.8,
+    "popularity_tier": 5,
+    "price_level": "Mid-range",
+    "why_popular": "Beas valley town for Solang snow sports, Atal Tunnel trips to Lahaul and the Old Manali cafe scene."
+  },
+  {
+    "destinationId": 66,
+    "name": "Shimla",
+    "country": "India",
+    "state": "Himachal Pradesh",
+    "region_type": "State",
+    "types": [
+      "Mountain",
+      "Historical"
+    ],
+    "activities": [
+      "Sightseeing",
+      "Shopping",
+      "Photography"
+    ],
+    "accommodations": [
+      "Hotel",
+      "Resort"
+    ],
+    "popularity": 0.8,
+    "popularity_tier": 5,
+    "price_level": "Mid-range",
+    "why_popular": "Former British summer capital with the Mall Road, the Ridge and the UNESCO-listed Kalka-Shimla toy train."
+  },
+  {
+    "destinationId": 67,
+    "name": "Dharamshala and McLeod Ganj",
+    "country": "India",
+    "state": "Himachal Pradesh",
+    "region_type": "State",
+    "types": [
+      "Mountain",
+      "Cultural"
+    ],
+    "activities": [
+      "Cultural experiences",
+      "Hiking",
+      "Food tours",
+      "Shopping"
+    ],
+    "accommodations": [
+      "Hotel",
+      "Hostel",
+      "B&B"
+    ],
+    "popularity": 0.62,
+    "popularity_tier": 4,
+    "price_level": "Budget",
+    "why_popular": "Home of the Dalai Lama and the Tibetan government-in-exile, base for the Triund trek and Tibetan cafes."
+  },
+  {
+    "destinationId": 68,
+    "name": "Kasol and Parvati Valley",
+    "country": "India",
+    "state": "Himachal Pradesh",
+    "region_type": "State",
+    "types": [
+      "Mountain",
+      "Adventure"
+    ],
+    "activities": [
+      "Hiking",
+      "Camping",
+      "Food tours"
+    ],
+    "accommodations": [
+      "Hostel",
+      "Camping",
+      "B&B"
+    ],
+    "popularity": 0.62,
+    "popularity_tier": 4,
+    "price_level": "Budget",
+    "why_popular": "Backpacker valley along the Parvati River, the starting point for the Kheerganga trek."
+  },
+  {
+    "destinationId": 69,
+    "name": "Spiti Valley",
+    "country": "India",
+    "state": "Himachal Pradesh",
+    "region_type": "State",
+    "types": [
+      "Mountain",
+      "Adventure"
+    ],
+    "activities": [
+      "Hiking",
+      "Camping",
+      "Photography",
+      "Cultural experiences"
+    ],
+    "accommodations": [
+      "B&B",
+      "Camping"
+    ],
+    "popularity": 0.45,
+    "popularity_tier": 3,
+    "price_level": "Mid-range",
+    "why_popular": "Cold desert valley with Key Monastery, Chandratal lake and high villages such as Langza and Komic."
+  },
+  {
+    "destinationId": 70,
+    "name": "Dalhousie and Khajjiar",
+    "country": "India",
+    "state": "Himachal Pradesh",
+    "region_type": "State",
+    "types": [
+      "Mountain",
+      "Relaxation"
+    ],
+    "activities": [
+      "Sightseeing",
+      "Photography",
+      "Hiking"
+    ],
+    "accommodations": [
+      "Hotel",
+      "Resort"
+    ],
+    "popularity": 0.45,
+    "popularity_tier": 3,
+    "price_level": "Mid-range",
+    "why_popular": "Colonial hill town near the Khajjiar meadow, often called India's mini-Switzerland."
+  },
+  {
+    "destinationId": 71,
+    "name": "Kullu",
+    "country": "India",
+    "state": "Himachal Pradesh",
+    "region_type": "State",
+    "types": [
+      "Mountain",
+      "Adventure",
+      "Cultural"
+    ],
+    "activities": [
+      "Hiking",
+      "Camping",
+      "Cultural experiences",
+      "Shopping"
+    ],
+    "accommodations": [
+      "Hotel",
+      "Resort"
+    ],
+    "popularity": 0.45,
+    "popularity_tier": 3,
+    "price_level": "Budget",
+    "why_popular": "Valley known for river rafting on the Beas, Kullu shawls and the week-long Kullu Dussehra."
+  },
+  {
+    "destinationId": 72,
+    "name": "Kasauli",
+    "country": "India",
+    "state": "Himachal Pradesh",
+    "region_type": "State",
+    "types": [
+      "Mountain",
+      "Relaxation"
+    ],
+    "activities": [
+      "Sightseeing",
+      "Hiking",
+      "Photography"
+    ],
+    "accommodations": [
+      "Hotel",
+      "Resort"
+    ],
+    "popularity": 0.45,
+    "popularity_tier": 3,
+    "price_level": "Mid-range",
+    "why_popular": "Quiet cantonment hill town with colonial churches, pine walks and sunset views."
+  },
+  {
+    "destinationId": 73,
+    "name": "Bir Billing",
+    "country": "India",
+    "state": "Himachal Pradesh",
+    "region_type": "State",
+    "types": [
+      "Adventure",
+      "Mountain"
+    ],
+    "activities": [
+      "Photography",
+      "Camping",
+      "Hiking"
+    ],
+    "accommodations": [
+      "Hostel",
+      "Camping"
+    ],
+    "popularity": 0.45,
+    "popularity_tier": 3,
+    "price_level": "Budget",
+    "why_popular": "One of the world's best-known paragliding sites, with Tibetan monasteries and cafes in Bir."
+  },
+  {
+    "destinationId": 74,
+    "name": "Great Himalayan National Park",
+    "country": "India",
+    "state": "Himachal Pradesh",
+    "region_type": "State",
+    "types": [
+      "Nature",
+      "Wildlife"
+    ],
+    "activities": [
+      "Hiking",
+      "Camping",
+      "Photography"
+    ],
+    "accommodations": [
+      "Camping",
+      "B&B"
+    ],
+    "popularity": 0.3,
+    "popularity_tier": 2,
+    "price_level": "Budget",
+    "why_popular": "UNESCO World Heritage park in Kullu district with multi-day treks through alpine meadows."
+  },
+  {
+    "destinationId": 75,
+    "name": "Chitkul and Sangla",
+    "country": "India",
+    "state": "Himachal Pradesh",
+    "region_type": "State",
+    "types": [
+      "Mountain",
+      "Nature"
+    ],
+    "activities": [
+      "Hiking",
+      "Photography",
+      "Camping"
+    ],
+    "accommodations": [
+      "B&B",
+      "Camping"
+    ],
+    "popularity": 0.3,
+    "popularity_tier": 2,
+    "price_level": "Mid-range",
+    "why_popular": "Kinnaur valley of apple orchards ending at Chitkul, the last village on the road before the Tibet border."
+  },
+  {
+    "destinationId": 76,
+    "name": "Tirthan Valley",
+    "country": "India",
+    "state": "Himachal Pradesh",
+    "region_type": "State",
+    "types": [
+      "Nature",
+      "Relaxation"
+    ],
+    "activities": [
+      "Hiking",
+      "Photography",
+      "Camping"
+    ],
+    "accommodations": [
+      "B&B",
+      "Camping"
+    ],
+    "popularity": 0.3,
+    "popularity_tier": 2,
+    "price_level": "Budget",
+    "why_popular": "Trout streams and homestays at the gateway to the Great Himalayan National Park."
+  },
+  {
+    "destinationId": 77,
+    "name": "Ranchi",
+    "country": "India",
+    "state": "Jharkhand",
+    "region_type": "State",
+    "types": [
+      "City",
+      "Nature"
+    ],
+    "activities": [
+      "Sightseeing",
+      "Photography",
+      "Shopping"
+    ],
+    "accommodations": [
+      "Hotel"
+    ],
+    "popularity": 0.45,
+    "popularity_tier": 3,
+    "price_level": "Budget",
+    "why_popular": "City of waterfalls, with Hundru, Dassam and Jonha falls within easy reach."
+  },
+  {
+    "destinationId": 78,
+    "name": "Netarhat",
+    "country": "India",
+    "state": "Jharkhand",
+    "region_type": "State",
+    "types": [
+      "Mountain",
+      "Relaxation"
+    ],
+    "activities": [
+      "Photography",
+      "Hiking",
+      "Sightseeing"
+    ],
+    "accommodations": [
+      "Hotel"
+    ],
+    "popularity": 0.3,
+    "popularity_tier": 2,
+    "price_level": "Budget",
+    "why_popular": "Called the Queen of Chotanagpur, known for sunrise and sunset points and pine forests."
+  },
+  {
+    "destinationId": 79,
+    "name": "Betla National Park",
+    "country": "India",
+    "state": "Jharkhand",
+    "region_type": "State",
+    "types": [
+      "Wildlife"
+    ],
+    "activities": [
+      "Safari",
+      "Photography"
+    ],
+    "accommodations": [
+      "Resort",
+      "Camping"
+    ],
+    "popularity": 0.3,
+    "popularity_tier": 2,
+    "price_level": "Budget",
+    "why_popular": "Part of the Palamau Tiger Reserve, with elephants, gaur and the ruins of old Palamau forts."
+  },
+  {
+    "destinationId": 80,
+    "name": "Deoghar",
+    "country": "India",
+    "state": "Jharkhand",
+    "region_type": "State",
+    "types": [
+      "Cultural"
+    ],
+    "activities": [
+      "Cultural experiences",
+      "Sightseeing"
+    ],
+    "accommodations": [
+      "Hotel"
+    ],
+    "popularity": 0.45,
+    "popularity_tier": 3,
+    "price_level": "Budget",
+    "why_popular": "Baidyanath Jyotirlinga temple town, crowded with kanwariya pilgrims during the Shravani Mela."
+  },
+  {
+    "destinationId": 81,
+    "name": "Jamshedpur",
+    "country": "India",
+    "state": "Jharkhand",
+    "region_type": "State",
+    "types": [
+      "City"
+    ],
+    "activities": [
+      "Sightseeing",
+      "Photography",
+      "Shopping"
+    ],
+    "accommodations": [
+      "Hotel"
+    ],
+    "popularity": 0.3,
+    "popularity_tier": 2,
+    "price_level": "Budget",
+    "why_popular": "Planned steel city with Jubilee Park and the Dalma wildlife sanctuary close by."
+  },
+  {
+    "destinationId": 82,
+    "name": "Parasnath (Shikharji)",
+    "country": "India",
+    "state": "Jharkhand",
+    "region_type": "State",
+    "types": [
+      "Cultural",
+      "Mountain"
+    ],
+    "activities": [
+      "Hiking",
+      "Cultural experiences"
+    ],
+    "accommodations": [
+      "Hotel",
+      "Hostel"
+    ],
+    "popularity": 0.3,
+    "popularity_tier": 2,
+    "price_level": "Budget",
+    "why_popular": "Jharkhand's highest peak and the holiest Jain pilgrimage, where 20 Tirthankaras are believed to have attained nirvana."
+  },
+  {
+    "destinationId": 83,
+    "name": "Bengaluru",
+    "country": "India",
+    "state": "Karnataka",
+    "region_type": "State",
+    "types": [
+      "City",
+      "Food"
+    ],
+    "activities": [
+      "Nightlife",
+      "Food tours",
+      "Shopping",
+      "Museum visits"
+    ],
+    "accommodations": [
+      "Hotel",
+      "Apartment",
+      "Hostel"
+    ],
+    "popularity": 0.8,
+    "popularity_tier": 5,
+    "price_level": "Mid-range",
+    "why_popular": "Garden city of Lalbagh and Cubbon Park, with a lively pub and cafe scene and a booming tech culture."
+  },
+  {
+    "destinationId": 84,
+    "name": "Mysuru",
+    "country": "India",
+    "state": "Karnataka",
+    "region_type": "State",
+    "types": [
+      "Historical",
+      "Cultural",
+      "City"
+    ],
+    "activities": [
+      "Sightseeing",
+      "Shopping",
+      "Cultural experiences",
+      "Museum visits"
+    ],
+    "accommodations": [
+      "Hotel",
+      "Hostel"
+    ],
+    "popularity": 0.8,
+    "popularity_tier": 5,
+    "price_level": "Budget",
+    "why_popular": "Royal city of the illuminated Mysore Palace and the Dasara festival, known for silk and sandalwood."
+  },
+  {
+    "destinationId": 85,
+    "name": "Hampi",
+    "country": "India",
+    "state": "Karnataka",
+    "region_type": "State",
+    "types": [
+      "Historical"
+    ],
+    "activities": [
+      "Sightseeing",
+      "Photography",
+      "Hiking",
+      "Cultural experiences"
+    ],
+    "accommodations": [
+      "B&B",
+      "Hostel",
+      "Hotel"
+    ],
+    "popularity": 0.8,
+    "popularity_tier": 5,
+    "price_level": "Budget",
+    "why_popular": "UNESCO-listed ruins of the Vijayanagara capital among boulder hills, from the Virupaksha temple to the stone chariot."
+  },
+  {
+    "destinationId": 86,
+    "name": "Coorg (Kodagu)",
+    "country": "India",
+    "state": "Karnataka",
+    "region_type": "State",
+    "types": [
+      "Mountain",
+      "Nature"
+    ],
+    "activities": [
+      "Hiking",
+      "Photography",
+      "Food tours",
+      "Spa"
+    ],
+    "accommodations": [
+      "Resort",
+      "Villa",
+      "B&B"
+    ],
+    "popularity": 0.62,
+    "popularity_tier": 4,
+    "price_level": "Premium",
+    "why_popular": "Coffee-estate hills with homestays, Abbey Falls, the Dubare elephant camp and Kodava cuisine."
+  },
+  {
+    "destinationId": 87,
+    "name": "Chikkamagaluru",
+    "country": "India",
+    "state": "Karnataka",
+    "region_type": "State",
+    "types": [
+      "Mountain",
+      "Nature"
+    ],
+    "activities": [
+      "Hiking",
+      "Photography",
+      "Camping"
+    ],
+    "accommodations": [
+      "Resort",
+      "B&B",
+      "Villa"
+    ],
+    "popularity": 0.45,
+    "popularity_tier": 3,
+    "price_level": "Premium",
+    "why_popular": "Birthplace of coffee in India, with treks to Mullayanagiri, Karnataka's highest peak."
+  },
+  {
+    "destinationId": 88,
+    "name": "Gokarna",
+    "country": "India",
+    "state": "Karnataka",
+    "region_type": "State",
+    "types": [
+      "Beach",
+      "Cultural"
+    ],
+    "activities": [
+      "Hiking",
+      "Swimming",
+      "Cultural experiences"
+    ],
+    "accommodations": [
+      "Hostel",
+      "B&B",
+      "Resort"
+    ],
+    "popularity": 0.62,
+    "popularity_tier": 4,
+    "price_level": "Budget",
+    "why_popular": "Temple town with Om Beach and other cliff-backed beaches linked by a coastal trek."
+  },
+  {
+    "destinationId": 89,
+    "name": "Badami, Aihole and Pattadakal",
+    "country": "India",
+    "state": "Karnataka",
+    "region_type": "State",
+    "types": [
+      "Historical"
+    ],
+    "activities": [
+      "Sightseeing",
+      "Photography",
+      "Museum visits"
+    ],
+    "accommodations": [
+      "Hotel"
+    ],
+    "popularity": 0.45,
+    "popularity_tier": 3,
+    "price_level": "Budget",
+    "why_popular": "Chalukyan cave temples and early stone temples; Pattadakal is a UNESCO World Heritage site."
+  },
+  {
+    "destinationId": 90,
+    "name": "Kabini",
+    "country": "India",
+    "state": "Karnataka",
+    "region_type": "State",
+    "types": [
+      "Wildlife",
+      "Relaxation"
+    ],
+    "activities": [
+      "Safari",
+      "Photography",
+      "Spa"
+    ],
+    "accommodations": [
+      "Resort"
+    ],
+    "popularity": 0.45,
+    "popularity_tier": 3,
+    "price_level": "Luxury",
+    "why_popular": "Riverside forest at the edge of Nagarhole, known for leopard and elephant sightings and upscale jungle lodges."
+  },
+  {
+    "destinationId": 91,
+    "name": "Bandipur National Park",
+    "country": "India",
+    "state": "Karnataka",
+    "region_type": "State",
+    "types": [
+      "Wildlife"
+    ],
+    "activities": [
+      "Safari",
+      "Photography"
+    ],
+    "accommodations": [
+      "Resort"
+    ],
+    "popularity": 0.45,
+    "popularity_tier": 3,
+    "price_level": "Mid-range",
+    "why_popular": "Tiger reserve on the Mysuru-Ooty road with jeep and bus safaris through dry deciduous forest."
+  },
+  {
+    "destinationId": 92,
+    "name": "Belur and Halebidu",
+    "country": "India",
+    "state": "Karnataka",
+    "region_type": "State",
+    "types": [
+      "Historical",
+      "Cultural"
+    ],
+    "activities": [
+      "Sightseeing",
+      "Photography"
+    ],
+    "accommodations": [
+      "Hotel"
+    ],
+    "popularity": 0.3,
+    "popularity_tier": 2,
+    "price_level": "Budget",
+    "why_popular": "Intricately carved Hoysala temples, inscribed by UNESCO in 2023 as part of the Sacred Ensembles of the Hoysalas."
+  },
+  {
+    "destinationId": 93,
+    "name": "Murudeshwar",
+    "country": "India",
+    "state": "Karnataka",
+    "region_type": "State",
+    "types": [
+      "Beach",
+      "Cultural"
+    ],
+    "activities": [
+      "Diving",
+      "Swimming",
+      "Sightseeing"
+    ],
+    "accommodations": [
+      "Hotel",
+      "Resort"
+    ],
+    "popularity": 0.45,
+    "popularity_tier": 3,
+    "price_level": "Budget",
+    "why_popular": "Seaside temple with a giant Shiva statue; boats leave from here for scuba diving at Netrani Island."
+  },
+  {
+    "destinationId": 94,
+    "name": "Jog Falls",
+    "country": "India",
+    "state": "Karnataka",
+    "region_type": "State",
+    "types": [
+      "Nature"
+    ],
+    "activities": [
+      "Photography",
+      "Sightseeing"
+    ],
+    "accommodations": [
+      "Hotel"
+    ],
+    "popularity": 0.45,
+    "popularity_tier": 3,
+    "price_level": "Budget",
+    "why_popular": "One of India's highest plunge waterfalls, on the Sharavathi River, at its fullest in the monsoon."
+  },
+  {
+    "destinationId": 95,
+    "name": "Dandeli",
+    "country": "India",
+    "state": "Karnataka",
+    "region_type": "State",
+    "types": [
+      "Adventure",
+      "Wildlife"
+    ],
+    "activities": [
+      "Camping",
+      "Safari",
+      "Photography"
+    ],
+    "accommodations": [
+      "Resort",
+      "Camping"
+    ],
+    "popularity": 0.3,
+    "popularity_tier": 2,
+    "price_level": "Mid-range",
+    "why_popular": "Western Ghats forest town known for white-water rafting on the Kali River and jungle stays."
+  },
+  {
+    "destinationId": 96,
+    "name": "Munnar",
+    "country": "India",
+    "state": "Kerala",
+    "region_type": "State",
+    "types": [
+      "Mountain",
+      "Nature"
+    ],
+    "activities": [
+      "Hiking",
+      "Photography",
+      "Sightseeing"
+    ],
+    "accommodations": [
+      "Resort",
+      "Hotel",
+      "B&B"
+    ],
+    "popularity": 0.8,
+    "popularity_tier": 5,
+    "price_level": "Mid-range",
+    "why_popular": "Tea-garden hills with Eravikulam National Park, home of the Nilgiri tahr, and misty viewpoints."
+  },
+  {
+    "destinationId": 97,
+    "name": "Alappuzha backwaters",
+    "country": "India",
+    "state": "Kerala",
+    "region_type": "State",
+    "types": [
+      "Nature",
+      "Relaxation"
+    ],
+    "activities": [
+      "Photography",
+      "Food tours",
+      "Spa"
+    ],
+    "accommodations": [
+      "Resort",
+      "Villa",
+      "B&B"
+    ],
+    "popularity": 0.8,
+    "popularity_tier": 5,
+    "price_level": "Premium",
+    "why_popular": "Overnight houseboat cruises along palm-lined canals, and the Nehru Trophy snake-boat race."
+  },
+  {
+    "destinationId": 98,
+    "name": "Kochi",
+    "country": "India",
+    "state": "Kerala",
+    "region_type": "State",
+    "types": [
+      "City",
+      "Historical",
+      "Cultural"
+    ],
+    "activities": [
+      "Sightseeing",
+      "Food tours",
+      "Cultural experiences",
+      "Museum visits"
+    ],
+    "accommodations": [
+      "Hotel",
+      "B&B",
+      "Hostel"
+    ],
+    "popularity": 0.62,
+    "popularity_tier": 4,
+    "price_level": "Mid-range",
+    "why_popular": "Port city of Chinese fishing nets, Fort Kochi heritage streets, Kathakali shows and the Kochi-Muziris Biennale."
+  },
+  {
+    "destinationId": 99,
+    "name": "Varkala",
+    "country": "India",
+    "state": "Kerala",
+    "region_type": "State",
+    "types": [
+      "Beach",
+      "Relaxation"
+    ],
+    "activities": [
+      "Swimming",
+      "Spa",
+      "Surfing",
+      "Food tours"
+    ],
+    "accommodations": [
+      "B&B",
+      "Resort",
+      "Hostel"
+    ],
+    "popularity": 0.62,
+    "popularity_tier": 4,
+    "price_level": "Mid-range",
+    "why_popular": "Red laterite cliffs above the beach, with cliff-top cafes, Ayurvedic spas and beginner surfing."
+  },
+  {
+    "destinationId": 100,
+    "name": "Kovalam",
+    "country": "India",
+    "state": "Kerala",
+    "region_type": "State",
+    "types": [
+      "Beach",
+      "Relaxation"
+    ],
+    "activities": [
+      "Swimming",
+      "Spa",
+      "Food tours"
+    ],
+    "accommodations": [
+      "Resort",
+      "Hotel"
+    ],
+    "popularity": 0.45,
+    "popularity_tier": 3,
+    "price_level": "Premium",
+    "why_popular": "Crescent beaches near Thiruvananthapuram with a lighthouse and Ayurvedic resort stays."
+  },
+  {
+    "destinationId": 101,
+    "name": "Thekkady (Periyar)",
+    "country": "India",
+    "state": "Kerala",
+    "region_type": "State",
+    "types": [
+      "Wildlife",
+      "Nature"
+    ],
+    "activities": [
+      "Safari",
+      "Hiking",
+      "Food tours",
+      "Photography"
+    ],
+    "accommodations": [
+      "Resort",
+      "B&B"
+    ],
+    "popularity": 0.62,
+    "popularity_tier": 4,
+    "price_level": "Mid-range",
+    "why_popular": "Periyar Tiger Reserve with lake cruises, bamboo rafting and spice plantation tours."
+  },
+  {
+    "destinationId": 102,
+    "name": "Wayanad",
+    "country": "India",
+    "state": "Kerala",
+    "region_type": "State",
+    "types": [
+      "Mountain",
+      "Nature",
+      "Wildlife"
+    ],
+    "activities": [
+      "Hiking",
+      "Camping",
+      "Safari"
+    ],
+    "accommodations": [
+      "Resort",
+      "Villa",
+      "B&B"
+    ],
+    "popularity": 0.62,
+    "popularity_tier": 4,
+    "price_level": "Mid-range",
+    "why_popular": "Forested hills with the Edakkal Caves, the Chembra Peak trek and the Banasura Sagar dam."
+  },
+  {
+    "destinationId": 103,
+    "name": "Kumarakom",
+    "country": "India",
+    "state": "Kerala",
+    "region_type": "State",
+    "types": [
+      "Relaxation",
+      "Nature"
+    ],
+    "activities": [
+      "Spa",
+      "Photography",
+      "Food tours"
+    ],
+    "accommodations": [
+      "Resort"
+    ],
+    "popularity": 0.45,
+    "popularity_tier": 3,
+    "price_level": "Luxury",
+    "why_popular": "Lakeside resorts on Vembanad Lake, with a bird sanctuary and houseboat cruises."
+  },
+  {
+    "destinationId": 104,
+    "name": "Thiruvananthapuram",
+    "country": "India",
+    "state": "Kerala",
+    "region_type": "State",
+    "types": [
+      "City",
+      "Cultural"
+    ],
+    "activities": [
+      "Cultural experiences",
+      "Museum visits",
+      "Sightseeing"
+    ],
+    "accommodations": [
+      "Hotel"
+    ],
+    "popularity": 0.45,
+    "popularity_tier": 3,
+    "price_level": "Budget",
+    "why_popular": "Kerala's capital, with the Padmanabhaswamy temple, the Napier Museum and nearby beaches."
+  },
+  {
+    "destinationId": 105,
+    "name": "Bekal",
+    "country": "India",
+    "state": "Kerala",
+    "region_type": "State",
+    "types": [
+      "Beach",
+      "Historical"
+    ],
+    "activities": [
+      "Sightseeing",
+      "Swimming",
+      "Photography"
+    ],
+    "accommodations": [
+      "Resort"
+    ],
+    "popularity": 0.3,
+    "popularity_tier": 2,
+    "price_level": "Premium",
+    "why_popular": "Large seaside fort in Kasaragod, with beaches and the Valiyaparamba backwaters nearby."
+  },
+  {
+    "destinationId": 106,
+    "name": "Athirappilly Falls",
+    "country": "India",
+    "state": "Kerala",
+    "region_type": "State",
+    "types": [
+      "Nature"
+    ],
+    "activities": [
+      "Photography",
+      "Sightseeing",
+      "Hiking"
+    ],
+    "accommodations": [
+      "Resort"
+    ],
+    "popularity": 0.45,
+    "popularity_tier": 3,
+    "price_level": "Mid-range",
+    "why_popular": "Kerala's largest waterfall, on the Chalakudy River, set in rainforest."
+  },
+  {
+    "destinationId": 107,
+    "name": "Vagamon",
+    "country": "India",
+    "state": "Kerala",
+    "region_type": "State",
+    "types": [
+      "Mountain",
+      "Adventure"
+    ],
+    "activities": [
+      "Hiking",
+      "Photography",
+      "Camping"
+    ],
+    "accommodations": [
+      "Resort",
+      "B&B"
+    ],
+    "popularity": 0.3,
+    "popularity_tier": 2,
+    "price_level": "Mid-range",
+    "why_popular": "Idukki hill station of pine forests and meadows, known for paragliding."
+  },
+  {
+    "destinationId": 108,
+    "name": "Thrissur",
+    "country": "India",
+    "state": "Kerala",
+    "region_type": "State",
+    "types": [
+      "Cultural"
+    ],
+    "activities": [
+      "Cultural experiences",
+      "Sightseeing"
+    ],
+    "accommodations": [
+      "Hotel"
+    ],
+    "popularity": 0.3,
+    "popularity_tier": 2,
+    "price_level": "Budget",
+    "why_popular": "Kerala's cultural capital, home of the Thrissur Pooram festival with its caparisoned elephants."
+  },
+  {
+    "destinationId": 109,
+    "name": "Khajuraho",
+    "country": "India",
+    "state": "Madhya Pradesh",
+    "region_type": "State",
+    "types": [
+      "Historical",
+      "Cultural"
+    ],
+    "activities": [
+      "Sightseeing",
+      "Photography",
+      "Cultural experiences"
+    ],
+    "accommodations": [
+      "Hotel",
+      "Resort"
+    ],
+    "popularity": 0.62,
+    "popularity_tier": 4,
+    "price_level": "Mid-range",
+    "why_popular": "UNESCO-listed Chandela temples famed for intricate sculpture, plus an annual classical dance festival."
+  },
+  {
+    "destinationId": 110,
+    "name": "Kanha National Park",
+    "country": "India",
+    "state": "Madhya Pradesh",
+    "region_type": "State",
+    "types": [
+      "Wildlife"
+    ],
+    "activities": [
+      "Safari",
+      "Photography"
+    ],
+    "accommodations": [
+      "Resort"
+    ],
+    "popularity": 0.62,
+    "popularity_tier": 4,
+    "price_level": "Luxury",
+    "why_popular": "Sal forests and meadows famous for tigers and the hard-ground barasingha, saved from extinction here."
+  },
+  {
+    "destinationId": 111,
+    "name": "Bandhavgarh National Park",
+    "country": "India",
+    "state": "Madhya Pradesh",
+    "region_type": "State",
+    "types": [
+      "Wildlife",
+      "Historical"
+    ],
+    "activities": [
+      "Safari",
+      "Photography"
+    ],
+    "accommodations": [
+      "Resort"
+    ],
+    "popularity": 0.62,
+    "popularity_tier": 4,
+    "price_level": "Luxury",
+    "why_popular": "Known for one of India's highest tiger densities, with an ancient fort on the plateau."
+  },
+  {
+    "destinationId": 112,
+    "name": "Pench National Park",
+    "country": "India",
+    "state": "Madhya Pradesh",
+    "region_type": "State",
+    "types": [
+      "Wildlife"
+    ],
+    "activities": [
+      "Safari",
+      "Photography"
+    ],
+    "accommodations": [
+      "Resort"
+    ],
+    "popularity": 0.45,
+    "popularity_tier": 3,
+    "price_level": "Premium",
+    "why_popular": "Teak-forest tiger reserve on the Madhya Pradesh-Maharashtra border."
+  },
+  {
+    "destinationId": 113,
+    "name": "Ujjain",
+    "country": "India",
+    "state": "Madhya Pradesh",
+    "region_type": "State",
+    "types": [
+      "Cultural"
+    ],
+    "activities": [
+      "Cultural experiences",
+      "Sightseeing"
+    ],
+    "accommodations": [
+      "Hotel"
+    ],
+    "popularity": 0.62,
+    "popularity_tier": 4,
+    "price_level": "Budget",
+    "why_popular": "Mahakaleshwar Jyotirlinga with its dawn bhasma aarti; one of the four Kumbh Mela cities."
+  },
+  {
+    "destinationId": 114,
+    "name": "Orchha",
+    "country": "India",
+    "state": "Madhya Pradesh",
+    "region_type": "State",
+    "types": [
+      "Historical"
+    ],
+    "activities": [
+      "Sightseeing",
+      "Photography",
+      "Cultural experiences"
+    ],
+    "accommodations": [
+      "Hotel",
+      "Resort"
+    ],
+    "popularity": 0.45,
+    "popularity_tier": 3,
+    "price_level": "Mid-range",
+    "why_popular": "Bundela palaces, riverside cenotaphs and the Ram Raja temple on the Betwa River."
+  },
+  {
+    "destinationId": 115,
+    "name": "Sanchi",
+    "country": "India",
+    "state": "Madhya Pradesh",
+    "region_type": "State",
+    "types": [
+      "Historical",
+      "Cultural"
+    ],
+    "activities": [
+      "Sightseeing",
+      "Museum visits"
+    ],
+    "accommodations": [
+      "Hotel"
+    ],
+    "popularity": 0.45,
+    "popularity_tier": 3,
+    "price_level": "Budget",
+    "why_popular": "UNESCO-listed Buddhist stupas begun under Ashoka, with finely carved gateways."
+  },
+  {
+    "destinationId": 116,
+    "name": "Mandu",
+    "country": "India",
+    "state": "Madhya Pradesh",
+    "region_type": "State",
+    "types": [
+      "Historical"
+    ],
+    "activities": [
+      "Sightseeing",
+      "Photography"
+    ],
+    "accommodations": [
+      "Hotel"
+    ],
+    "popularity": 0.3,
+    "popularity_tier": 2,
+    "price_level": "Budget",
+    "why_popular": "Hilltop fort city of Afghan architecture with the Jahaz Mahal and Rani Roopmati's pavilion, lovely in the monsoon."
+  },
+  {
+    "destinationId": 117,
+    "name": "Pachmarhi",
+    "country": "India",
+    "state": "Madhya Pradesh",
+    "region_type": "State",
+    "types": [
+      "Mountain",
+      "Nature"
+    ],
+    "activities": [
+      "Hiking",
+      "Photography",
+      "Sightseeing"
+    ],
+    "accommodations": [
+      "Resort",
+      "Hotel"
+    ],
+    "popularity": 0.45,
+    "popularity_tier": 3,
+    "price_level": "Mid-range",
+    "why_popular": "Madhya Pradesh's only hill station, in the Satpura range, with waterfalls and caves."
+  },
+  {
+    "destinationId": 118,
+    "name": "Bhopal",
+    "country": "India",
+    "state": "Madhya Pradesh",
+    "region_type": "State",
+    "types": [
+      "City",
+      "Cultural"
+    ],
+    "activities": [
+      "Museum visits",
+      "Sightseeing",
+      "Food tours"
+    ],
+    "accommodations": [
+      "Hotel"
+    ],
+    "popularity": 0.45,
+    "popularity_tier": 3,
+    "price_level": "Budget",
+    "why_popular": "City of lakes with the Tribal Museum, and the UNESCO-listed Bhimbetka rock shelters nearby."
+  },
+  {
+    "destinationId": 119,
+    "name": "Gwalior",
+    "country": "India",
+    "state": "Madhya Pradesh",
+    "region_type": "State",
+    "types": [
+      "Historical",
+      "City"
+    ],
+    "activities": [
+      "Sightseeing",
+      "Museum visits"
+    ],
+    "accommodations": [
+      "Hotel"
+    ],
+    "popularity": 0.45,
+    "popularity_tier": 3,
+    "price_level": "Budget",
+    "why_popular": "Massive hilltop fort with the Man Singh palace and Teli ka Mandir; the city of the musician Tansen."
+  },
+  {
+    "destinationId": 120,
+    "name": "Maheshwar",
+    "country": "India",
+    "state": "Madhya Pradesh",
+    "region_type": "State",
+    "types": [
+      "Cultural",
+      "Historical"
+    ],
+    "activities": [
+      "Shopping",
+      "Sightseeing",
+      "Photography"
+    ],
+    "accommodations": [
+      "Hotel",
+      "Resort"
+    ],
+    "popularity": 0.3,
+    "popularity_tier": 2,
+    "price_level": "Mid-range",
+    "why_popular": "Narmada ghats and Ahilyabai Holkar's fort, famous for handwoven Maheshwari sarees."
+  },
+  {
+    "destinationId": 121,
+    "name": "Mumbai",
+    "country": "India",
+    "state": "Maharashtra",
+    "region_type": "State",
+    "types": [
+      "City",
+      "Food"
+    ],
+    "activities": [
+      "Nightlife",
+      "Food tours",
+      "Shopping",
+      "Sightseeing",
+      "Museum visits"
+    ],
+    "accommodations": [
+      "Hotel",
+      "Apartment",
+      "Hostel"
+    ],
+    "popularity": 0.8,
+    "popularity_tier": 5,
+    "price_level": "Premium",
+    "why_popular": "Gateway of India, Marine Drive, Bollywood, street food and UNESCO-listed Victorian Gothic and Art Deco buildings."
+  },
+  {
+    "destinationId": 122,
+    "name": "Ajanta Caves",
+    "country": "India",
+    "state": "Maharashtra",
+    "region_type": "State",
+    "types": [
+      "Historical",
+      "Cultural"
+    ],
+    "activities": [
+      "Sightseeing",
+      "Photography",
+      "Museum visits"
+    ],
+    "accommodations": [
+      "Hotel"
+    ],
+    "popularity": 0.62,
+    "popularity_tier": 4,
+    "price_level": "Budget",
+    "why_popular": "UNESCO-listed rock-cut Buddhist caves with world-famous ancient murals."
+  },
+  {
+    "destinationId": 123,
+    "name": "Ellora Caves",
+    "country": "India",
+    "state": "Maharashtra",
+    "region_type": "State",
+    "types": [
+      "Historical",
+      "Cultural"
+    ],
+    "activities": [
+      "Sightseeing",
+      "Photography"
+    ],
+    "accommodations": [
+      "Hotel"
+    ],
+    "popularity": 0.62,
+    "popularity_tier": 4,
+    "price_level": "Budget",
+    "why_popular": "UNESCO-listed caves with Buddhist, Hindu and Jain shrines, including the monolithic Kailasa temple."
+  },
+  {
+    "destinationId": 124,
+    "name": "Lonavala",
+    "country": "India",
+    "state": "Maharashtra",
+    "region_type": "State",
+    "types": [
+      "Mountain",
+      "Relaxation"
+    ],
+    "activities": [
+      "Hiking",
+      "Sightseeing",
+      "Food tours"
+    ],
+    "accommodations": [
+      "Resort",
+      "Villa",
+      "Hotel"
+    ],
+    "popularity": 0.62,
+    "popularity_tier": 4,
+    "price_level": "Mid-range",
+    "why_popular": "Western Ghats getaway from Mumbai and Pune for monsoon waterfalls, hill forts and chikki."
+  },
+  {
+    "destinationId": 125,
+    "name": "Mahabaleshwar",
+    "country": "India",
+    "state": "Maharashtra",
+    "region_type": "State",
+    "types": [
+      "Mountain",
+      "Nature"
+    ],
+    "activities": [
+      "Sightseeing",
+      "Photography",
+      "Food tours"
+    ],
+    "accommodations": [
+      "Resort",
+      "Hotel"
+    ],
+    "popularity": 0.62,
+    "popularity_tier": 4,
+    "price_level": "Mid-range",
+    "why_popular": "Hill station known for strawberry farms, valley viewpoints and Venna Lake."
+  },
+  {
+    "destinationId": 126,
+    "name": "Pune",
+    "country": "India",
+    "state": "Maharashtra",
+    "region_type": "State",
+    "types": [
+      "City",
+      "Historical"
+    ],
+    "activities": [
+      "Museum visits",
+      "Food tours",
+      "Nightlife",
+      "Sightseeing"
+    ],
+    "accommodations": [
+      "Hotel",
+      "Apartment"
+    ],
+    "popularity": 0.45,
+    "popularity_tier": 3,
+    "price_level": "Mid-range",
+    "why_popular": "Maharashtra's cultural capital, with Shaniwar Wada, the Aga Khan Palace and a lively student food scene."
+  },
+  {
+    "destinationId": 127,
+    "name": "Alibaug",
+    "country": "India",
+    "state": "Maharashtra",
+    "region_type": "State",
+    "types": [
+      "Beach",
+      "Relaxation"
+    ],
+    "activities": [
+      "Swimming",
+      "Sightseeing",
+      "Food tours"
+    ],
+    "accommodations": [
+      "Villa",
+      "Resort"
+    ],
+    "popularity": 0.45,
+    "popularity_tier": 3,
+    "price_level": "Premium",
+    "why_popular": "Weekend beach town reached by ferry from Mumbai, with Kolaba sea fort and Murud-Janjira nearby."
+  },
+  {
+    "destinationId": 128,
+    "name": "Tadoba Andhari Tiger Reserve",
+    "country": "India",
+    "state": "Maharashtra",
+    "region_type": "State",
+    "types": [
+      "Wildlife"
+    ],
+    "activities": [
+      "Safari",
+      "Photography"
+    ],
+    "accommodations": [
+      "Resort"
+    ],
+    "popularity": 0.45,
+    "popularity_tier": 3,
+    "price_level": "Premium",
+    "why_popular": "Maharashtra's oldest and largest tiger reserve, known for frequent tiger sightings."
+  },
+  {
+    "destinationId": 129,
+    "name": "Raigad Fort",
+    "country": "India",
+    "state": "Maharashtra",
+    "region_type": "State",
+    "types": [
+      "Historical",
+      "Mountain"
+    ],
+    "activities": [
+      "Hiking",
+      "Sightseeing"
+    ],
+    "accommodations": [
+      "Hotel"
+    ],
+    "popularity": 0.3,
+    "popularity_tier": 2,
+    "price_level": "Budget",
+    "why_popular": "Capital fort of Chhatrapati Shivaji Maharaj, reached by ropeway; part of the UNESCO-listed Maratha Military Landscapes."
+  },
+  {
+    "destinationId": 130,
+    "name": "Tarkarli",
+    "country": "India",
+    "state": "Maharashtra",
+    "region_type": "State",
+    "types": [
+      "Beach",
+      "Adventure"
+    ],
+    "activities": [
+      "Diving",
+      "Swimming",
+      "Photography"
+    ],
+    "accommodations": [
+      "Resort",
+      "B&B"
+    ],
+    "popularity": 0.45,
+    "popularity_tier": 3,
+    "price_level": "Mid-range",
+    "why_popular": "Clear-water Konkan beach known for scuba diving, next to the Sindhudurg sea fort."
+  },
+  {
+    "destinationId": 131,
+    "name": "Nashik",
+    "country": "India",
+    "state": "Maharashtra",
+    "region_type": "State",
+    "types": [
+      "Cultural",
+      "Food"
+    ],
+    "activities": [
+      "Food tours",
+      "Cultural experiences",
+      "Sightseeing"
+    ],
+    "accommodations": [
+      "Hotel"
+    ],
+    "popularity": 0.45,
+    "popularity_tier": 3,
+    "price_level": "Budget",
+    "why_popular": "Kumbh Mela city on the Godavari and India's wine capital, with vineyard tours."
+  },
+  {
+    "destinationId": 132,
+    "name": "Shirdi",
+    "country": "India",
+    "state": "Maharashtra",
+    "region_type": "State",
+    "types": [
+      "Cultural"
+    ],
+    "activities": [
+      "Cultural experiences",
+      "Sightseeing"
+    ],
+    "accommodations": [
+      "Hotel",
+      "Hostel"
+    ],
+    "popularity": 0.62,
+    "popularity_tier": 4,
+    "price_level": "Budget",
+    "why_popular": "Shrine of Sai Baba, one of India's busiest pilgrimage centres."
+  },
+  {
+    "destinationId": 133,
+    "name": "Kaas Plateau",
+    "country": "India",
+    "state": "Maharashtra",
+    "region_type": "State",
+    "types": [
+      "Nature"
+    ],
+    "activities": [
+      "Photography",
+      "Hiking"
+    ],
+    "accommodations": [
+      "Hotel"
+    ],
+    "popularity": 0.3,
+    "popularity_tier": 2,
+    "price_level": "Budget",
+    "why_popular": "Plateau of wildflowers near Satara, part of the UNESCO-listed Western Ghats, in bloom after the monsoon."
+  },
+  {
+    "destinationId": 134,
+    "name": "Loktak Lake",
+    "country": "India",
+    "state": "Manipur",
+    "region_type": "State",
+    "types": [
+      "Nature",
+      "Wildlife"
+    ],
+    "activities": [
+      "Photography",
+      "Sightseeing"
+    ],
+    "accommodations": [
+      "Resort",
+      "B&B"
+    ],
+    "popularity": 0.45,
+    "popularity_tier": 3,
+    "price_level": "Budget",
+    "why_popular": "Largest freshwater lake in the Northeast, with floating phumdis and Keibul Lamjao, the world's only floating national park."
+  },
+  {
+    "destinationId": 135,
+    "name": "Imphal",
+    "country": "India",
+    "state": "Manipur",
+    "region_type": "State",
+    "types": [
+      "City",
+      "Cultural",
+      "Historical"
+    ],
+    "activities": [
+      "Cultural experiences",
+      "Museum visits",
+      "Shopping"
+    ],
+    "accommodations": [
+      "Hotel"
+    ],
+    "popularity": 0.45,
+    "popularity_tier": 3,
+    "price_level": "Budget",
+    "why_popular": "Capital with Kangla Fort, the Ima Keithel market run entirely by women, and Second World War memorials."
+  },
+  {
+    "destinationId": 136,
+    "name": "Ukhrul",
+    "country": "India",
+    "state": "Manipur",
+    "region_type": "State",
+    "types": [
+      "Mountain",
+      "Nature"
+    ],
+    "activities": [
+      "Hiking",
+      "Photography",
+      "Cultural experiences"
+    ],
+    "accommodations": [
+      "B&B"
+    ],
+    "popularity": 0.18,
+    "popularity_tier": 1,
+    "price_level": "Budget",
+    "why_popular": "Tangkhul Naga hill district famous for the rare Shirui lily on Shirui Kashung peak."
+  },
+  {
+    "destinationId": 137,
+    "name": "Moirang",
+    "country": "India",
+    "state": "Manipur",
+    "region_type": "State",
+    "types": [
+      "Historical",
+      "Cultural"
+    ],
+    "activities": [
+      "Museum visits",
+      "Sightseeing"
+    ],
+    "accommodations": [
+      "Hotel"
+    ],
+    "popularity": 0.18,
+    "popularity_tier": 1,
+    "price_level": "Budget",
+    "why_popular": "Where the Indian National Army first raised the tricolour on mainland Indian soil in 1944, now an INA memorial museum."
+  },
+  {
+    "destinationId": 138,
+    "name": "Andro",
+    "country": "India",
+    "state": "Manipur",
+    "region_type": "State",
+    "types": [
+      "Cultural"
+    ],
+    "activities": [
+      "Cultural experiences",
+      "Museum visits"
+    ],
+    "accommodations": [
+      "B&B"
+    ],
+    "popularity": 0.18,
+    "popularity_tier": 1,
+    "price_level": "Budget",
+    "why_popular": "Heritage village known for traditional pottery and a cultural complex of Manipuri tribal houses."
+  },
+  {
+    "destinationId": 139,
+    "name": "Shillong",
+    "country": "India",
+    "state": "Meghalaya",
+    "region_type": "State",
+    "types": [
+      "City",
+      "Mountain"
+    ],
+    "activities": [
+      "Nightlife",
+      "Shopping",
+      "Sightseeing",
+      "Food tours"
+    ],
+    "accommodations": [
+      "Hotel",
+      "B&B"
+    ],
+    "popularity": 0.62,
+    "popularity_tier": 4,
+    "price_level": "Mid-range",
+    "why_popular": "Hill capital with Ward's Lake, Police Bazaar, Elephant Falls and a strong live-music culture."
+  },
+  {
+    "destinationId": 140,
+    "name": "Cherrapunji (Sohra)",
+    "country": "India",
+    "state": "Meghalaya",
+    "region_type": "State",
+    "types": [
+      "Nature",
+      "Adventure"
+    ],
+    "activities": [
+      "Hiking",
+      "Photography",
+      "Sightseeing"
+    ],
+    "accommodations": [
+      "Resort",
+      "B&B"
+    ],
+    "popularity": 0.62,
+    "popularity_tier": 4,
+    "price_level": "Mid-range",
+    "why_popular": "One of the wettest places on earth, with Nohkalikai Falls, caves and deep green gorges."
+  },
+  {
+    "destinationId": 141,
+    "name": "Nongriat living root bridges",
+    "country": "India",
+    "state": "Meghalaya",
+    "region_type": "State",
+    "types": [
+      "Nature",
+      "Adventure"
+    ],
+    "activities": [
+      "Hiking",
+      "Swimming",
+      "Photography"
+    ],
+    "accommodations": [
+      "B&B",
+      "Camping"
+    ],
+    "popularity": 0.62,
+    "popularity_tier": 4,
+    "price_level": "Budget",
+    "why_popular": "Steep trek to the double-decker living root bridge and the blue pools of Rainbow Falls."
+  },
+  {
+    "destinationId": 142,
+    "name": "Dawki",
+    "country": "India",
+    "state": "Meghalaya",
+    "region_type": "State",
+    "types": [
+      "Nature",
+      "Adventure"
+    ],
+    "activities": [
+      "Photography",
+      "Swimming",
+      "Camping"
+    ],
+    "accommodations": [
+      "Camping",
+      "B&B"
+    ],
+    "popularity": 0.62,
+    "popularity_tier": 4,
+    "price_level": "Budget",
+    "why_popular": "Umngot River near the Bangladesh border, famous for boats that seem to float on crystal-clear water."
+  },
+  {
+    "destinationId": 143,
+    "name": "Mawlynnong",
+    "country": "India",
+    "state": "Meghalaya",
+    "region_type": "State",
+    "types": [
+      "Cultural",
+      "Nature"
+    ],
+    "activities": [
+      "Cultural experiences",
+      "Photography"
+    ],
+    "accommodations": [
+      "B&B"
+    ],
+    "popularity": 0.45,
+    "popularity_tier": 3,
+    "price_level": "Budget",
+    "why_popular": "Village often called the cleanest in Asia, with a bamboo sky-view tower and a root bridge nearby."
+  },
+  {
+    "destinationId": 144,
+    "name": "Laitlum Canyons",
+    "country": "India",
+    "state": "Meghalaya",
+    "region_type": "State",
+    "types": [
+      "Nature"
+    ],
+    "activities": [
+      "Hiking",
+      "Photography"
+    ],
+    "accommodations": [
+      "B&B"
+    ],
+    "popularity": 0.3,
+    "popularity_tier": 2,
+    "price_level": "Budget",
+    "why_popular": "Grand canyon views and steep stone stairways near Shillong, popular at sunrise."
+  },
+  {
+    "destinationId": 145,
+    "name": "Shnongpdeng",
+    "country": "India",
+    "state": "Meghalaya",
+    "region_type": "State",
+    "types": [
+      "Adventure",
+      "Nature"
+    ],
+    "activities": [
+      "Diving",
+      "Swimming",
+      "Camping"
+    ],
+    "accommodations": [
+      "Camping"
+    ],
+    "popularity": 0.3,
+    "popularity_tier": 2,
+    "price_level": "Budget",
+    "why_popular": "Riverside village on the Umngot for cliff jumping, snorkelling and riverside camping."
+  },
+  {
+    "destinationId": 146,
+    "name": "Mawphlang Sacred Forest",
+    "country": "India",
+    "state": "Meghalaya",
+    "region_type": "State",
+    "types": [
+      "Nature",
+      "Cultural"
+    ],
+    "activities": [
+      "Hiking",
+      "Cultural experiences"
+    ],
+    "accommodations": [
+      "B&B"
+    ],
+    "popularity": 0.3,
+    "popularity_tier": 2,
+    "price_level": "Budget",
+    "why_popular": "Ancient Khasi sacred grove protected by tradition, explored on guided walks."
+  },
+  {
+    "destinationId": 147,
+    "name": "Aizawl",
+    "country": "India",
+    "state": "Mizoram",
+    "region_type": "State",
+    "types": [
+      "City",
+      "Mountain"
+    ],
+    "activities": [
+      "Shopping",
+      "Sightseeing",
+      "Cultural experiences"
+    ],
+    "accommodations": [
+      "Hotel"
+    ],
+    "popularity": 0.3,
+    "popularity_tier": 2,
+    "price_level": "Budget",
+    "why_popular": "Ridge-top capital with Solomon's Temple, Bara Bazar and views across green hills."
+  },
+  {
+    "destinationId": 148,
+    "name": "Reiek",
+    "country": "India",
+    "state": "Mizoram",
+    "region_type": "State",
+    "types": [
+      "Mountain",
+      "Nature"
+    ],
+    "activities": [
+      "Hiking",
+      "Photography",
+      "Cultural experiences"
+    ],
+    "accommodations": [
+      "Hotel"
+    ],
+    "popularity": 0.18,
+    "popularity_tier": 1,
+    "price_level": "Budget",
+    "why_popular": "Hill near Aizawl with a heritage village of traditional Mizo houses and wide valley views."
+  },
+  {
+    "destinationId": 149,
+    "name": "Phawngpui (Blue Mountain) National Park",
+    "country": "India",
+    "state": "Mizoram",
+    "region_type": "State",
+    "types": [
+      "Mountain",
+      "Nature"
+    ],
+    "activities": [
+      "Hiking",
+      "Camping",
+      "Photography"
+    ],
+    "accommodations": [
+      "Camping"
+    ],
+    "popularity": 0.18,
+    "popularity_tier": 1,
+    "price_level": "Budget",
+    "why_popular": "Mizoram's highest peak, considered sacred, rich in orchids and rare birds."
+  },
+  {
+    "destinationId": 150,
+    "name": "Champhai",
+    "country": "India",
+    "state": "Mizoram",
+    "region_type": "State",
+    "types": [
+      "Nature",
+      "Cultural"
+    ],
+    "activities": [
+      "Photography",
+      "Hiking"
+    ],
+    "accommodations": [
+      "Hotel"
+    ],
+    "popularity": 0.18,
+    "popularity_tier": 1,
+    "price_level": "Budget",
+    "why_popular": "Border valley known as the rice bowl of Mizoram, near Rih Dil lake in Myanmar."
+  },
+  {
+    "destinationId": 151,
+    "name": "Palak Dil",
+    "country": "India",
+    "state": "Mizoram",
+    "region_type": "State",
+    "types": [
+      "Nature",
+      "Wildlife"
+    ],
+    "activities": [
+      "Photography"
+    ],
+    "accommodations": [
+      "Camping"
+    ],
+    "popularity": 0.18,
+    "popularity_tier": 1,
+    "price_level": "Budget",
+    "why_popular": "Mizoram's largest natural lake, surrounded by forest rich in birds."
+  },
+  {
+    "destinationId": 152,
+    "name": "Kohima",
+    "country": "India",
+    "state": "Nagaland",
+    "region_type": "State",
+    "types": [
+      "Historical",
+      "Cultural"
+    ],
+    "activities": [
+      "Museum visits",
+      "Cultural experiences",
+      "Sightseeing"
+    ],
+    "accommodations": [
+      "Hotel",
+      "B&B"
+    ],
+    "popularity": 0.45,
+    "popularity_tier": 3,
+    "price_level": "Budget",
+    "why_popular": "Second World War battle site with the Kohima War Cemetery; nearby Kisama hosts the Hornbill Festival every December."
+  },
+  {
+    "destinationId": 153,
+    "name": "Dzukou Valley",
+    "country": "India",
+    "state": "Nagaland",
+    "region_type": "State",
+    "types": [
+      "Mountain",
+      "Nature",
+      "Adventure"
+    ],
+    "activities": [
+      "Hiking",
+      "Camping",
+      "Photography"
+    ],
+    "accommodations": [
+      "Camping"
+    ],
+    "popularity": 0.45,
+    "popularity_tier": 3,
+    "price_level": "Budget",
+    "why_popular": "High valley on the Nagaland-Manipur border, famous for seasonal lilies and rolling green slopes."
+  },
+  {
+    "destinationId": 154,
+    "name": "Khonoma",
+    "country": "India",
+    "state": "Nagaland",
+    "region_type": "State",
+    "types": [
+      "Cultural",
+      "Nature"
+    ],
+    "activities": [
+      "Cultural experiences",
+      "Hiking",
+      "Photography"
+    ],
+    "accommodations": [
+      "B&B"
+    ],
+    "popularity": 0.3,
+    "popularity_tier": 2,
+    "price_level": "Budget",
+    "why_popular": "Angami village known as India's first green village, with terraced fields and community conservation."
+  },
+  {
+    "destinationId": 155,
+    "name": "Mokokchung",
+    "country": "India",
+    "state": "Nagaland",
+    "region_type": "State",
+    "types": [
+      "Cultural"
+    ],
+    "activities": [
+      "Cultural experiences",
+      "Sightseeing"
+    ],
+    "accommodations": [
+      "Hotel"
+    ],
+    "popularity": 0.18,
+    "popularity_tier": 1,
+    "price_level": "Budget",
+    "why_popular": "Cultural heart of the Ao Naga people, known for the Moatsu festival and old villages such as Ungma."
+  },
+  {
+    "destinationId": 156,
+    "name": "Mon",
+    "country": "India",
+    "state": "Nagaland",
+    "region_type": "State",
+    "types": [
+      "Cultural"
+    ],
+    "activities": [
+      "Cultural experiences",
+      "Photography"
+    ],
+    "accommodations": [
+      "B&B"
+    ],
+    "popularity": 0.18,
+    "popularity_tier": 1,
+    "price_level": "Budget",
+    "why_popular": "Land of the Konyak Nagas, including Longwa village, which straddles the India-Myanmar border."
+  },
+  {
+    "destinationId": 157,
+    "name": "Puri",
+    "country": "India",
+    "state": "Odisha",
+    "region_type": "State",
+    "types": [
+      "Cultural",
+      "Beach"
+    ],
+    "activities": [
+      "Cultural experiences",
+      "Swimming",
+      "Food tours"
+    ],
+    "accommodations": [
+      "Hotel",
+      "Hostel"
+    ],
+    "popularity": 0.8,
+    "popularity_tier": 5,
+    "price_level": "Budget",
+    "why_popular": "Jagannath temple town and home of the Rath Yatra, with a long beach and sand-art culture."
+  },
+  {
+    "destinationId": 158,
+    "name": "Konark",
+    "country": "India",
+    "state": "Odisha",
+    "region_type": "State",
+    "types": [
+      "Historical",
+      "Beach"
+    ],
+    "activities": [
+      "Sightseeing",
+      "Photography",
+      "Cultural experiences"
+    ],
+    "accommodations": [
+      "Hotel"
+    ],
+    "popularity": 0.62,
+    "popularity_tier": 4,
+    "price_level": "Budget",
+    "why_popular": "UNESCO-listed 13th-century Sun Temple, built as a giant stone chariot."
+  },
+  {
+    "destinationId": 159,
+    "name": "Bhubaneswar",
+    "country": "India",
+    "state": "Odisha",
+    "region_type": "State",
+    "types": [
+      "City",
+      "Historical"
+    ],
+    "activities": [
+      "Sightseeing",
+      "Museum visits",
+      "Cultural experiences"
+    ],
+    "accommodations": [
+      "Hotel"
+    ],
+    "popularity": 0.62,
+    "popularity_tier": 4,
+    "price_level": "Budget",
+    "why_popular": "Temple city with the Lingaraja temple and the Udayagiri and Khandagiri Jain caves."
+  },
+  {
+    "destinationId": 160,
+    "name": "Chilika Lake",
+    "country": "India",
+    "state": "Odisha",
+    "region_type": "State",
+    "types": [
+      "Nature",
+      "Wildlife"
+    ],
+    "activities": [
+      "Photography",
+      "Sightseeing"
+    ],
+    "accommodations": [
+      "Resort"
+    ],
+    "popularity": 0.45,
+    "popularity_tier": 3,
+    "price_level": "Budget",
+    "why_popular": "Asia's largest brackish-water lagoon, with Irrawaddy dolphins and huge flocks of winter migratory birds."
+  },
+  {
+    "destinationId": 161,
+    "name": "Simlipal National Park",
+    "country": "India",
+    "state": "Odisha",
+    "region_type": "State",
+    "types": [
+      "Wildlife",
+      "Nature"
+    ],
+    "activities": [
+      "Safari",
+      "Hiking",
+      "Photography"
+    ],
+    "accommodations": [
+      "Camping",
+      "Resort"
+    ],
+    "popularity": 0.3,
+    "popularity_tier": 2,
+    "price_level": "Budget",
+    "why_popular": "Tiger reserve and biosphere with the Barehipani and Joranda waterfalls."
+  },
+  {
+    "destinationId": 162,
+    "name": "Bhitarkanika National Park",
+    "country": "India",
+    "state": "Odisha",
+    "region_type": "State",
+    "types": [
+      "Wildlife",
+      "Nature"
+    ],
+    "activities": [
+      "Safari",
+      "Photography"
+    ],
+    "accommodations": [
+      "Resort",
+      "Camping"
+    ],
+    "popularity": 0.3,
+    "popularity_tier": 2,
+    "price_level": "Mid-range",
+    "why_popular": "Mangrove forests with large saltwater crocodiles, explored by boat."
+  },
+  {
+    "destinationId": 163,
+    "name": "Gopalpur-on-Sea",
+    "country": "India",
+    "state": "Odisha",
+    "region_type": "State",
+    "types": [
+      "Beach",
+      "Relaxation"
+    ],
+    "activities": [
+      "Swimming",
+      "Photography",
+      "Sightseeing"
+    ],
+    "accommodations": [
+      "Resort",
+      "Hotel"
+    ],
+    "popularity": 0.3,
+    "popularity_tier": 2,
+    "price_level": "Mid-range",
+    "why_popular": "Quiet colonial-era beach town with a lighthouse."
+  },
+  {
+    "destinationId": 164,
+    "name": "Daringbadi",
+    "country": "India",
+    "state": "Odisha",
+    "region_type": "State",
+    "types": [
+      "Mountain",
+      "Nature"
+    ],
+    "activities": [
+      "Photography",
+      "Hiking"
+    ],
+    "accommodations": [
+      "Resort",
+      "Camping"
+    ],
+    "popularity": 0.18,
+    "popularity_tier": 1,
+    "price_level": "Budget",
+    "why_popular": "Hill station called the Kashmir of Odisha, with pine forests and coffee gardens."
+  },
+  {
+    "destinationId": 165,
+    "name": "Raghurajpur",
+    "country": "India",
+    "state": "Odisha",
+    "region_type": "State",
+    "types": [
+      "Cultural"
+    ],
+    "activities": [
+      "Cultural experiences",
+      "Shopping"
+    ],
+    "accommodations": [
+      "B&B"
+    ],
+    "popularity": 0.3,
+    "popularity_tier": 2,
+    "price_level": "Budget",
+    "why_popular": "Heritage crafts village where nearly every home paints pattachitra scrolls."
+  },
+  {
+    "destinationId": 166,
+    "name": "Satkosia",
+    "country": "India",
+    "state": "Odisha",
+    "region_type": "State",
+    "types": [
+      "Wildlife",
+      "Adventure"
+    ],
+    "activities": [
+      "Camping",
+      "Safari",
+      "Photography"
+    ],
+    "accommodations": [
+      "Camping"
+    ],
+    "popularity": 0.18,
+    "popularity_tier": 1,
+    "price_level": "Budget",
+    "why_popular": "Gorge of the Mahanadi River with riverside sand camps and a tiger reserve."
+  },
+  {
+    "destinationId": 167,
+    "name": "Amritsar",
+    "country": "India",
+    "state": "Punjab",
+    "region_type": "State",
+    "types": [
+      "Cultural",
+      "Historical",
+      "Food"
+    ],
+    "activities": [
+      "Cultural experiences",
+      "Food tours",
+      "Sightseeing",
+      "Shopping"
+    ],
+    "accommodations": [
+      "Hotel",
+      "Hostel"
+    ],
+    "popularity": 0.8,
+    "popularity_tier": 5,
+    "price_level": "Budget",
+    "why_popular": "Home of the Golden Temple and its community kitchen, Jallianwala Bagh and the Attari-Wagah border ceremony."
+  },
+  {
+    "destinationId": 168,
+    "name": "Anandpur Sahib",
+    "country": "India",
+    "state": "Punjab",
+    "region_type": "State",
+    "types": [
+      "Cultural"
+    ],
+    "activities": [
+      "Cultural experiences",
+      "Sightseeing",
+      "Museum visits"
+    ],
+    "accommodations": [
+      "Hotel"
+    ],
+    "popularity": 0.3,
+    "popularity_tier": 2,
+    "price_level": "Budget",
+    "why_popular": "Birthplace of the Khalsa, celebrated with the Hola Mohalla festival and the Virasat-e-Khalsa museum."
+  },
+  {
+    "destinationId": 169,
+    "name": "Patiala",
+    "country": "India",
+    "state": "Punjab",
+    "region_type": "State",
+    "types": [
+      "Historical",
+      "City"
+    ],
+    "activities": [
+      "Sightseeing",
+      "Shopping",
+      "Food tours"
+    ],
+    "accommodations": [
+      "Hotel"
+    ],
+    "popularity": 0.3,
+    "popularity_tier": 2,
+    "price_level": "Budget",
+    "why_popular": "Royal city of Qila Mubarak, famous for Patiala salwars and juttis."
+  },
+  {
+    "destinationId": 170,
+    "name": "Kapurthala",
+    "country": "India",
+    "state": "Punjab",
+    "region_type": "State",
+    "types": [
+      "Historical"
+    ],
+    "activities": [
+      "Sightseeing"
+    ],
+    "accommodations": [
+      "Hotel"
+    ],
+    "popularity": 0.18,
+    "popularity_tier": 1,
+    "price_level": "Budget",
+    "why_popular": "Small princely city with the French-inspired Jagatjit Palace and the Moorish Mosque."
+  },
+  {
+    "destinationId": 171,
+    "name": "Harike Wetland",
+    "country": "India",
+    "state": "Punjab",
+    "region_type": "State",
+    "types": [
+      "Wildlife",
+      "Nature"
+    ],
+    "activities": [
+      "Photography"
+    ],
+    "accommodations": [
+      "Hotel"
+    ],
+    "popularity": 0.18,
+    "popularity_tier": 1,
+    "price_level": "Budget",
+    "why_popular": "Large wetland at the Beas-Sutlej confluence, a major winter bird habitat."
+  },
+  {
+    "destinationId": 172,
+    "name": "Jaipur",
+    "country": "India",
+    "state": "Rajasthan",
+    "region_type": "State",
+    "types": [
+      "City",
+      "Historical",
+      "Cultural"
+    ],
+    "activities": [
+      "Sightseeing",
+      "Shopping",
+      "Museum visits",
+      "Food tours"
+    ],
+    "accommodations": [
+      "Hotel",
+      "Hostel",
+      "Apartment"
+    ],
+    "popularity": 0.8,
+    "popularity_tier": 5,
+    "price_level": "Mid-range",
+    "why_popular": "UNESCO-listed Pink City with Amer Fort, Hawa Mahal, the City Palace, Jantar Mantar and busy bazaars."
+  },
+  {
+    "destinationId": 173,
+    "name": "Udaipur",
+    "country": "India",
+    "state": "Rajasthan",
+    "region_type": "State",
+    "types": [
+      "City",
+      "Relaxation",
+      "Historical"
+    ],
+    "activities": [
+      "Sightseeing",
+      "Spa",
+      "Photography"
+    ],
+    "accommodations": [
+      "Hotel",
+      "Resort",
+      "Villa"
+    ],
+    "popularity": 0.8,
+    "popularity_tier": 5,
+    "price_level": "Luxury",
+    "why_popular": "City of Lakes with Lake Pichola boat rides, the City Palace and famous palace hotels."
+  },
+  {
+    "destinationId": 174,
+    "name": "Jaisalmer",
+    "country": "India",
+    "state": "Rajasthan",
+    "region_type": "State",
+    "types": [
+      "Historical",
+      "Adventure"
+    ],
+    "activities": [
+      "Safari",
+      "Camping",
+      "Sightseeing",
+      "Photography"
+    ],
+    "accommodations": [
+      "Hotel",
+      "Camping",
+      "Resort"
+    ],
+    "popularity": 0.62,
+    "popularity_tier": 4,
+    "price_level": "Mid-range",
+    "why_popular": "Golden sandstone fort city, with camel safaris and desert camps on the Sam dunes."
+  },
+  {
+    "destinationId": 175,
+    "name": "Jodhpur",
+    "country": "India",
+    "state": "Rajasthan",
+    "region_type": "State",
+    "types": [
+      "Historical",
+      "City"
+    ],
+    "activities": [
+      "Sightseeing",
+      "Shopping",
+      "Photography"
+    ],
+    "accommodations": [
+      "Hotel",
+      "B&B"
+    ],
+    "popularity": 0.62,
+    "popularity_tier": 4,
+    "price_level": "Mid-range",
+    "why_popular": "The Blue City below Mehrangarh Fort, with the Umaid Bhawan Palace and old stepwells."
+  },
+  {
+    "destinationId": 176,
+    "name": "Pushkar",
+    "country": "India",
+    "state": "Rajasthan",
+    "region_type": "State",
+    "types": [
+      "Cultural",
+      "Relaxation"
+    ],
+    "activities": [
+      "Cultural experiences",
+      "Shopping",
+      "Camping"
+    ],
+    "accommodations": [
+      "Hostel",
+      "B&B",
+      "Camping"
+    ],
+    "popularity": 0.62,
+    "popularity_tier": 4,
+    "price_level": "Budget",
+    "why_popular": "Holy lake town with the Brahma temple and the yearly camel fair."
+  },
+  {
+    "destinationId": 177,
+    "name": "Ranthambore National Park",
+    "country": "India",
+    "state": "Rajasthan",
+    "region_type": "State",
+    "types": [
+      "Wildlife",
+      "Historical"
+    ],
+    "activities": [
+      "Safari",
+      "Photography"
+    ],
+    "accommodations": [
+      "Resort"
+    ],
+    "popularity": 0.62,
+    "popularity_tier": 4,
+    "price_level": "Luxury",
+    "why_popular": "Tiger reserve known for daytime tiger sightings, around a UNESCO-listed hill fort."
+  },
+  {
+    "destinationId": 178,
+    "name": "Mount Abu",
+    "country": "India",
+    "state": "Rajasthan",
+    "region_type": "State",
+    "types": [
+      "Mountain",
+      "Relaxation"
+    ],
+    "activities": [
+      "Sightseeing",
+      "Hiking",
+      "Photography"
+    ],
+    "accommodations": [
+      "Hotel",
+      "Resort"
+    ],
+    "popularity": 0.45,
+    "popularity_tier": 3,
+    "price_level": "Mid-range",
+    "why_popular": "Rajasthan's only hill station, with the marble Dilwara Jain temples and Nakki Lake."
+  },
+  {
+    "destinationId": 179,
+    "name": "Chittorgarh",
+    "country": "India",
+    "state": "Rajasthan",
+    "region_type": "State",
+    "types": [
+      "Historical"
+    ],
+    "activities": [
+      "Sightseeing",
+      "Photography"
+    ],
+    "accommodations": [
+      "Hotel"
+    ],
+    "popularity": 0.45,
+    "popularity_tier": 3,
+    "price_level": "Budget",
+    "why_popular": "One of India's largest forts, UNESCO-listed among the Hill Forts of Rajasthan, with the Vijay Stambh tower."
+  },
+  {
+    "destinationId": 180,
+    "name": "Bikaner",
+    "country": "India",
+    "state": "Rajasthan",
+    "region_type": "State",
+    "types": [
+      "Historical",
+      "Food"
+    ],
+    "activities": [
+      "Sightseeing",
+      "Food tours",
+      "Safari"
+    ],
+    "accommodations": [
+      "Hotel"
+    ],
+    "popularity": 0.3,
+    "popularity_tier": 2,
+    "price_level": "Budget",
+    "why_popular": "Junagarh Fort, the Karni Mata temple nearby and the famous Bikaneri bhujia."
+  },
+  {
+    "destinationId": 181,
+    "name": "Kumbhalgarh",
+    "country": "India",
+    "state": "Rajasthan",
+    "region_type": "State",
+    "types": [
+      "Historical",
+      "Mountain"
+    ],
+    "activities": [
+      "Sightseeing",
+      "Hiking",
+      "Safari"
+    ],
+    "accommodations": [
+      "Resort"
+    ],
+    "popularity": 0.45,
+    "popularity_tier": 3,
+    "price_level": "Mid-range",
+    "why_popular": "Hill fort with one of the world's longest continuous walls, UNESCO-listed among the Hill Forts of Rajasthan."
+  },
+  {
+    "destinationId": 182,
+    "name": "Bundi",
+    "country": "India",
+    "state": "Rajasthan",
+    "region_type": "State",
+    "types": [
+      "Historical",
+      "Cultural"
+    ],
+    "activities": [
+      "Sightseeing",
+      "Photography"
+    ],
+    "accommodations": [
+      "B&B",
+      "Hotel"
+    ],
+    "popularity": 0.3,
+    "popularity_tier": 2,
+    "price_level": "Budget",
+    "why_popular": "Small town of stepwells and the Garh Palace, known for fine Rajput murals."
+  },
+  {
+    "destinationId": 183,
+    "name": "Keoladeo National Park (Bharatpur)",
+    "country": "India",
+    "state": "Rajasthan",
+    "region_type": "State",
+    "types": [
+      "Wildlife",
+      "Nature"
+    ],
+    "activities": [
+      "Photography",
+      "Sightseeing"
+    ],
+    "accommodations": [
+      "Hotel"
+    ],
+    "popularity": 0.3,
+    "popularity_tier": 2,
+    "price_level": "Budget",
+    "why_popular": "UNESCO-listed wetland bird sanctuary, best explored by bicycle or cycle-rickshaw in winter."
+  },
+  {
+    "destinationId": 184,
+    "name": "Mandawa",
+    "country": "India",
+    "state": "Rajasthan",
+    "region_type": "State",
+    "types": [
+      "Historical",
+      "Cultural"
+    ],
+    "activities": [
+      "Sightseeing",
+      "Photography"
+    ],
+    "accommodations": [
+      "Hotel",
+      "B&B"
+    ],
+    "popularity": 0.3,
+    "popularity_tier": 2,
+    "price_level": "Mid-range",
+    "why_popular": "Painted havelis of the Shekhawati region, often called an open-air art gallery."
+  },
+  {
+    "destinationId": 185,
+    "name": "Ajmer",
+    "country": "India",
+    "state": "Rajasthan",
+    "region_type": "State",
+    "types": [
+      "Cultural"
+    ],
+    "activities": [
+      "Cultural experiences",
+      "Shopping"
+    ],
+    "accommodations": [
+      "Hotel"
+    ],
+    "popularity": 0.45,
+    "popularity_tier": 3,
+    "price_level": "Budget",
+    "why_popular": "Home of the Ajmer Sharif Dargah of Khwaja Moinuddin Chishti, a major Sufi shrine."
+  },
+  {
+    "destinationId": 186,
+    "name": "Gangtok",
+    "country": "India",
+    "state": "Sikkim",
+    "region_type": "State",
+    "types": [
+      "City",
+      "Mountain"
+    ],
+    "activities": [
+      "Shopping",
+      "Sightseeing",
+      "Food tours",
+      "Nightlife"
+    ],
+    "accommodations": [
+      "Hotel",
+      "Hostel"
+    ],
+    "popularity": 0.8,
+    "popularity_tier": 5,
+    "price_level": "Mid-range",
+    "why_popular": "Hill capital with MG Marg, the Rumtek monastery nearby and views of Kanchenjunga."
+  },
+  {
+    "destinationId": 187,
+    "name": "Tsomgo Lake and Nathu La",
+    "country": "India",
+    "state": "Sikkim",
+    "region_type": "State",
+    "types": [
+      "Mountain",
+      "Nature"
+    ],
+    "activities": [
+      "Photography",
+      "Sightseeing"
+    ],
+    "accommodations": [
+      "Hotel"
+    ],
+    "popularity": 0.62,
+    "popularity_tier": 4,
+    "price_level": "Mid-range",
+    "why_popular": "High-altitude glacial lake and the Nathu La pass on the old Silk Route to Tibet."
+  },
+  {
+    "destinationId": 188,
+    "name": "Pelling",
+    "country": "India",
+    "state": "Sikkim",
+    "region_type": "State",
+    "types": [
+      "Mountain"
+    ],
+    "activities": [
+      "Sightseeing",
+      "Photography",
+      "Hiking"
+    ],
+    "accommodations": [
+      "Hotel",
+      "Resort"
+    ],
+    "popularity": 0.45,
+    "popularity_tier": 3,
+    "price_level": "Mid-range",
+    "why_popular": "Close-up Kanchenjunga views, the Pemayangtse monastery and the ruins of Rabdentse."
+  },
+  {
+    "destinationId": 189,
+    "name": "Lachung and Yumthang Valley",
+    "country": "India",
+    "state": "Sikkim",
+    "region_type": "State",
+    "types": [
+      "Mountain",
+      "Nature"
+    ],
+    "activities": [
+      "Photography",
+      "Hiking"
+    ],
+    "accommodations": [
+      "B&B",
+      "Hotel"
+    ],
+    "popularity": 0.45,
+    "popularity_tier": 3,
+    "price_level": "Mid-range",
+    "why_popular": "Valley of rhododendrons in spring and snow in winter, with hot springs and Zero Point."
+  },
+  {
+    "destinationId": 190,
+    "name": "Lachen and Gurudongmar Lake",
+    "country": "India",
+    "state": "Sikkim",
+    "region_type": "State",
+    "types": [
+      "Mountain",
+      "Nature"
+    ],
+    "activities": [
+      "Photography",
+      "Hiking"
+    ],
+    "accommodations": [
+      "B&B",
+      "Hotel"
+    ],
+    "popularity": 0.3,
+    "popularity_tier": 2,
+    "price_level": "Premium",
+    "why_popular": "One of the world's highest lakes, sacred to Buddhists and Sikhs."
+  },
+  {
+    "destinationId": 191,
+    "name": "Ravangla",
+    "country": "India",
+    "state": "Sikkim",
+    "region_type": "State",
+    "types": [
+      "Mountain",
+      "Cultural"
+    ],
+    "activities": [
+      "Sightseeing",
+      "Cultural experiences",
+      "Hiking"
+    ],
+    "accommodations": [
+      "Hotel"
+    ],
+    "popularity": 0.3,
+    "popularity_tier": 2,
+    "price_level": "Budget",
+    "why_popular": "Buddha Park with a giant Buddha statue, with the Temi tea garden nearby."
+  },
+  {
+    "destinationId": 192,
+    "name": "Yuksom (Khangchendzonga National Park)",
+    "country": "India",
+    "state": "Sikkim",
+    "region_type": "State",
+    "types": [
+      "Mountain",
+      "Nature",
+      "Adventure"
+    ],
+    "activities": [
+      "Hiking",
+      "Camping"
+    ],
+    "accommodations": [
+      "Camping",
+      "B&B"
+    ],
+    "popularity": 0.3,
+    "popularity_tier": 2,
+    "price_level": "Mid-range",
+    "why_popular": "India's first mixed natural-and-cultural UNESCO site; Yuksom is the base for the Goecha La trek."
+  },
+  {
+    "destinationId": 193,
+    "name": "Namchi",
+    "country": "India",
+    "state": "Sikkim",
+    "region_type": "State",
+    "types": [
+      "Cultural"
+    ],
+    "activities": [
+      "Sightseeing",
+      "Cultural experiences"
+    ],
+    "accommodations": [
+      "Hotel"
+    ],
+    "popularity": 0.3,
+    "popularity_tier": 2,
+    "price_level": "Budget",
+    "why_popular": "Char Dham pilgrimage complex and a giant Guru Padmasambhava statue at Samdruptse."
+  },
+  {
+    "destinationId": 194,
+    "name": "Chennai",
+    "country": "India",
+    "state": "Tamil Nadu",
+    "region_type": "State",
+    "types": [
+      "City",
+      "Beach",
+      "Cultural"
+    ],
+    "activities": [
+      "Shopping",
+      "Food tours",
+      "Museum visits",
+      "Cultural experiences"
+    ],
+    "accommodations": [
+      "Hotel",
+      "Apartment",
+      "Hostel"
+    ],
+    "popularity": 0.62,
+    "popularity_tier": 4,
+    "price_level": "Mid-range",
+    "why_popular": "Coastal capital with Marina Beach, the Kapaleeshwarar temple and the December Carnatic music season."
+  },
+  {
+    "destinationId": 195,
+    "name": "Mahabalipuram",
+    "country": "India",
+    "state": "Tamil Nadu",
+    "region_type": "State",
+    "types": [
+      "Historical",
+      "Beach"
+    ],
+    "activities": [
+      "Sightseeing",
+      "Photography",
+      "Surfing"
+    ],
+    "accommodations": [
+      "Hotel",
+      "Resort"
+    ],
+    "popularity": 0.62,
+    "popularity_tier": 4,
+    "price_level": "Mid-range",
+    "why_popular": "UNESCO-listed Pallava Shore Temple and rock carvings, with surfing on nearby beaches."
+  },
+  {
+    "destinationId": 196,
+    "name": "Madurai",
+    "country": "India",
+    "state": "Tamil Nadu",
+    "region_type": "State",
+    "types": [
+      "Cultural",
+      "City",
+      "Food"
+    ],
+    "activities": [
+      "Cultural experiences",
+      "Food tours",
+      "Shopping"
+    ],
+    "accommodations": [
+      "Hotel"
+    ],
+    "popularity": 0.62,
+    "popularity_tier": 4,
+    "price_level": "Budget",
+    "why_popular": "Meenakshi Amman temple city, known for late-night street food and jasmine markets."
+  },
+  {
+    "destinationId": 197,
+    "name": "Ooty",
+    "country": "India",
+    "state": "Tamil Nadu",
+    "region_type": "State",
+    "types": [
+      "Mountain",
+      "Relaxation"
+    ],
+    "activities": [
+      "Sightseeing",
+      "Photography",
+      "Hiking"
+    ],
+    "accommodations": [
+      "Hotel",
+      "Resort"
+    ],
+    "popularity": 0.8,
+    "popularity_tier": 5,
+    "price_level": "Mid-range",
+    "why_popular": "Queen of hill stations, with tea gardens, the botanical garden and the UNESCO-listed Nilgiri Mountain Railway."
+  },
+  {
+    "destinationId": 198,
+    "name": "Kodaikanal",
+    "country": "India",
+    "state": "Tamil Nadu",
+    "region_type": "State",
+    "types": [
+      "Mountain",
+      "Nature"
+    ],
+    "activities": [
+      "Hiking",
+      "Photography",
+      "Sightseeing"
+    ],
+    "accommodations": [
+      "Hotel",
+      "Resort",
+      "Villa"
+    ],
+    "popularity": 0.62,
+    "popularity_tier": 4,
+    "price_level": "Mid-range",
+    "why_popular": "Princess of hill stations, with a star-shaped lake, pine forests and Coaker's Walk."
+  },
+  {
+    "destinationId": 199,
+    "name": "Rameswaram",
+    "country": "India",
+    "state": "Tamil Nadu",
+    "region_type": "State",
+    "types": [
+      "Cultural",
+      "Island"
+    ],
+    "activities": [
+      "Cultural experiences",
+      "Sightseeing",
+      "Photography"
+    ],
+    "accommodations": [
+      "Hotel"
+    ],
+    "popularity": 0.62,
+    "popularity_tier": 4,
+    "price_level": "Budget",
+    "why_popular": "Island pilgrimage town with the Ramanathaswamy temple corridors, the Pamban bridge and Dhanushkodi."
+  },
+  {
+    "destinationId": 200,
+    "name": "Thanjavur",
+    "country": "India",
+    "state": "Tamil Nadu",
+    "region_type": "State",
+    "types": [
+      "Historical",
+      "Cultural"
+    ],
+    "activities": [
+      "Sightseeing",
+      "Museum visits",
+      "Cultural experiences",
+      "Shopping"
+    ],
+    "accommodations": [
+      "Hotel"
+    ],
+    "popularity": 0.45,
+    "popularity_tier": 3,
+    "price_level": "Budget",
+    "why_popular": "UNESCO-listed Brihadeeswara temple, Tanjore paintings and a deep Carnatic music heritage."
+  },
+  {
+    "destinationId": 201,
+    "name": "Kanyakumari",
+    "country": "India",
+    "state": "Tamil Nadu",
+    "region_type": "State",
+    "types": [
+      "Beach",
+      "Cultural"
+    ],
+    "activities": [
+      "Sightseeing",
+      "Photography"
+    ],
+    "accommodations": [
+      "Hotel"
+    ],
+    "popularity": 0.62,
+    "popularity_tier": 4,
+    "price_level": "Budget",
+    "why_popular": "India's southern tip where three seas meet, with the Vivekananda Rock Memorial and the Thiruvalluvar statue."
+  },
+  {
+    "destinationId": 202,
+    "name": "Mudumalai National Park",
+    "country": "India",
+    "state": "Tamil Nadu",
+    "region_type": "State",
+    "types": [
+      "Wildlife"
+    ],
+    "activities": [
+      "Safari",
+      "Photography"
+    ],
+    "accommodations": [
+      "Resort"
+    ],
+    "popularity": 0.45,
+    "popularity_tier": 3,
+    "price_level": "Mid-range",
+    "why_popular": "Tiger reserve in the Nilgiris with the Theppakadu elephant camp."
+  },
+  {
+    "destinationId": 203,
+    "name": "Yercaud",
+    "country": "India",
+    "state": "Tamil Nadu",
+    "region_type": "State",
+    "types": [
+      "Mountain",
+      "Relaxation"
+    ],
+    "activities": [
+      "Sightseeing",
+      "Hiking"
+    ],
+    "accommodations": [
+      "Resort",
+      "Hotel"
+    ],
+    "popularity": 0.3,
+    "popularity_tier": 2,
+    "price_level": "Budget",
+    "why_popular": "Budget hill station in the Shevaroy Hills with coffee estates and a lake."
+  },
+  {
+    "destinationId": 204,
+    "name": "Chettinad (Karaikudi)",
+    "country": "India",
+    "state": "Tamil Nadu",
+    "region_type": "State",
+    "types": [
+      "Cultural",
+      "Food"
+    ],
+    "activities": [
+      "Food tours",
+      "Sightseeing",
+      "Shopping"
+    ],
+    "accommodations": [
+      "Villa",
+      "Hotel"
+    ],
+    "popularity": 0.3,
+    "popularity_tier": 2,
+    "price_level": "Mid-range",
+    "why_popular": "Grand Chettiar mansions, Athangudi tiles and fiery Chettinad cuisine."
+  },
+  {
+    "destinationId": 205,
+    "name": "Kanchipuram",
+    "country": "India",
+    "state": "Tamil Nadu",
+    "region_type": "State",
+    "types": [
+      "Cultural",
+      "Historical"
+    ],
+    "activities": [
+      "Cultural experiences",
+      "Shopping",
+      "Sightseeing"
+    ],
+    "accommodations": [
+      "Hotel"
+    ],
+    "popularity": 0.45,
+    "popularity_tier": 3,
+    "price_level": "Budget",
+    "why_popular": "City of a thousand temples, famous for Kanchipuram silk sarees."
+  },
+  {
+    "destinationId": 206,
+    "name": "Valparai",
+    "country": "India",
+    "state": "Tamil Nadu",
+    "region_type": "State",
+    "types": [
+      "Mountain",
+      "Wildlife"
+    ],
+    "activities": [
+      "Photography",
+      "Hiking"
+    ],
+    "accommodations": [
+      "Resort"
+    ],
+    "popularity": 0.18,
+    "popularity_tier": 1,
+    "price_level": "Mid-range",
+    "why_popular": "Tea and coffee estates in the Anamalai hills, home of the lion-tailed macaque."
+  },
+  {
+    "destinationId": 207,
+    "name": "Hyderabad",
+    "country": "India",
+    "state": "Telangana",
+    "region_type": "State",
+    "types": [
+      "City",
+      "Food",
+      "Historical"
+    ],
+    "activities": [
+      "Food tours",
+      "Shopping",
+      "Sightseeing",
+      "Museum visits",
+      "Nightlife"
+    ],
+    "accommodations": [
+      "Hotel",
+      "Apartment",
+      "Hostel"
+    ],
+    "popularity": 0.8,
+    "popularity_tier": 5,
+    "price_level": "Mid-range",
+    "why_popular": "City of the Charminar, Golconda Fort, the Salar Jung Museum, pearls and Hyderabadi biryani."
+  },
+  {
+    "destinationId": 208,
+    "name": "Ramappa Temple",
+    "country": "India",
+    "state": "Telangana",
+    "region_type": "State",
+    "types": [
+      "Historical"
+    ],
+    "activities": [
+      "Sightseeing",
+      "Photography"
+    ],
+    "accommodations": [
+      "Hotel"
+    ],
+    "popularity": 0.3,
+    "popularity_tier": 2,
+    "price_level": "Budget",
+    "why_popular": "UNESCO-listed Kakatiya temple near Warangal, known for its fine sculpture and lightweight floating bricks."
+  },
+  {
+    "destinationId": 209,
+    "name": "Warangal",
+    "country": "India",
+    "state": "Telangana",
+    "region_type": "State",
+    "types": [
+      "Historical"
+    ],
+    "activities": [
+      "Sightseeing",
+      "Photography"
+    ],
+    "accommodations": [
+      "Hotel"
+    ],
+    "popularity": 0.3,
+    "popularity_tier": 2,
+    "price_level": "Budget",
+    "why_popular": "Kakatiya capital with the Thousand Pillar Temple and the carved stone gateways of Warangal Fort."
+  },
+  {
+    "destinationId": 210,
+    "name": "Nagarjuna Sagar",
+    "country": "India",
+    "state": "Telangana",
+    "region_type": "State",
+    "types": [
+      "Nature",
+      "Historical"
+    ],
+    "activities": [
+      "Sightseeing",
+      "Photography"
+    ],
+    "accommodations": [
+      "Hotel"
+    ],
+    "popularity": 0.3,
+    "popularity_tier": 2,
+    "price_level": "Budget",
+    "why_popular": "Huge masonry dam on the Krishna, with an island museum of Buddhist remains at Nagarjunakonda."
+  },
+  {
+    "destinationId": 211,
+    "name": "Bhadrachalam",
+    "country": "India",
+    "state": "Telangana",
+    "region_type": "State",
+    "types": [
+      "Cultural"
+    ],
+    "activities": [
+      "Cultural experiences",
+      "Sightseeing"
+    ],
+    "accommodations": [
+      "Hotel"
+    ],
+    "popularity": 0.3,
+    "popularity_tier": 2,
+    "price_level": "Budget",
+    "why_popular": "Sita Ramachandra Swamy temple on the Godavari, busiest during Sri Rama Navami."
+  },
+  {
+    "destinationId": 212,
+    "name": "Ananthagiri Hills",
+    "country": "India",
+    "state": "Telangana",
+    "region_type": "State",
+    "types": [
+      "Nature",
+      "Mountain"
+    ],
+    "activities": [
+      "Hiking",
+      "Camping"
+    ],
+    "accommodations": [
+      "Resort",
+      "Camping"
+    ],
+    "popularity": 0.3,
+    "popularity_tier": 2,
+    "price_level": "Budget",
+    "why_popular": "Forest hills near Hyderabad for treks and camping, where the Musi river rises."
+  },
+  {
+    "destinationId": 213,
+    "name": "Kuntala Waterfall",
+    "country": "India",
+    "state": "Telangana",
+    "region_type": "State",
+    "types": [
+      "Nature"
+    ],
+    "activities": [
+      "Swimming",
+      "Photography"
+    ],
+    "accommodations": [
+      "Hotel"
+    ],
+    "popularity": 0.18,
+    "popularity_tier": 1,
+    "price_level": "Budget",
+    "why_popular": "Telangana's tallest waterfall, in the forests of Adilabad district."
+  },
+  {
+    "destinationId": 214,
+    "name": "Medak Cathedral",
+    "country": "India",
+    "state": "Telangana",
+    "region_type": "State",
+    "types": [
+      "Cultural",
+      "Historical"
+    ],
+    "activities": [
+      "Sightseeing",
+      "Photography"
+    ],
+    "accommodations": [
+      "Hotel"
+    ],
+    "popularity": 0.18,
+    "popularity_tier": 1,
+    "price_level": "Budget",
+    "why_popular": "One of Asia's largest churches, a Gothic-style cathedral completed in 1924."
+  },
+  {
+    "destinationId": 215,
+    "name": "Agartala",
+    "country": "India",
+    "state": "Tripura",
+    "region_type": "State",
+    "types": [
+      "City",
+      "Historical"
+    ],
+    "activities": [
+      "Sightseeing",
+      "Museum visits"
+    ],
+    "accommodations": [
+      "Hotel"
+    ],
+    "popularity": 0.3,
+    "popularity_tier": 2,
+    "price_level": "Budget",
+    "why_popular": "Capital with the white Ujjayanta Palace, now the state museum."
+  },
+  {
+    "destinationId": 216,
+    "name": "Neermahal",
+    "country": "India",
+    "state": "Tripura",
+    "region_type": "State",
+    "types": [
+      "Historical"
+    ],
+    "activities": [
+      "Sightseeing",
+      "Photography"
+    ],
+    "accommodations": [
+      "Hotel"
+    ],
+    "popularity": 0.3,
+    "popularity_tier": 2,
+    "price_level": "Budget",
+    "why_popular": "Royal water palace in the middle of Rudrasagar Lake."
+  },
+  {
+    "destinationId": 217,
+    "name": "Unakoti",
+    "country": "India",
+    "state": "Tripura",
+    "region_type": "State",
+    "types": [
+      "Historical",
+      "Cultural"
+    ],
+    "activities": [
+      "Sightseeing",
+      "Photography",
+      "Hiking"
+    ],
+    "accommodations": [
+      "Hotel"
+    ],
+    "popularity": 0.3,
+    "popularity_tier": 2,
+    "price_level": "Budget",
+    "why_popular": "Giant, centuries-old rock-cut Shiva reliefs and carvings on a forested hill."
+  },
+  {
+    "destinationId": 218,
+    "name": "Tripura Sundari Temple",
+    "country": "India",
+    "state": "Tripura",
+    "region_type": "State",
+    "types": [
+      "Cultural"
+    ],
+    "activities": [
+      "Cultural experiences",
+      "Sightseeing"
+    ],
+    "accommodations": [
+      "Hotel"
+    ],
+    "popularity": 0.3,
+    "popularity_tier": 2,
+    "price_level": "Budget",
+    "why_popular": "One of the 51 Shakti Peethas, on a tortoise-shaped hillock in Udaipur, Tripura."
+  },
+  {
+    "destinationId": 219,
+    "name": "Jampui Hills",
+    "country": "India",
+    "state": "Tripura",
+    "region_type": "State",
+    "types": [
+      "Mountain",
+      "Nature"
+    ],
+    "activities": [
+      "Photography",
+      "Hiking"
+    ],
+    "accommodations": [
+      "B&B"
+    ],
+    "popularity": 0.18,
+    "popularity_tier": 1,
+    "price_level": "Budget",
+    "why_popular": "Hill range known for orange orchards, the Orange Festival and sunrise views."
+  },
+  {
+    "destinationId": 220,
+    "name": "Agra",
+    "country": "India",
+    "state": "Uttar Pradesh",
+    "region_type": "State",
+    "types": [
+      "Historical"
+    ],
+    "activities": [
+      "Sightseeing",
+      "Shopping",
+      "Photography"
+    ],
+    "accommodations": [
+      "Hotel",
+      "Hostel",
+      "Resort"
+    ],
+    "popularity": 0.8,
+    "popularity_tier": 5,
+    "price_level": "Mid-range",
+    "why_popular": "Home of the Taj Mahal and Agra Fort, both UNESCO World Heritage sites."
+  },
+  {
+    "destinationId": 221,
+    "name": "Fatehpur Sikri",
+    "country": "India",
+    "state": "Uttar Pradesh",
+    "region_type": "State",
+    "types": [
+      "Historical"
+    ],
+    "activities": [
+      "Sightseeing",
+      "Photography"
+    ],
+    "accommodations": [
+      "Hotel"
+    ],
+    "popularity": 0.45,
+    "popularity_tier": 3,
+    "price_level": "Budget",
+    "why_popular": "Akbar's red sandstone capital with the Buland Darwaza, a UNESCO site near Agra."
+  },
+  {
+    "destinationId": 222,
+    "name": "Varanasi",
+    "country": "India",
+    "state": "Uttar Pradesh",
+    "region_type": "State",
+    "types": [
+      "Cultural"
+    ],
+    "activities": [
+      "Cultural experiences",
+      "Photography",
+      "Food tours",
+      "Shopping"
+    ],
+    "accommodations": [
+      "Hotel",
+      "Hostel",
+      "B&B"
+    ],
+    "popularity": 0.8,
+    "popularity_tier": 5,
+    "price_level": "Budget",
+    "why_popular": "One of the world's oldest living cities, known for its ghats, the Ganga aarti and Banarasi silk."
+  },
+  {
+    "destinationId": 223,
+    "name": "Lucknow",
+    "country": "India",
+    "state": "Uttar Pradesh",
+    "region_type": "State",
+    "types": [
+      "City",
+      "Food",
+      "Historical"
+    ],
+    "activities": [
+      "Food tours",
+      "Sightseeing",
+      "Shopping"
+    ],
+    "accommodations": [
+      "Hotel"
+    ],
+    "popularity": 0.62,
+    "popularity_tier": 4,
+    "price_level": "Budget",
+    "why_popular": "City of Nawabs with the Bara Imambara, Awadhi kebabs and chikankari embroidery."
+  },
+  {
+    "destinationId": 224,
+    "name": "Mathura and Vrindavan",
+    "country": "India",
+    "state": "Uttar Pradesh",
+    "region_type": "State",
+    "types": [
+      "Cultural"
+    ],
+    "activities": [
+      "Cultural experiences",
+      "Sightseeing",
+      "Shopping"
+    ],
+    "accommodations": [
+      "Hotel",
+      "Hostel"
+    ],
+    "popularity": 0.62,
+    "popularity_tier": 4,
+    "price_level": "Budget",
+    "why_popular": "Birthplace of Krishna, with famous temples and Holi celebrations across the Braj region."
+  },
+  {
+    "destinationId": 225,
+    "name": "Ayodhya",
+    "country": "India",
+    "state": "Uttar Pradesh",
+    "region_type": "State",
+    "types": [
+      "Cultural"
+    ],
+    "activities": [
+      "Cultural experiences",
+      "Sightseeing"
+    ],
+    "accommodations": [
+      "Hotel"
+    ],
+    "popularity": 0.62,
+    "popularity_tier": 4,
+    "price_level": "Budget",
+    "why_popular": "Birthplace of Lord Rama, with the Ram Mandir opened in 2024 and ghats on the Sarayu."
+  },
+  {
+    "destinationId": 226,
+    "name": "Prayagraj",
+    "country": "India",
+    "state": "Uttar Pradesh",
+    "region_type": "State",
+    "types": [
+      "Cultural",
+      "Historical"
+    ],
+    "activities": [
+      "Cultural experiences",
+      "Sightseeing"
+    ],
+    "accommodations": [
+      "Hotel",
+      "Camping"
+    ],
+    "popularity": 0.62,
+    "popularity_tier": 4,
+    "price_level": "Budget",
+    "why_popular": "Triveni Sangam of the Ganga, Yamuna and the mythical Saraswati, host of the Kumbh Mela."
+  },
+  {
+    "destinationId": 227,
+    "name": "Sarnath",
+    "country": "India",
+    "state": "Uttar Pradesh",
+    "region_type": "State",
+    "types": [
+      "Historical",
+      "Cultural"
+    ],
+    "activities": [
+      "Sightseeing",
+      "Museum visits"
+    ],
+    "accommodations": [
+      "Hotel"
+    ],
+    "popularity": 0.45,
+    "popularity_tier": 3,
+    "price_level": "Budget",
+    "why_popular": "Where the Buddha gave his first sermon; its museum holds the Ashokan Lion Capital, India's national emblem."
+  },
+  {
+    "destinationId": 228,
+    "name": "Dudhwa National Park",
+    "country": "India",
+    "state": "Uttar Pradesh",
+    "region_type": "State",
+    "types": [
+      "Wildlife"
+    ],
+    "activities": [
+      "Safari",
+      "Photography"
+    ],
+    "accommodations": [
+      "Resort"
+    ],
+    "popularity": 0.3,
+    "popularity_tier": 2,
+    "price_level": "Budget",
+    "why_popular": "Terai grassland reserve on the Nepal border with tigers, swamp deer and reintroduced rhinos."
+  },
+  {
+    "destinationId": 229,
+    "name": "Jhansi",
+    "country": "India",
+    "state": "Uttar Pradesh",
+    "region_type": "State",
+    "types": [
+      "Historical"
+    ],
+    "activities": [
+      "Sightseeing",
+      "Museum visits"
+    ],
+    "accommodations": [
+      "Hotel"
+    ],
+    "popularity": 0.3,
+    "popularity_tier": 2,
+    "price_level": "Budget",
+    "why_popular": "Fort city of Rani Lakshmibai, a heroine of the 1857 uprising, and a gateway to Orchha."
+  },
+  {
+    "destinationId": 230,
+    "name": "Kushinagar",
+    "country": "India",
+    "state": "Uttar Pradesh",
+    "region_type": "State",
+    "types": [
+      "Cultural",
+      "Historical"
+    ],
+    "activities": [
+      "Cultural experiences",
+      "Sightseeing"
+    ],
+    "accommodations": [
+      "Hotel"
+    ],
+    "popularity": 0.3,
+    "popularity_tier": 2,
+    "price_level": "Budget",
+    "why_popular": "Site of the Buddha's mahaparinirvana, with the reclining Buddha temple."
+  },
+  {
+    "destinationId": 231,
+    "name": "Rishikesh",
+    "country": "India",
+    "state": "Uttarakhand",
+    "region_type": "State",
+    "types": [
+      "Adventure",
+      "Cultural"
+    ],
+    "activities": [
+      "Hiking",
+      "Camping",
+      "Spa",
+      "Cultural experiences"
+    ],
+    "accommodations": [
+      "Hostel",
+      "Resort",
+      "Camping"
+    ],
+    "popularity": 0.8,
+    "popularity_tier": 5,
+    "price_level": "Budget",
+    "why_popular": "Yoga capital of the world on the Ganga, known for white-water rafting, its suspension bridges and ashrams."
+  },
+  {
+    "destinationId": 232,
+    "name": "Haridwar",
+    "country": "India",
+    "state": "Uttarakhand",
+    "region_type": "State",
+    "types": [
+      "Cultural"
+    ],
+    "activities": [
+      "Cultural experiences",
+      "Sightseeing"
+    ],
+    "accommodations": [
+      "Hotel",
+      "Hostel"
+    ],
+    "popularity": 0.62,
+    "popularity_tier": 4,
+    "price_level": "Budget",
+    "why_popular": "Holy city where the Ganga reaches the plains, famous for the Har Ki Pauri evening aarti and the Kumbh Mela."
+  },
+  {
+    "destinationId": 233,
+    "name": "Nainital",
+    "country": "India",
+    "state": "Uttarakhand",
+    "region_type": "State",
+    "types": [
+      "Mountain",
+      "Relaxation"
+    ],
+    "activities": [
+      "Sightseeing",
+      "Photography",
+      "Shopping"
+    ],
+    "accommodations": [
+      "Hotel",
+      "Resort"
+    ],
+    "popularity": 0.8,
+    "popularity_tier": 5,
+    "price_level": "Mid-range",
+    "why_popular": "Lake town with boating on Naini Lake, the Mall Road and Snow View point."
+  },
+  {
+    "destinationId": 234,
+    "name": "Mussoorie",
+    "country": "India",
+    "state": "Uttarakhand",
+    "region_type": "State",
+    "types": [
+      "Mountain",
+      "Relaxation"
+    ],
+    "activities": [
+      "Sightseeing",
+      "Shopping",
+      "Hiking"
+    ],
+    "accommodations": [
+      "Hotel",
+      "Resort"
+    ],
+    "popularity": 0.62,
+    "popularity_tier": 4,
+    "price_level": "Mid-range",
+    "why_popular": "Queen of the Hills above Dehradun, with the Mall Road, Kempty Falls and Landour's colonial lanes."
+  },
+  {
+    "destinationId": 235,
+    "name": "Jim Corbett National Park",
+    "country": "India",
+    "state": "Uttarakhand",
+    "region_type": "State",
+    "types": [
+      "Wildlife"
+    ],
+    "activities": [
+      "Safari",
+      "Photography",
+      "Camping"
+    ],
+    "accommodations": [
+      "Resort"
+    ],
+    "popularity": 0.62,
+    "popularity_tier": 4,
+    "price_level": "Premium",
+    "why_popular": "India's oldest national park, famous for tigers, elephants and riverside resorts."
+  },
+  {
+    "destinationId": 236,
+    "name": "Auli",
+    "country": "India",
+    "state": "Uttarakhand",
+    "region_type": "State",
+    "types": [
+      "Mountain",
+      "Adventure"
+    ],
+    "activities": [
+      "Skiing",
+      "Hiking",
+      "Photography"
+    ],
+    "accommodations": [
+      "Resort",
+      "Hotel"
+    ],
+    "popularity": 0.45,
+    "popularity_tier": 3,
+    "price_level": "Premium",
+    "why_popular": "One of India's main ski slopes, with views of Nanda Devi."
+  },
+  {
+    "destinationId": 237,
+    "name": "Valley of Flowers",
+    "country": "India",
+    "state": "Uttarakhand",
+    "region_type": "State",
+    "types": [
+      "Nature",
+      "Mountain"
+    ],
+    "activities": [
+      "Hiking",
+      "Photography",
+      "Camping"
+    ],
+    "accommodations": [
+      "Camping",
+      "Hostel"
+    ],
+    "popularity": 0.45,
+    "popularity_tier": 3,
+    "price_level": "Budget",
+    "why_popular": "UNESCO-listed alpine valley carpeted with wildflowers in the monsoon, trekked from Ghangaria."
+  },
+  {
+    "destinationId": 238,
+    "name": "Kedarnath",
+    "country": "India",
+    "state": "Uttarakhand",
+    "region_type": "State",
+    "types": [
+      "Cultural",
+      "Mountain"
+    ],
+    "activities": [
+      "Hiking",
+      "Cultural experiences"
+    ],
+    "accommodations": [
+      "Camping",
+      "Hostel"
+    ],
+    "popularity": 0.8,
+    "popularity_tier": 5,
+    "price_level": "Mid-range",
+    "why_popular": "High Himalayan Jyotirlinga reached by a steep trek, part of the Char Dham yatra."
+  },
+  {
+    "destinationId": 239,
+    "name": "Badrinath",
+    "country": "India",
+    "state": "Uttarakhand",
+    "region_type": "State",
+    "types": [
+      "Cultural",
+      "Mountain"
+    ],
+    "activities": [
+      "Cultural experiences",
+      "Sightseeing"
+    ],
+    "accommodations": [
+      "Hotel"
+    ],
+    "popularity": 0.62,
+    "popularity_tier": 4,
+    "price_level": "Mid-range",
+    "why_popular": "Vishnu shrine on the Alaknanda, one of the Char Dham, with Mana village nearby."
+  },
+  {
+    "destinationId": 240,
+    "name": "Chopta and Tungnath",
+    "country": "India",
+    "state": "Uttarakhand",
+    "region_type": "State",
+    "types": [
+      "Mountain",
+      "Adventure"
+    ],
+    "activities": [
+      "Hiking",
+      "Camping",
+      "Photography"
+    ],
+    "accommodations": [
+      "Camping",
+      "Hostel"
+    ],
+    "popularity": 0.45,
+    "popularity_tier": 3,
+    "price_level": "Budget",
+    "why_popular": "Alpine meadows with treks to Tungnath, the highest Shiva temple in the world, and Chandrashila peak."
+  },
+  {
+    "destinationId": 241,
+    "name": "Kausani",
+    "country": "India",
+    "state": "Uttarakhand",
+    "region_type": "State",
+    "types": [
+      "Mountain",
+      "Relaxation"
+    ],
+    "activities": [
+      "Photography",
+      "Sightseeing"
+    ],
+    "accommodations": [
+      "Hotel"
+    ],
+    "popularity": 0.3,
+    "popularity_tier": 2,
+    "price_level": "Budget",
+    "why_popular": "Quiet hill town with panoramic Himalayan views that Gandhi admired, plus tea estates."
+  },
+  {
+    "destinationId": 242,
+    "name": "Lansdowne",
+    "country": "India",
+    "state": "Uttarakhand",
+    "region_type": "State",
+    "types": [
+      "Mountain",
+      "Relaxation"
+    ],
+    "activities": [
+      "Sightseeing",
+      "Hiking"
+    ],
+    "accommodations": [
+      "Hotel",
+      "Resort"
+    ],
+    "popularity": 0.3,
+    "popularity_tier": 2,
+    "price_level": "Budget",
+    "why_popular": "Quiet cantonment town of the Garhwal Rifles, set in oak and pine forest."
+  },
+  {
+    "destinationId": 243,
+    "name": "Munsiyari",
+    "country": "India",
+    "state": "Uttarakhand",
+    "region_type": "State",
+    "types": [
+      "Mountain",
+      "Adventure"
+    ],
+    "activities": [
+      "Hiking",
+      "Photography"
+    ],
+    "accommodations": [
+      "B&B"
+    ],
+    "popularity": 0.18,
+    "popularity_tier": 1,
+    "price_level": "Budget",
+    "why_popular": "Base for glacier treks, with close views of the Panchachuli peaks."
+  },
+  {
+    "destinationId": 244,
+    "name": "Kolkata",
+    "country": "India",
+    "state": "West Bengal",
+    "region_type": "State",
+    "types": [
+      "City",
+      "Cultural",
+      "Food"
+    ],
+    "activities": [
+      "Food tours",
+      "Museum visits",
+      "Shopping",
+      "Cultural experiences"
+    ],
+    "accommodations": [
+      "Hotel",
+      "Hostel",
+      "Apartment"
+    ],
+    "popularity": 0.8,
+    "popularity_tier": 5,
+    "price_level": "Budget",
+    "why_popular": "City of Joy, with the Victoria Memorial, Howrah Bridge, Durga Puja and legendary sweets."
+  },
+  {
+    "destinationId": 245,
+    "name": "Darjeeling",
+    "country": "India",
+    "state": "West Bengal",
+    "region_type": "State",
+    "types": [
+      "Mountain",
+      "Cultural"
+    ],
+    "activities": [
+      "Sightseeing",
+      "Photography",
+      "Food tours",
+      "Hiking"
+    ],
+    "accommodations": [
+      "Hotel",
+      "Resort",
+      "B&B"
+    ],
+    "popularity": 0.8,
+    "popularity_tier": 5,
+    "price_level": "Mid-range",
+    "why_popular": "Tea-estate hill town with the Tiger Hill sunrise over Kanchenjunga and the UNESCO-listed toy train."
+  },
+  {
+    "destinationId": 246,
+    "name": "Sundarbans",
+    "country": "India",
+    "state": "West Bengal",
+    "region_type": "State",
+    "types": [
+      "Wildlife",
+      "Nature"
+    ],
+    "activities": [
+      "Safari",
+      "Photography"
+    ],
+    "accommodations": [
+      "Resort",
+      "Camping"
+    ],
+    "popularity": 0.62,
+    "popularity_tier": 4,
+    "price_level": "Mid-range",
+    "why_popular": "UNESCO-listed mangrove delta and home of the Bengal tiger, explored by boat."
+  },
+  {
+    "destinationId": 247,
+    "name": "Kalimpong",
+    "country": "India",
+    "state": "West Bengal",
+    "region_type": "State",
+    "types": [
+      "Mountain",
+      "Cultural"
+    ],
+    "activities": [
+      "Sightseeing",
+      "Photography",
+      "Shopping"
+    ],
+    "accommodations": [
+      "Hotel",
+      "B&B"
+    ],
+    "popularity": 0.3,
+    "popularity_tier": 2,
+    "price_level": "Budget",
+    "why_popular": "Quiet hill town known for orchid and cactus nurseries, monasteries and colonial homes."
+  },
+  {
+    "destinationId": 248,
+    "name": "Digha",
+    "country": "India",
+    "state": "West Bengal",
+    "region_type": "State",
+    "types": [
+      "Beach"
+    ],
+    "activities": [
+      "Swimming",
+      "Food tours"
+    ],
+    "accommodations": [
+      "Hotel"
+    ],
+    "popularity": 0.45,
+    "popularity_tier": 3,
+    "price_level": "Budget",
+    "why_popular": "Popular beach resort for weekenders from Kolkata."
+  },
+  {
+    "destinationId": 249,
+    "name": "Shantiniketan",
+    "country": "India",
+    "state": "West Bengal",
+    "region_type": "State",
+    "types": [
+      "Cultural"
+    ],
+    "activities": [
+      "Cultural experiences",
+      "Museum visits",
+      "Shopping"
+    ],
+    "accommodations": [
+      "Hotel",
+      "B&B"
+    ],
+    "popularity": 0.45,
+    "popularity_tier": 3,
+    "price_level": "Budget",
+    "why_popular": "Rabindranath Tagore's university town, UNESCO-listed in 2023, famous for the Poush Mela and Basanta Utsav."
+  },
+  {
+    "destinationId": 250,
+    "name": "Bishnupur",
+    "country": "India",
+    "state": "West Bengal",
+    "region_type": "State",
+    "types": [
+      "Historical",
+      "Cultural"
+    ],
+    "activities": [
+      "Sightseeing",
+      "Shopping"
+    ],
+    "accommodations": [
+      "Hotel"
+    ],
+    "popularity": 0.3,
+    "popularity_tier": 2,
+    "price_level": "Budget",
+    "why_popular": "Terracotta temples of the Malla kings and Baluchari silk sarees."
+  },
+  {
+    "destinationId": 251,
+    "name": "Dooars (Gorumara and Jaldapara)",
+    "country": "India",
+    "state": "West Bengal",
+    "region_type": "State",
+    "types": [
+      "Wildlife",
+      "Nature"
+    ],
+    "activities": [
+      "Safari",
+      "Photography"
+    ],
+    "accommodations": [
+      "Resort"
+    ],
+    "popularity": 0.3,
+    "popularity_tier": 2,
+    "price_level": "Mid-range",
+    "why_popular": "Tea gardens and forests of the Dooars, with rhinos and elephants in Gorumara and Jaldapara."
+  },
+  {
+    "destinationId": 252,
+    "name": "Mirik",
+    "country": "India",
+    "state": "West Bengal",
+    "region_type": "State",
+    "types": [
+      "Mountain",
+      "Relaxation"
+    ],
+    "activities": [
+      "Sightseeing",
+      "Photography"
+    ],
+    "accommodations": [
+      "Hotel"
+    ],
+    "popularity": 0.3,
+    "popularity_tier": 2,
+    "price_level": "Budget",
+    "why_popular": "Lake town with Sumendu Lake, orange orchards and tea gardens near the Nepal border."
+  },
+  {
+    "destinationId": 253,
+    "name": "Sandakphu",
+    "country": "India",
+    "state": "West Bengal",
+    "region_type": "State",
+    "types": [
+      "Mountain",
+      "Adventure"
+    ],
+    "activities": [
+      "Hiking",
+      "Camping",
+      "Photography"
+    ],
+    "accommodations": [
+      "B&B",
+      "Camping"
+    ],
+    "popularity": 0.3,
+    "popularity_tier": 2,
+    "price_level": "Budget",
+    "why_popular": "West Bengal's highest point, a trek with views of Everest, Kanchenjunga, Lhotse and Makalu."
+  },
+  {
+    "destinationId": 254,
+    "name": "Sri Vijaya Puram (Port Blair)",
+    "country": "India",
+    "state": "Andaman and Nicobar Islands",
+    "region_type": "Union Territory",
+    "types": [
+      "Historical",
+      "Island"
+    ],
+    "activities": [
+      "Museum visits",
+      "Sightseeing",
+      "Diving"
+    ],
+    "accommodations": [
+      "Hotel",
+      "Resort"
+    ],
+    "popularity": 0.62,
+    "popularity_tier": 4,
+    "price_level": "Premium",
+    "why_popular": "Capital, renamed in 2024, with the Cellular Jail and its evening light-and-sound show."
+  },
+  {
+    "destinationId": 255,
+    "name": "Swaraj Dweep (Havelock Island)",
+    "country": "India",
+    "state": "Andaman and Nicobar Islands",
+    "region_type": "Union Territory",
+    "types": [
+      "Island",
+      "Beach"
+    ],
+    "activities": [
+      "Diving",
+      "Swimming",
+      "Photography"
+    ],
+    "accommodations": [
+      "Resort",
+      "Villa"
+    ],
+    "popularity": 0.8,
+    "popularity_tier": 5,
+    "price_level": "Luxury",
+    "why_popular": "Radhanagar Beach and some of India's best scuba diving."
+  },
+  {
+    "destinationId": 256,
+    "name": "Shaheed Dweep (Neil Island)",
+    "country": "India",
+    "state": "Andaman and Nicobar Islands",
+    "region_type": "Union Territory",
+    "types": [
+      "Island",
+      "Beach",
+      "Relaxation"
+    ],
+    "activities": [
+      "Diving",
+      "Swimming",
+      "Photography"
+    ],
+    "accommodations": [
+      "Resort"
+    ],
+    "popularity": 0.45,
+    "popularity_tier": 3,
+    "price_level": "Premium",
+    "why_popular": "Quiet island with a natural rock bridge and coral reefs."
+  },
+  {
+    "destinationId": 257,
+    "name": "Baratang Island",
+    "country": "India",
+    "state": "Andaman and Nicobar Islands",
+    "region_type": "Union Territory",
+    "types": [
+      "Nature",
+      "Adventure"
+    ],
+    "activities": [
+      "Sightseeing",
+      "Photography"
+    ],
+    "accommodations": [
+      "Hotel"
+    ],
+    "popularity": 0.3,
+    "popularity_tier": 2,
+    "price_level": "Mid-range",
+    "why_popular": "Limestone caves reached through mangrove creeks, plus mud volcanoes."
+  },
+  {
+    "destinationId": 258,
+    "name": "Netaji Subhas Chandra Bose Dweep (Ross Island)",
+    "country": "India",
+    "state": "Andaman and Nicobar Islands",
+    "region_type": "Union Territory",
+    "types": [
+      "Historical",
+      "Island"
+    ],
+    "activities": [
+      "Sightseeing",
+      "Museum visits",
+      "Photography"
+    ],
+    "accommodations": [
+      "Hotel"
+    ],
+    "popularity": 0.45,
+    "popularity_tier": 3,
+    "price_level": "Premium",
+    "why_popular": "Ruins of the British administrative headquarters, overgrown by trees."
+  },
+  {
+    "destinationId": 259,
+    "name": "North Bay Island",
+    "country": "India",
+    "state": "Andaman and Nicobar Islands",
+    "region_type": "Union Territory",
+    "types": [
+      "Island",
+      "Adventure"
+    ],
+    "activities": [
+      "Diving",
+      "Swimming"
+    ],
+    "accommodations": [
+      "Resort"
+    ],
+    "popularity": 0.45,
+    "popularity_tier": 3,
+    "price_level": "Premium",
+    "why_popular": "Coral reefs for snorkelling and sea walking near Sri Vijaya Puram."
+  },
+  {
+    "destinationId": 260,
+    "name": "Diglipur",
+    "country": "India",
+    "state": "Andaman and Nicobar Islands",
+    "region_type": "Union Territory",
+    "types": [
+      "Island",
+      "Nature"
+    ],
+    "activities": [
+      "Hiking",
+      "Diving",
+      "Photography"
+    ],
+    "accommodations": [
+      "Resort"
+    ],
+    "popularity": 0.18,
+    "popularity_tier": 1,
+    "price_level": "Mid-range",
+    "why_popular": "Ross and Smith twin islands joined by a sandbar, and Saddle Peak, the archipelago's highest point."
+  },
+  {
+    "destinationId": 261,
+    "name": "Little Andaman",
+    "country": "India",
+    "state": "Andaman and Nicobar Islands",
+    "region_type": "Union Territory",
+    "types": [
+      "Island",
+      "Adventure"
+    ],
+    "activities": [
+      "Surfing",
+      "Swimming"
+    ],
+    "accommodations": [
+      "B&B",
+      "Camping"
+    ],
+    "popularity": 0.18,
+    "popularity_tier": 1,
+    "price_level": "Mid-range",
+    "why_popular": "Remote island known for surfing at Butler Bay and forest waterfalls."
+  },
+  {
+    "destinationId": 262,
+    "name": "Rock Garden",
+    "country": "India",
+    "state": "Chandigarh",
+    "region_type": "Union Territory",
+    "types": [
+      "Cultural"
+    ],
+    "activities": [
+      "Sightseeing",
+      "Photography"
+    ],
+    "accommodations": [
+      "Hotel"
+    ],
+    "popularity": 0.45,
+    "popularity_tier": 3,
+    "price_level": "Budget",
+    "why_popular": "Nek Chand's sculpture garden made from industrial and urban waste."
+  },
+  {
+    "destinationId": 263,
+    "name": "Capitol Complex",
+    "country": "India",
+    "state": "Chandigarh",
+    "region_type": "Union Territory",
+    "types": [
+      "Historical",
+      "City"
+    ],
+    "activities": [
+      "Sightseeing",
+      "Photography"
+    ],
+    "accommodations": [
+      "Hotel"
+    ],
+    "popularity": 0.3,
+    "popularity_tier": 2,
+    "price_level": "Budget",
+    "why_popular": "Le Corbusier's government buildings, a UNESCO World Heritage site."
+  },
+  {
+    "destinationId": 264,
+    "name": "Sukhna Lake",
+    "country": "India",
+    "state": "Chandigarh",
+    "region_type": "Union Territory",
+    "types": [
+      "Relaxation",
+      "City"
+    ],
+    "activities": [
+      "Sightseeing",
+      "Photography"
+    ],
+    "accommodations": [
+      "Hotel"
+    ],
+    "popularity": 0.45,
+    "popularity_tier": 3,
+    "price_level": "Budget",
+    "why_popular": "Lake below the Shivalik hills for boating, walks and sunset views."
+  },
+  {
+    "destinationId": 265,
+    "name": "Diu",
+    "country": "India",
+    "state": "Dadra and Nagar Haveli and Daman and Diu",
+    "region_type": "Union Territory",
+    "types": [
+      "Beach",
+      "Historical"
+    ],
+    "activities": [
+      "Swimming",
+      "Sightseeing",
+      "Food tours"
+    ],
+    "accommodations": [
+      "Hotel",
+      "Resort"
+    ],
+    "popularity": 0.45,
+    "popularity_tier": 3,
+    "price_level": "Mid-range",
+    "why_popular": "Island with a Portuguese fort, Nagoa beach and relaxed seaside eateries."
+  },
+  {
+    "destinationId": 266,
+    "name": "Daman",
+    "country": "India",
+    "state": "Dadra and Nagar Haveli and Daman and Diu",
+    "region_type": "Union Territory",
+    "types": [
+      "Beach",
+      "Historical"
+    ],
+    "activities": [
+      "Swimming",
+      "Nightlife",
+      "Food tours"
+    ],
+    "accommodations": [
+      "Hotel",
+      "Resort"
+    ],
+    "popularity": 0.3,
+    "popularity_tier": 2,
+    "price_level": "Mid-range",
+    "why_popular": "Weekend coastal town with Portuguese forts, Devka beach and laid-back bars."
+  },
+  {
+    "destinationId": 267,
+    "name": "Silvassa",
+    "country": "India",
+    "state": "Dadra and Nagar Haveli and Daman and Diu",
+    "region_type": "Union Territory",
+    "types": [
+      "Nature",
+      "Cultural"
+    ],
+    "activities": [
+      "Sightseeing",
+      "Photography"
+    ],
+    "accommodations": [
+      "Resort",
+      "Hotel"
+    ],
+    "popularity": 0.18,
+    "popularity_tier": 1,
+    "price_level": "Budget",
+    "why_popular": "Forested district with a tribal museum, the Vanganga garden and lakes."
+  },
+  {
+    "destinationId": 268,
+    "name": "Red Fort",
+    "country": "India",
+    "state": "Delhi",
+    "region_type": "Union Territory",
+    "types": [
+      "Historical"
+    ],
+    "activities": [
+      "Sightseeing",
+      "Museum visits"
+    ],
+    "accommodations": [
+      "Hotel"
+    ],
+    "popularity": 0.8,
+    "popularity_tier": 5,
+    "price_level": "Budget",
+    "why_popular": "UNESCO-listed Mughal fort where the Prime Minister raises the flag on Independence Day."
+  },
+  {
+    "destinationId": 269,
+    "name": "Qutub Minar",
+    "country": "India",
+    "state": "Delhi",
+    "region_type": "Union Territory",
+    "types": [
+      "Historical"
+    ],
+    "activities": [
+      "Sightseeing",
+      "Photography"
+    ],
+    "accommodations": [
+      "Hotel"
+    ],
+    "popularity": 0.62,
+    "popularity_tier": 4,
+    "price_level": "Budget",
+    "why_popular": "UNESCO-listed, towering 12th-century minaret with the iron pillar in its complex."
+  },
+  {
+    "destinationId": 270,
+    "name": "Humayun's Tomb",
+    "country": "India",
+    "state": "Delhi",
+    "region_type": "Union Territory",
+    "types": [
+      "Historical"
+    ],
+    "activities": [
+      "Sightseeing",
+      "Photography"
+    ],
+    "accommodations": [
+      "Hotel"
+    ],
+    "popularity": 0.62,
+    "popularity_tier": 4,
+    "price_level": "Budget",
+    "why_popular": "UNESCO-listed Mughal garden tomb, often called the inspiration for the Taj Mahal."
+  },
+  {
+    "destinationId": 271,
+    "name": "Old Delhi and Chandni Chowk",
+    "country": "India",
+    "state": "Delhi",
+    "region_type": "Union Territory",
+    "types": [
+      "City",
+      "Food"
+    ],
+    "activities": [
+      "Food tours",
+      "Shopping",
+      "Cultural experiences"
+    ],
+    "accommodations": [
+      "Hostel",
+      "Hotel"
+    ],
+    "popularity": 0.8,
+    "popularity_tier": 5,
+    "price_level": "Budget",
+    "why_popular": "Spice markets, the Jama Masjid and famous street-food lanes."
+  },
+  {
+    "destinationId": 272,
+    "name": "India Gate and Kartavya Path",
+    "country": "India",
+    "state": "Delhi",
+    "region_type": "Union Territory",
+    "types": [
+      "Historical",
+      "City"
+    ],
+    "activities": [
+      "Sightseeing",
+      "Photography"
+    ],
+    "accommodations": [
+      "Hotel"
+    ],
+    "popularity": 0.8,
+    "popularity_tier": 5,
+    "price_level": "Budget",
+    "why_popular": "War memorial arch, with the National War Memorial beside it."
+  },
+  {
+    "destinationId": 273,
+    "name": "Hauz Khas Village",
+    "country": "India",
+    "state": "Delhi",
+    "region_type": "Union Territory",
+    "types": [
+      "City",
+      "Food"
+    ],
+    "activities": [
+      "Nightlife",
+      "Food tours",
+      "Shopping"
+    ],
+    "accommodations": [
+      "Apartment",
+      "Hostel"
+    ],
+    "popularity": 0.45,
+    "popularity_tier": 3,
+    "price_level": "Mid-range",
+    "why_popular": "Medieval ruins and a lake beside cafes, boutiques and bars."
+  },
+  {
+    "destinationId": 274,
+    "name": "Akshardham",
+    "country": "India",
+    "state": "Delhi",
+    "region_type": "Union Territory",
+    "types": [
+      "Cultural"
+    ],
+    "activities": [
+      "Cultural experiences",
+      "Sightseeing"
+    ],
+    "accommodations": [
+      "Hotel"
+    ],
+    "popularity": 0.62,
+    "popularity_tier": 4,
+    "price_level": "Budget",
+    "why_popular": "Grand temple complex with exhibitions on Indian culture and an evening water show."
+  },
+  {
+    "destinationId": 275,
+    "name": "Lotus Temple",
+    "country": "India",
+    "state": "Delhi",
+    "region_type": "Union Territory",
+    "types": [
+      "Cultural"
+    ],
+    "activities": [
+      "Sightseeing",
+      "Photography"
+    ],
+    "accommodations": [
+      "Hotel"
+    ],
+    "popularity": 0.45,
+    "popularity_tier": 3,
+    "price_level": "Budget",
+    "why_popular": "Bahá'í house of worship shaped like a lotus, open to people of all faiths."
+  },
+  {
+    "destinationId": 276,
+    "name": "Srinagar",
+    "country": "India",
+    "state": "Jammu and Kashmir",
+    "region_type": "Union Territory",
+    "types": [
+      "Relaxation",
+      "City"
+    ],
+    "activities": [
+      "Sightseeing",
+      "Photography",
+      "Shopping",
+      "Food tours"
+    ],
+    "accommodations": [
+      "Villa",
+      "Hotel",
+      "Resort",
+      "B&B"
+    ],
+    "popularity": 0.8,
+    "popularity_tier": 5,
+    "price_level": "Premium",
+    "why_popular": "Dal Lake houseboats and shikaras, Mughal gardens and Kashmiri wazwan."
+  },
+  {
+    "destinationId": 277,
+    "name": "Gulmarg",
+    "country": "India",
+    "state": "Jammu and Kashmir",
+    "region_type": "Union Territory",
+    "types": [
+      "Mountain",
+      "Adventure"
+    ],
+    "activities": [
+      "Skiing",
+      "Hiking",
+      "Photography"
+    ],
+    "accommodations": [
+      "Resort",
+      "Hotel"
+    ],
+    "popularity": 0.8,
+    "popularity_tier": 5,
+    "price_level": "Premium",
+    "why_popular": "India's top ski resort, with the Gulmarg Gondola, one of the highest cable cars in the world."
+  },
+  {
+    "destinationId": 278,
+    "name": "Pahalgam",
+    "country": "India",
+    "state": "Jammu and Kashmir",
+    "region_type": "Union Territory",
+    "types": [
+      "Mountain",
+      "Nature"
+    ],
+    "activities": [
+      "Hiking",
+      "Camping",
+      "Photography"
+    ],
+    "accommodations": [
+      "Resort",
+      "Hotel"
+    ],
+    "popularity": 0.62,
+    "popularity_tier": 4,
+    "price_level": "Mid-range",
+    "why_popular": "Lidder valley meadows such as Betaab and Aru, and a base for the Amarnath yatra."
+  },
+  {
+    "destinationId": 279,
+    "name": "Sonamarg",
+    "country": "India",
+    "state": "Jammu and Kashmir",
+    "region_type": "Union Territory",
+    "types": [
+      "Mountain",
+      "Nature"
+    ],
+    "activities": [
+      "Hiking",
+      "Camping",
+      "Photography"
+    ],
+    "accommodations": [
+      "Hotel",
+      "Camping"
+    ],
+    "popularity": 0.45,
+    "popularity_tier": 3,
+    "price_level": "Mid-range",
+    "why_popular": "Meadow of gold below the Thajiwas glacier, the start of the Kashmir Great Lakes trek."
+  },
+  {
+    "destinationId": 280,
+    "name": "Vaishno Devi (Katra)",
+    "country": "India",
+    "state": "Jammu and Kashmir",
+    "region_type": "Union Territory",
+    "types": [
+      "Cultural",
+      "Mountain"
+    ],
+    "activities": [
+      "Hiking",
+      "Cultural experiences"
+    ],
+    "accommodations": [
+      "Hotel",
+      "Hostel"
+    ],
+    "popularity": 0.8,
+    "popularity_tier": 5,
+    "price_level": "Budget",
+    "why_popular": "Cave shrine reached by a long trek from Katra, one of India's most visited pilgrimages."
+  },
+  {
+    "destinationId": 281,
+    "name": "Patnitop",
+    "country": "India",
+    "state": "Jammu and Kashmir",
+    "region_type": "Union Territory",
+    "types": [
+      "Mountain",
+      "Relaxation"
+    ],
+    "activities": [
+      "Sightseeing",
+      "Hiking"
+    ],
+    "accommodations": [
+      "Resort",
+      "Hotel"
+    ],
+    "popularity": 0.3,
+    "popularity_tier": 2,
+    "price_level": "Mid-range",
+    "why_popular": "Pine-covered hill resort on the Jammu-Srinagar route, with snow in winter."
+  },
+  {
+    "destinationId": 282,
+    "name": "Jammu",
+    "country": "India",
+    "state": "Jammu and Kashmir",
+    "region_type": "Union Territory",
+    "types": [
+      "City",
+      "Cultural"
+    ],
+    "activities": [
+      "Cultural experiences",
+      "Sightseeing",
+      "Shopping"
+    ],
+    "accommodations": [
+      "Hotel"
+    ],
+    "popularity": 0.45,
+    "popularity_tier": 3,
+    "price_level": "Budget",
+    "why_popular": "City of temples, with the Raghunath temple and Bahu Fort."
+  },
+  {
+    "destinationId": 283,
+    "name": "Doodhpathri",
+    "country": "India",
+    "state": "Jammu and Kashmir",
+    "region_type": "Union Territory",
+    "types": [
+      "Nature",
+      "Mountain"
+    ],
+    "activities": [
+      "Hiking",
+      "Photography"
+    ],
+    "accommodations": [
+      "Hotel"
+    ],
+    "popularity": 0.3,
+    "popularity_tier": 2,
+    "price_level": "Budget",
+    "why_popular": "Quiet meadow valley with streams, a day trip from Srinagar."
+  },
+  {
+    "destinationId": 284,
+    "name": "Gurez Valley",
+    "country": "India",
+    "state": "Jammu and Kashmir",
+    "region_type": "Union Territory",
+    "types": [
+      "Mountain",
+      "Nature"
+    ],
+    "activities": [
+      "Hiking",
+      "Camping",
+      "Photography"
+    ],
+    "accommodations": [
+      "B&B",
+      "Camping"
+    ],
+    "popularity": 0.18,
+    "popularity_tier": 1,
+    "price_level": "Budget",
+    "why_popular": "Remote valley near the Line of Control with the Habba Khatoon peak and wooden villages."
+  },
+  {
+    "destinationId": 285,
+    "name": "Leh",
+    "country": "India",
+    "state": "Ladakh",
+    "region_type": "Union Territory",
+    "types": [
+      "Mountain",
+      "Cultural"
+    ],
+    "activities": [
+      "Sightseeing",
+      "Cultural experiences",
+      "Shopping"
+    ],
+    "accommodations": [
+      "Hotel",
+      "B&B",
+      "Hostel"
+    ],
+    "popularity": 0.8,
+    "popularity_tier": 5,
+    "price_level": "Premium",
+    "why_popular": "High-altitude town with Leh Palace, Shanti Stupa and nearby monasteries such as Thiksey."
+  },
+  {
+    "destinationId": 286,
+    "name": "Pangong Tso",
+    "country": "India",
+    "state": "Ladakh",
+    "region_type": "Union Territory",
+    "types": [
+      "Mountain",
+      "Nature"
+    ],
+    "activities": [
+      "Photography",
+      "Camping"
+    ],
+    "accommodations": [
+      "Camping"
+    ],
+    "popularity": 0.8,
+    "popularity_tier": 5,
+    "price_level": "Premium",
+    "why_popular": "Long, intensely blue high-altitude lake stretching across the border into Tibet."
+  },
+  {
+    "destinationId": 287,
+    "name": "Nubra Valley",
+    "country": "India",
+    "state": "Ladakh",
+    "region_type": "Union Territory",
+    "types": [
+      "Mountain",
+      "Adventure"
+    ],
+    "activities": [
+      "Safari",
+      "Camping",
+      "Photography"
+    ],
+    "accommodations": [
+      "Camping",
+      "B&B"
+    ],
+    "popularity": 0.62,
+    "popularity_tier": 4,
+    "price_level": "Premium",
+    "why_popular": "Reached over Khardung La, with sand dunes and double-humped Bactrian camels at Hunder."
+  },
+  {
+    "destinationId": 288,
+    "name": "Tso Moriri",
+    "country": "India",
+    "state": "Ladakh",
+    "region_type": "Union Territory",
+    "types": [
+      "Mountain",
+      "Nature"
+    ],
+    "activities": [
+      "Photography",
+      "Camping"
+    ],
+    "accommodations": [
+      "Camping"
+    ],
+    "popularity": 0.3,
+    "popularity_tier": 2,
+    "price_level": "Premium",
+    "why_popular": "Remote high lake in Changthang, a protected wetland with nomadic herders and black-necked cranes."
+  },
+  {
+    "destinationId": 289,
+    "name": "Zanskar",
+    "country": "India",
+    "state": "Ladakh",
+    "region_type": "Union Territory",
+    "types": [
+      "Mountain",
+      "Adventure"
+    ],
+    "activities": [
+      "Hiking",
+      "Camping"
+    ],
+    "accommodations": [
+      "Camping",
+      "B&B"
+    ],
+    "popularity": 0.3,
+    "popularity_tier": 2,
+    "price_level": "Premium",
+    "why_popular": "Remote valley known for the frozen-river Chadar trek and river rafting."
+  },
+  {
+    "destinationId": 290,
+    "name": "Kargil and Drass",
+    "country": "India",
+    "state": "Ladakh",
+    "region_type": "Union Territory",
+    "types": [
+      "Historical",
+      "Mountain"
+    ],
+    "activities": [
+      "Sightseeing",
+      "Museum visits"
+    ],
+    "accommodations": [
+      "Hotel"
+    ],
+    "popularity": 0.3,
+    "popularity_tier": 2,
+    "price_level": "Mid-range",
+    "why_popular": "Kargil War Memorial at Drass, one of the coldest inhabited places in India."
+  },
+  {
+    "destinationId": 291,
+    "name": "Lamayuru",
+    "country": "India",
+    "state": "Ladakh",
+    "region_type": "Union Territory",
+    "types": [
+      "Cultural",
+      "Mountain"
+    ],
+    "activities": [
+      "Cultural experiences",
+      "Sightseeing",
+      "Photography"
+    ],
+    "accommodations": [
+      "B&B"
+    ],
+    "popularity": 0.3,
+    "popularity_tier": 2,
+    "price_level": "Mid-range",
+    "why_popular": "Ancient monastery overlooking the eroded moonland landscape."
+  },
+  {
+    "destinationId": 292,
+    "name": "Hemis",
+    "country": "India",
+    "state": "Ladakh",
+    "region_type": "Union Territory",
+    "types": [
+      "Cultural",
+      "Wildlife"
+    ],
+    "activities": [
+      "Cultural experiences",
+      "Hiking"
+    ],
+    "accommodations": [
+      "B&B"
+    ],
+    "popularity": 0.3,
+    "popularity_tier": 2,
+    "price_level": "Mid-range",
+    "why_popular": "Hemis monastery and its summer festival, and the gateway to Hemis National Park, known for snow leopards."
+  },
+  {
+    "destinationId": 293,
+    "name": "Agatti",
+    "country": "India",
+    "state": "Lakshadweep",
+    "region_type": "Union Territory",
+    "types": [
+      "Island",
+      "Beach"
+    ],
+    "activities": [
+      "Diving",
+      "Swimming"
+    ],
+    "accommodations": [
+      "Resort"
+    ],
+    "popularity": 0.3,
+    "popularity_tier": 2,
+    "price_level": "Luxury",
+    "why_popular": "Gateway island with the airstrip, wide lagoons and snorkelling."
+  },
+  {
+    "destinationId": 294,
+    "name": "Bangaram",
+    "country": "India",
+    "state": "Lakshadweep",
+    "region_type": "Union Territory",
+    "types": [
+      "Island",
+      "Relaxation"
+    ],
+    "activities": [
+      "Diving",
+      "Swimming",
+      "Spa"
+    ],
+    "accommodations": [
+      "Resort"
+    ],
+    "popularity": 0.3,
+    "popularity_tier": 2,
+    "price_level": "Ultra Luxury",
+    "why_popular": "Uninhabited coral island known for its pristine lagoon and exclusive resort stays."
+  },
+  {
+    "destinationId": 295,
+    "name": "Kavaratti",
+    "country": "India",
+    "state": "Lakshadweep",
+    "region_type": "Union Territory",
+    "types": [
+      "Island",
+      "Cultural"
+    ],
+    "activities": [
+      "Diving",
+      "Swimming",
+      "Sightseeing"
+    ],
+    "accommodations": [
+      "Resort"
+    ],
+    "popularity": 0.18,
+    "popularity_tier": 1,
+    "price_level": "Luxury",
+    "why_popular": "Capital island with old mosques, a marine aquarium and water sports."
+  },
+  {
+    "destinationId": 296,
+    "name": "Minicoy",
+    "country": "India",
+    "state": "Lakshadweep",
+    "region_type": "Union Territory",
+    "types": [
+      "Island",
+      "Beach"
+    ],
+    "activities": [
+      "Swimming",
+      "Sightseeing"
+    ],
+    "accommodations": [
+      "Resort"
+    ],
+    "popularity": 0.18,
+    "popularity_tier": 1,
+    "price_level": "Luxury",
+    "why_popular": "Southernmost island with a culture close to the Maldives and a tall British-era lighthouse."
+  },
+  {
+    "destinationId": 297,
+    "name": "Puducherry White Town",
+    "country": "India",
+    "state": "Puducherry",
+    "region_type": "Union Territory",
+    "types": [
+      "City",
+      "Cultural",
+      "Beach"
+    ],
+    "activities": [
+      "Food tours",
+      "Sightseeing",
+      "Photography"
+    ],
+    "accommodations": [
+      "B&B",
+      "Hotel"
+    ],
+    "popularity": 0.62,
+    "popularity_tier": 4,
+    "price_level": "Mid-range",
+    "why_popular": "French Quarter streets, cafes and the Promenade Beach."
+  },
+  {
+    "destinationId": 298,
+    "name": "Auroville",
+    "country": "India",
+    "state": "Puducherry",
+    "region_type": "Union Territory",
+    "types": [
+      "Cultural",
+      "Relaxation"
+    ],
+    "activities": [
+      "Cultural experiences",
+      "Spa"
+    ],
+    "accommodations": [
+      "B&B",
+      "Hostel"
+    ],
+    "popularity": 0.45,
+    "popularity_tier": 3,
+    "price_level": "Mid-range",
+    "why_popular": "Experimental international township around the golden Matrimandir."
+  },
+  {
+    "destinationId": 299,
+    "name": "Paradise Beach",
+    "country": "India",
+    "state": "Puducherry",
+    "region_type": "Union Territory",
+    "types": [
+      "Beach"
+    ],
+    "activities": [
+      "Swimming",
+      "Photography"
+    ],
+    "accommodations": [
+      "Resort"
+    ],
+    "popularity": 0.3,
+    "popularity_tier": 2,
+    "price_level": "Mid-range",
+    "why_popular": "Sandbar beach reached by boat through the Chunnambar backwaters."
+  }
+]

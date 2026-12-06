@@ -1,0 +1,353 @@
+
+:root {
+    --green: #183d32;
+    --light-green: #dce8dc;
+    --cream: #f8f7f2;
+    --text: #24342d;
+    --muted: #777f78;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: var(--cream);
+    color: var(--text);
+    font-family: "DM Sans", sans-serif;
+}
+
+.navbar {
+    height: 82px;
+    padding: 0 8%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: var(--cream);
+}
+
+.logo {
+    font-family: "Playfair Display", serif;
+    font-size: 29px;
+    font-weight: 700;
+    color: var(--green);
+    text-decoration: none;
+}
+
+.logo span {
+    color: #a27d50;
+}
+
+.nav-links {
+    display: flex;
+    gap: 38px;
+}
+
+.nav-links a,
+.section-heading a {
+    text-decoration: none;
+    color: var(--text);
+    font-size: 14px;
+}
+
+.nav-links a:hover {
+    color: #a27d50;
+}
+
+.nav-button,
+.primary-button {
+    background: var(--green);
+    color: white;
+    padding: 13px 22px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.hero {
+    min-height: 610px;
+    margin: 0 3%;
+    border-radius: 8px;
+    position: relative;
+    display: flex;
+    align-items: center;
+    padding: 8%;
+    color: white;
+    background:
+        linear-gradient(90deg, rgba(10, 31, 25, .85), rgba(10, 31, 25, .15)),
+        url("https://images.unsplash.com/photo-1472396961693-142e6e269027?w=1800")
+        center/cover;
+}
+
+.hero-content {
+    max-width: 650px;
+}
+
+.eyebrow {
+    font-size: 11px;
+    letter-spacing: 2.5px;
+    font-weight: 700;
+    color: #a27d50;
+    margin-bottom: 20px;
+}
+
+.hero h1 {
+    font-family: "Playfair Display", serif;
+    font-size: clamp(42px, 6vw, 72px);
+    line-height: 1.12;
+    margin-bottom: 24px;
+}
+
+.hero h1 span {
+    color: #e4c99f;
+}
+
+.hero-description {
+    max-width: 460px;
+    line-height: 1.8;
+    color: #e4e8e3;
+    margin-bottom: 35px;
+}
+
+.primary-button {
+    display: inline-flex;
+    gap: 22px;
+    align-items: center;
+    background: #e5c99d;
+    color: #183d32;
+    font-weight: 700;
+}
+
+.hero-caption {
+    position: absolute;
+    bottom: 25px;
+    left: 8%;
+    right: 8%;
+    display: flex;
+    justify-content: space-between;
+    font-size: 10px;
+    letter-spacing: 1.5px;
+    color: #e2e5df;
+}
+
+.intro {
+    padding: 110px 12%;
+    display: flex;
+    justify-content: space-between;
+    gap: 50px;
+    align-items: center;
+}
+
+.intro h2,
+.section-heading h2,
+.about h2 {
+    font-family: "Playfair Display", serif;
+    font-size: 43px;
+    line-height: 1.2;
+    color: var(--green);
+}
+
+.intro-text {
+    max-width: 390px;
+    color: var(--muted);
+    line-height: 1.9;
+    font-size: 15px;
+}
+
+.destinations {
+    padding: 40px 8% 110px;
+}
+
+.section-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: end;
+    margin-bottom: 35px;
+}
+
+.destination-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+}
+
+.destination-card {
+    height: 390px;
+    position: relative;
+    overflow: hidden;
+    border-radius: 7px;
+}
+
+.destination-card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform .5s;
+}
+
+.destination-card:hover img {
+    transform: scale(1.07);
+}
+
+.card-overlay {
+    position: absolute;
+    inset: 0;
+    padding: 28px;
+    display: flex;
+    flex-direction: column;
+    justify-content: end;
+    color: white;
+    background: linear-gradient(transparent 45%, rgba(0,0,0,.7));
+}
+
+.card-overlay span {
+    font-size: 10px;
+    letter-spacing: 2px;
+    margin-bottom: 8px;
+}
+
+.card-overlay h3 {
+    font-family: "Playfair Display", serif;
+    font-size: 30px;
+}
+
+.about {
+    padding: 100px 15%;
+    text-align: center;
+    background: var(--light-green);
+}
+
+.about p:last-child {
+    max-width: 550px;
+    margin: 25px auto 0;
+    line-height: 1.8;
+    color: #64736a;
+}
+
+footer {
+    padding: 35px 8%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+footer p {
+    font-size: 12px;
+    color: var(--muted);
+}
+
+@media (max-width: 768px) {
+    .navbar {
+        padding: 0 5%;
+    }
+
+    .nav-links {
+        display: none;
+    }
+
+    .hero {
+        min-height: 550px;
+        margin: 0 2%;
+        padding: 8%;
+    }
+
+    .hero-caption {
+        font-size: 8px;
+    }
+
+    .intro {
+        padding: 75px 8%;
+        flex-direction: column;
+        align-items: start;
+    }
+
+    .intro h2,
+    .section-heading h2,
+    .about h2 {
+        font-size: 34px;
+    }
+
+    .destination-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .destination-card {
+        height: 350px;
+    }
+
+    .section-heading {
+        align-items: start;
+        gap: 15px;
+        flex-direction: column;
+    }
+
+    footer {
+        flex-direction: column;
+        text-align: center;
+    }
+}
+<link rel="stylesheet" href="/css/recommendations.css">
+/* =========================================
+   ONLINE DESCRIPTIONS (placeInfo.js)
+   ========================================= */
+
+.place-info-loading {
+    color: var(--muted);
+    font-style: italic;
+}
+
+.place-info-source {
+    color: var(--green);
+    font-size: 12px;
+    font-weight: 700;
+    text-decoration: none;
+    white-space: nowrap;
+}
+
+.place-info-source:hover {
+    text-decoration: underline;
+}
+
+.destination-why {
+    color: var(--text);
+    font-size: 14px;
+    font-weight: 600;
+    line-height: 1.5;
+    margin-bottom: 8px;
+}
+
+/* =================================
+   LIVE RATINGS (learned from clicks)
+================================= */
+
+.tw-rating {
+    color: #a27d50;
+    font-weight: 600;
+}
+
+.result-rating,
+.destination-rating {
+    display: block;
+    min-height: 1.2em;
+    margin: 6px 0 2px;
+    font-size: 13px;
+}
+
+.destination-rating:empty,
+.result-rating:empty {
+    visibility: hidden;
+}
+
+.result-why {
+    margin: 8px 0 4px;
+    color: #5f6f66;
+    font-size: 13px;
+    line-height: 1.5;
+}
