@@ -782,3 +782,19 @@ a.detail-image-attribution:hover {
 .detail-information .tw-rating {
     color: #183d32;
 }
+/* "Picked for you" prompt on the Destinations list */
+.for-you-link {
+    display: inline-block;
+    margin-top: 18px;
+    padding: 11px 18px;
+    border-radius: 6px;
+    background: #183d32;
+    color: white;
+    font-size: 14px;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.for-you-link:hover {
+    background: #22533f;
+}

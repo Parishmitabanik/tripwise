@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -17,11 +16,12 @@
         <div class="nav-links">
             <a href="/">Home</a>
             <a href="/destinations">Destinations</a>
+            <a href="/recommendations">Recommendations</a>
             <a href="/bandit">How it learns</a>
             <a href="#about">About</a>
         </div>
 
-        <a href="#explore" class="nav-button">Plan a Trip ↗</a>
+        <a href="/itinerary" class="nav-button">Plan a Trip ↗</a>
     </nav>
 
     <main>
@@ -38,7 +38,8 @@
                     and the way you love to travel.
                 </p>
 
-                <a href="#destinations" class="primary-button">
+                <!-- Personalised discovery: ranked by the contextual bandit -->
+                <a href="/recommendations" class="primary-button">
                     Explore destinations <span>→</span>
                 </a>
             </div>
@@ -68,7 +69,7 @@
                     <p class="eyebrow">START EXPLORING</p>
                     <h2>Explore India</h2>
                 </div>
-                <a href="/destinations">Discover more →</a>
+                <a href="/recommendations">Discover more →</a>
             </div>
 
             <div class="destination-grid">
